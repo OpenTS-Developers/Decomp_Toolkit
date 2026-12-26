@@ -368,8 +368,12 @@ def cmd_doctor(args):
             problems = sorted({label for text in path_strings(load_config(path))
                                for pattern, label in PATH_SEGMENT_PROBLEMS if pattern.search(text)})
             check('stable paths ' + path.name, not problems, ', '.join(problems))
-    for gid in ([args.game] if isinstance(args.game, str) else args.game or known):
-        doctor_game(gid, checks)
+    named = [args.game] if isinstance(args.game, str) else args.game
+    for gid in named or known:
+        if not named and not known[gid].is_file():  # game checkouts are optional
+            checks.append({'game': gid, 'check': 'game.toml', 'ok': True, 'detail': 'not checked out', 'note': True})
+        else:
+            doctor_game(gid, checks)
     try:
         import ws_instructions
         ws_instructions.check(check)
