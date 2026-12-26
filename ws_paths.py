@@ -175,6 +175,11 @@ def games():
     return {gid: (ROOT / rel).resolve() for gid, rel in table.items()}
 
 
+def checked_out():
+    """The games() whose submodule is checked out; game checkouts are optional."""
+    return {gid: path for gid, path in games().items() if path.is_file()}
+
+
 def game(gid=DEFAULT_GAME):
     """A game's game.toml with its file paths resolved to absolute Paths (adapter commands keep workspace-relative script paths).
     Cached per process; callers get a fresh copy and may change it."""
@@ -189,6 +194,8 @@ def _game(gid):
     if gid not in known:
         raise SystemExit('Unknown game ' + repr(gid) + '; known: ' + ', '.join(sorted(known)))
     path = known[gid]
+    if not path.is_file():  # game checkouts are optional
+        raise SystemExit(gid + ' is not checked out; run setup.ps1 with the game named')
     data = tomllib.loads(path.read_text(encoding='utf-8'))
     if data.get('id') != gid:
         raise SystemExit(str(path) + ' declares id ' + repr(data.get('id')) + ', expected ' + repr(gid))
@@ -244,12 +251,12 @@ def adapter_script(script):
 
 
 def projects():
-    """Diffzilla project name -> folder: every game's project(), then workspace.toml [projects] (projects without a
+    """Diffzilla project name -> folder: every checked-out game's project(), then workspace.toml [projects] (projects without a
     game.toml), then "projects" in local/workspace.local.json (private checkouts), in that order."""
     import tomllib
     table = tomllib.loads((ROOT / 'workspace.toml').read_text(encoding='utf-8'))
     result = {}
-    for gid in table.get('games', {}):
+    for gid in checked_out():
         result[gid] = project(gid)
     for pid, rel in [*table.get('projects', {}).items(), *local_config().get('projects', {}).items()]:
         result.setdefault(pid, (ROOT / rel).resolve())

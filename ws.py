@@ -285,7 +285,7 @@ def doctor_game(gid, checks):
 
     try:
         spec = ws_paths.game(gid)
-    except Exception as error:
+    except (Exception, SystemExit) as error:
         check('game.toml', False, error)
         return
     check('game.toml', True, spec['path'].relative_to(ROOT))
@@ -443,6 +443,9 @@ def cmd_setup(args):
 
 def cmd_games(args):
     for gid, path in ws_paths.games().items():
+        if not path.is_file():
+            print(gid.ljust(12) + 'not checked out')
+            continue
         spec = ws_paths.game(gid)
         print(gid.ljust(12) + spec.get('name', '').ljust(24) + str(path.relative_to(ROOT)))
     return 0

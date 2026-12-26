@@ -82,7 +82,7 @@ def check(checks_add):
     contract = ROOT / config.get('contract', 'AGENTS.md')
     rules = ROOT / config.get('rules', 'decomp-rules')
     games = []
-    for gid in ws_paths.games():
+    for gid in ws_paths.checked_out():
         try:
             games.append(ws_paths.game(gid))
         except SystemExit:

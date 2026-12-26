@@ -10,14 +10,23 @@ import ws_paths  # noqa: E402
 
 class GameRegistry(unittest.TestCase):
     def test_every_game_resolves(self):
-        for gid, path in ws_paths.games().items():
+        for gid, path in ws_paths.checked_out().items():
             spec = ws_paths.game(gid)
             self.assertEqual(spec['id'], gid)
             self.assertEqual(spec['path'], path)
             self.assertTrue((spec['project'] / 'project.toml').is_file(), spec['project'])
 
+    def test_missing_checkouts(self):
+        from unittest import mock
+        gone = pathlib.Path('no-such-folder/game.toml').resolve()
+        with mock.patch.object(ws_paths, 'games', lambda: {'gone': gone}):
+            self.assertEqual(ws_paths.checked_out(), {})
+            self.assertEqual([p for p in ws_paths.projects() if p == 'gone'], [])
+            with self.assertRaisesRegex(SystemExit, 'not checked out'):
+                ws_paths._game('gone')
+
     def test_adapters_exist(self):
-        for gid in ws_paths.games():
+        for gid in ws_paths.checked_out():
             adapters = ws_paths.game(gid).get('adapters', {})
             scripts = [v for v in adapters.values() if isinstance(v, str)]
             scripts += [v[0] for v in adapters.values() if isinstance(v, list)]
@@ -126,7 +135,7 @@ class ToolchainManifests(unittest.TestCase):
 
     def test_game_components_exist(self):
         import ws_toolchain as tc
-        for gid in ws_paths.games():
+        for gid in ws_paths.checked_out():
             for cid in tc.expand([gid]):
                 tc.component(cid)
 
