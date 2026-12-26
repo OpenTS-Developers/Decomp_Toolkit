@@ -7,6 +7,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import dune_build
 import dune_nmake as nm
+import ws_paths
 from dune_source_layout import build_sources,reviewed_secondary_providers
 
 class NativeBuildTests(unittest.TestCase):
@@ -94,6 +95,7 @@ class NativeBuildTests(unittest.TestCase):
         with self.assertRaises(SystemExit):dune_build.providers(nm.SRC, spec)
 
     def test_reviewed_secondary_provider_transition(self):
+        if not ws_paths.source_map().is_file(): self.skipTest('needs the generated source map')
         _,by=build_sources()
         providers=reviewed_secondary_providers(by)
         self.assertTrue(any(row[2]=='code/error.cpp' for row in providers))
