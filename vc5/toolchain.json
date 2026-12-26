@@ -1,0 +1,200 @@
+{
+  "source_iso": "VS97ENT3.iso",
+  "source_sha256": "4ed82c2bfa4a1c84ca68ffb25d776c17837dbf05aea05c7c3f947698d49abe93",
+  "extracted_directories": [
+    "DEVSTUDIO/VC/BIN",
+    "DEVSTUDIO/VC/INCLUDE",
+    "DEVSTUDIO/VC/LIB",
+    "DEVSTUDIO/VC/CRT",
+    "DEVSTUDIO/SHAREDIDE/BIN",
+    "DEVSTUDIO/VC/ATL/INCLUDE"
+  ],
+  "components": [
+    {
+      "path": "DEVSTUDIO\\VC\\BIN\\CL.EXE",
+      "file_version": "11.00.7022",
+      "product_version": "5.00.7022",
+      "sha256": "bf9f9c74f756fed96e13f7f9a4273495c7dde0a1fb968e3ef6d760ad6d73dfeb"
+    },
+    {
+      "path": "DEVSTUDIO\\VC\\BIN\\C1.DLL",
+      "file_version": "11.00",
+      "product_version": "5.00",
+      "sha256": "e519dfe6f45cc0503b7aac43d125b2f156305269b89f0dc765c40d29627c0943"
+    },
+    {
+      "path": "DEVSTUDIO\\VC\\BIN\\C1XX.DLL",
+      "file_version": "11.00",
+      "product_version": "5.00",
+      "sha256": "fea1e9fbbc2d204202f1a5ea61e5a938b17a92acda57e16dd53d4ec01c9d186b"
+    },
+    {
+      "path": "DEVSTUDIO\\VC\\BIN\\C2.EXE",
+      "file_version": "11.00",
+      "product_version": "11.00",
+      "sha256": "6d1406af5f62647347cfa7175cd7e108b838d6841a546396f29252198a14d73d"
+    },
+    {
+      "path": "DEVSTUDIO\\VC\\BIN\\LINK.EXE",
+      "file_version": "5.00.7022",
+      "product_version": "5.00.7022",
+      "sha256": "279544809e6353c8e622eb88aea94e86b0258f3c4b8a976373bf4d68a41b63e1"
+    },
+    {
+      "path": "DEVSTUDIO\\VC\\BIN\\LIB.EXE",
+      "file_version": "5.00.7022",
+      "product_version": "5.00.7022",
+      "sha256": "f8124cf4c5f0744700a4c718d79f39fa45f3781b437db4faa7d09a272ef67053"
+    },
+    {
+      "path": "DEVSTUDIO\\VC\\BIN\\NMAKE.EXE",
+      "file_version": "1.62.7022",
+      "product_version": "5.00.7022",
+      "sha256": "db18b84da26b3a3f9762a8ec70a03d1ed4e9643d01fc9767e39355c1073e8fed"
+    },
+    {
+      "path": "DEVSTUDIO\\SHAREDIDE\\BIN\\MSPDB50.DLL",
+      "file_version": "5.00.7022",
+      "product_version": "5.00.7022",
+      "sha256": "06aaaca9c928bdef790259c9c30328529e10d1ec2f77da09c4ff74de7734fe69"
+    },
+    {
+      "path": "DEVSTUDIO/VC/BIN/DUMPBIN.EXE",
+      "sha256": "1780865d7f4945e23375e01d155afe859e0c04c8b91037ec0353c901ce26de31",
+      "source_iso_member": "DEVSTUDIO/VC/BIN/DUMPBIN.EXE",
+      "purpose": "Pinned legacy inspection/build helper from supplied VS97 media"
+    },
+    {
+      "path": "DEVSTUDIO/VC/BIN/EDITBIN.EXE",
+      "sha256": "d5b6b2056e1d1539959d1ce108cf588aa506b4f7b35c27c33419970b68d1a2b3",
+      "source_iso_member": "DEVSTUDIO/VC/BIN/EDITBIN.EXE",
+      "purpose": "Pinned legacy inspection/build helper from supplied VS97 media"
+    },
+    {
+      "path": "DEVSTUDIO/VC/BIN/CVTRES.EXE",
+      "sha256": "0f82167cd888105224463feef5cadebaef970c12932597919e3033d77ed3de6c",
+      "source_iso_member": "DEVSTUDIO/VC/BIN/CVTRES.EXE",
+      "purpose": "Pinned legacy inspection/build helper from supplied VS97 media"
+    },
+    {
+      "path": "DEVSTUDIO/VC/BIN/BSCMAKE.EXE",
+      "sha256": "463ab4c647d4a5befc0da979e8387bfd78efb14ac1eee7335656b0e98adb0534",
+      "source_iso_member": "DEVSTUDIO/VC/BIN/BSCMAKE.EXE",
+      "purpose": "Pinned legacy inspection/build helper from supplied VS97 media"
+    },
+    {
+      "path": "DEVSTUDIO/VC/BIN/GUTILS.DLL",
+      "sha256": "686c3a96de9995f73e28ab8be8e24ee774d532d3f43ea34390891b0f51a51bf1",
+      "source_iso_member": "DEVSTUDIO/VC/BIN/GUTILS.DLL",
+      "purpose": "Pinned legacy inspection/build helper from supplied VS97 media"
+    },
+    {
+      "path": "DEVSTUDIO/SHAREDIDE/BIN/RC.EXE",
+      "sha256": "14a84379d318c76760bd550afaece03b5e8b39b49cbf6de7e0f7f0eac8216242",
+      "source_iso_member": "DEVSTUDIO/SHAREDIDE/BIN/RC.EXE",
+      "purpose": "Pinned legacy inspection/build helper from supplied VS97 media"
+    },
+    {
+      "path": "DEVSTUDIO/SHAREDIDE/BIN/RCDLL.DLL",
+      "sha256": "3c36f9b3d433eb5354655796659d6247684df8158b367d334969183b35454f3c",
+      "source_iso_member": "DEVSTUDIO/SHAREDIDE/BIN/RCDLL.DLL",
+      "purpose": "Pinned legacy inspection/build helper from supplied VS97 media"
+    }
+  ],
+  "profile_status": "candidate VC5 toolchain; original Dune compiler settings remain unverified",
+  "excluded_directories": [
+    "DEVSTUDIO/SHAREDIDE/BIN/IDE"
+  ],
+  "validation": {
+    "compiler_runs": true,
+    "compiled_module": "code/memory",
+    "comparison_succeeded": true,
+    "source_sha256": "d1beeb7f9d0e5fac272e43582597c6445f5ca8eab0133ded318170ace18daedf",
+    "original_build_profile": "unverified; calibrate per module"
+  },
+  "app_local_linker_runtime": {
+    "source_iso_member": "DEVSTUDIO/VC/REDIST/MSVCP50.DLL",
+    "path": "DEVSTUDIO/VC/BIN/MSVCP50.DLL",
+    "sha256": "91cd76f9fa3b25008decb12c005c194bdf66c8d6526a954de7051bec9aae462a",
+    "purpose": "LINK/LIB dependency; extracted from supplied ISO without system installation"
+  },
+  "app_local_pdb_runtime": {
+    "source": "DEVSTUDIO/SHAREDIDE/BIN/MSPDB50.DLL",
+    "path": "DEVSTUDIO/VC/BIN/MSPDB50.DLL",
+    "sha256": "06aaaca9c928bdef790259c9c30328529e10d1ec2f77da09c4ff74de7734fe69",
+    "purpose": "CL/LINK PDB runtime; app-local lookup independent of child PATH"
+  },
+  "app_local_disassembler_runtime": {
+    "source": "DEVSTUDIO/SHAREDIDE/BIN/MSDIS100.DLL",
+    "path": "DEVSTUDIO/VC/BIN/MSDIS100.DLL",
+    "sha256": "c54d1bf7bc7bf321ad8a903f083f34b0f12ec984761c0280ff9a72190798c0cb",
+    "purpose": "DUMPBIN/LINK disassembler dependency; private app-local copy from supplied SDK"
+  },
+  "environment_policy": {
+    "launcher": "toolkit/vc5.ps1 or toolkit/run-vc5.py",
+    "python_module": "toolkit/vc5_environment.py",
+    "private_dynamic_helpers": [
+      "MSVCP50.DLL",
+      "MSPDB50.DLL",
+      "MSDIS100.DLL"
+    ],
+    "inherits_build_option_variables": false,
+    "changes_machine_environment": false,
+    "loader_errors": "preflight + process-local noninteractive Windows error mode"
+  },
+  "optional_tools": {
+    "ml": {
+      "path": "%ProgramFiles(x86)%\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\Hostx86\\x86\\ml.exe",
+      "file_version": "14.29.30159.0",
+      "sha256": "58cb029e113dab16d55e1ea6015dc0d7ae544d1e6466f69e454f1d3c97924eee",
+      "purpose": "Explicit optional x86 MASM reconstruction candidate; not the recovered original assembler",
+      "dependencies": [
+        {
+          "path": "%ProgramFiles(x86)%\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Tools\\MSVC\\14.29.30133\\bin\\Hostx86\\x86\\VCRUNTIME140.dll",
+          "sha256": "e5b0e872a90f1542dd18565269381001db24322c2b78054c3a9e80909a2ea7d8",
+          "purpose": "Installed app-local x86 VCRUNTIME140 dependency; no private/system DLL copy"
+        }
+      ]
+    },
+    "tasm": {
+      "path": "tasm/TASM32.EXE",
+      "file_version": "4.0 (archive documentation; banner verified by smoke)",
+      "sha256": "0307e863a7769d944fd8621c6d9d8b859f72d6c2acea20bd970934d1c406203d",
+      "purpose": "Optional TASM32 from user-supplied CnCNet dependencies; candidate assembler, not proof of original Dune tool version",
+      "dependencies": []
+    },
+    "link5sp3": {
+      "path": "vc5-sp3/LINK.EXE",
+      "sha256": "04c892989f4cc8076ef45e033215eb7aefbdf1459cbee9b13a81f8ddb718b579",
+      "file_version": "5.10.0.7303",
+      "purpose": "User-supplied VC5 SP3 final linker for mixed VC5/VC6 direct-object builds with /OPT:REF,ICF",
+      "dependencies": [
+        {
+          "path": "vc5-sp3/MSPDB50.DLL",
+          "sha256": "730497a2cc447ad0ea91c52ed9aa1b9d21572f4ca37ce686937946c5a98f7f8c"
+        },
+        {
+          "path": "vc5-sp3/CVPACK.EXE",
+          "sha256": "62f51b0d705d10426d5b38fc6340859d0bfc829d9d93f27d12a6caa8a2ebe6c6"
+        },
+        {
+          "path": "vc5-sp3/MSDIS100.DLL",
+          "sha256": "2abf240e688910b903065c2c26321d1dc3aecb82186fdbee113a01c9ef3d8943"
+        }
+      ]
+    }
+  },
+  "external_sources": {
+    "tasm": {
+      "url": "https://downloads.cncnet.org/CnCNet_RedAlert_Build_Dependencies.zip",
+      "archive_sha256": "0ddb8c4ec0f358bfb0d60953dd158b36b9ecbf9e56dde52b8cd510612c5bef96",
+      "archive_member": "TASM/BIN/TASM32.EXE",
+      "private_extraction": "local/toolchains/tasm (component tasm-4.0)",
+      "imports": [
+        "kernel32.dll"
+      ],
+      "no_system_installation": true
+    }
+  },
+  "installation": "Components in toolkit/toolchains/*.toml install under local/toolchains/ (ws toolchain install). Relative optional-tool paths are relative to local/toolchains; ml stays an external absolute installation."
+}

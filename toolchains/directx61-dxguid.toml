@@ -1,0 +1,18 @@
+schema = 1
+id = "directx61-dxguid"
+toolchain = "vc6"
+description = "Microsoft DirectX 6.1 SDK i386 GUID archive"
+optional = false
+
+[[sources]]
+kind = "media"
+name = "dx61sdkimage.exe"
+url = "https://archive.org/details/dx61sdkimage"
+sha256 = "4ce3b6737683cb2ee4a59edd1fbc25f73691acdaa3d5b80d7135d2c0b5dd39b1"
+note = "Read the self-extracting archive member lib/dxguid.lib without executing the SDK installer"
+
+[[files]]
+path = "DXSDK61/Lib/DXGUID.LIB"
+media = "lib/dxguid.lib"
+size = 43688
+sha256 = "92944ec5d1d68779f907d9c95557a2e70d01bb32220c79aefb8b780174ebd492"

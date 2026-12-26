@@ -1,0 +1,75 @@
+schema = 1
+id = "psx-probe"
+toolchain = "psx-probe"
+description = "PSX source probes under WSL x86-64 (GCC, maspsx and GNU as)"
+optional = true
+versions = {gcc = "2.8.1-psx", maspsx = "4ffa8b5106f9780d5d4aa7609f184949433ddbbc", binutils = "2.42-2ubuntu1cross5"}
+
+[[sources]]
+kind = "archive"
+url = "https://github.com/decompals/old-gcc/releases/download/0.12/gcc-2.8.1-psx.tar.gz"
+sha256 = "e5a4fad3b93a16683fb16d1920074be5a81446563348ba759c37aced85c4bdbf"
+
+[[sources]]
+kind = "archive"
+url = "https://codeload.github.com/mkst/maspsx/zip/4ffa8b5106f9780d5d4aa7609f184949433ddbbc"
+sha256 = "ef60294812d9e4bf6f97ccac973102ebedcc233b8afbccab770be6eac104713c"
+
+[[sources]]
+kind = "archive"
+url = "https://archive.ubuntu.com/ubuntu/pool/universe/b/binutils-mipsen/binutils-mipsel-linux-gnu_2.42-2ubuntu1cross5_amd64.deb"
+sha256 = "678275fa6abda0b7fabbc55ff6a09654701a6c2e86794c7a0b6e773e663e49db"
+
+[[files]]
+path = "cpp"
+media = "2.8.1-psx/cpp"
+size = 1011076
+sha256 = "19e2a64974616878fb082857475d89d3e56592a885c41d5eae4317c3564ca92e"
+
+[[files]]
+path = "cc1"
+media = "2.8.1-psx/cc1"
+size = 3234548
+sha256 = "60d886cd75bbd7855fc7909224a15401de76bff21af8a629c2060290a073f5fd"
+
+[[files]]
+path = "cc1plus"
+media = "2.8.1-psx/cc1plus"
+size = 3855748
+sha256 = "21d79700d02ad8fe370999278080bfcd23c2ae6db7782635c4575229b9232b0c"
+
+[[files]]
+path = "maspsx.py"
+media = "maspsx-src/maspsx.py"
+size = 7395
+sha256 = "7c165d0fd32768b9e9d4ffc6f8cb685721135b2ee275545c5b49c65c9352fd23"
+
+[[files]]
+path = "maspsx/__init__.py"
+media = "maspsx-src/maspsx/__init__.py"
+size = 43458
+sha256 = "f1765804014e10e561e542e4ce5c9e196e07dd5bfcdec3a6c905570a5a059c75"
+
+[[files]]
+path = "LICENSE"
+media = "maspsx-src/LICENSE"
+size = 1068
+sha256 = "4fd8c6ef76afa63ce817a0d6627027e9ecb03c0816fa91964e4544b2119dbfdf"
+
+[[files]]
+path = "mipsel-linux-gnu-as"
+media = "binutils/usr/bin/mipsel-linux-gnu-as"
+size = 950344
+sha256 = "94d90d830672f7c176c02c20501a1a295c00c964326c1e41e72c19dea7d0744e"
+
+[[files]]
+path = "libbfd-2.42-mipsel.so"
+media = "binutils/usr/lib/x86_64-linux-gnu/libbfd-2.42-mipsel.so"
+size = 1403184
+sha256 = "5f1f50758a7c59efa63321d3f759b59d758ed459dc7065fc10512058f5bde30f"
+
+[[files]]
+path = "libopcodes-2.42-mipsel.so"
+media = "binutils/usr/lib/x86_64-linux-gnu/libopcodes-2.42-mipsel.so"
+size = 674488
+sha256 = "7f10f23bd0b6dfa22b1932f7c652b975d4296217d28e89eef5693da75232ef35"

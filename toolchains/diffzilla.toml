@@ -1,0 +1,429 @@
+# Workspace tool component. Generated from the verified installation; files are installed to
+# local/tools/diffzilla/<path>. The MCP adapter's Python packages are the separate component diffzilla-mcp-venv.
+schema = 1
+id = "diffzilla"
+toolchain = "diffzilla"
+root = "tools/diffzilla"
+description = "diffzilla 0.4.5: CLI, service, recorder, GUI with Qt, MCP adapter source"
+optional = false
+versions = {diffzilla = "0.4.5"}
+
+[[sources]]
+kind = "release"
+name = "diffzilla 0.4.5"
+note = "GitHub release v0.4.5 (diffzilla-0.4.5-win64.zip, sha256 71573c8acf784cb46b5824b948b633fc3aff51b4c79f334040b98cdb6be6042c); MCP adapter from the tag"
+
+[[files]]
+path = "SOURCE.json"
+size = 394
+sha256 = "7f0efbb65593480e696f5a618c368e47da2f913230948f6a0e5f089bf8957ada"
+
+[[files]]
+path = "bin/Qt6Core.dll"
+size = 10363704
+sha256 = "22c113a5644b875b2c85482723cd5d2e6a3a4029169778fcc78adde08ef3b6aa"
+
+[[files]]
+path = "bin/Qt6Gui.dll"
+size = 9546552
+sha256 = "19265a4e76efc12ef5f5bcf59be6c6a5b9b59ec4c89660797738bd2da7f719cc"
+
+[[files]]
+path = "bin/Qt6Widgets.dll"
+size = 6497080
+sha256 = "e6d0b7e2e697de6ad985b97f9ed8b381c1c2172fcae87b6ab08455b3b7330f32"
+
+[[files]]
+path = "bin/THIRD_PARTY_NOTICES.md"
+size = 714
+sha256 = "42c40619db5094a70998e87b6f19d13d9cc216231b92cac2d220076628d00df0"
+
+[[files]]
+path = "bin/diffzilla-gui.exe"
+size = 21489152
+sha256 = "4f57f9bc1bad28f6b699978595968f7f6b28d40bc2124333395edb3f4b424703"
+
+[[files]]
+path = "bin/diffzilla-record.exe"
+size = 107008
+sha256 = "8f717f88bafa86bceca15d9465a3a6ec86956d43a2d127813c7984d50edce657"
+
+[[files]]
+path = "bin/diffzilla-service.exe"
+size = 13107200
+sha256 = "fdd8788c53b8d7fe1e09adf28a50f13187104930c9af2395ae8a420111216ef6"
+
+[[files]]
+path = "bin/diffzilla.exe"
+size = 15480320
+sha256 = "c8f22dc02281bfd9125601d8da2daba56f401d00231eb761d5ce1c6dbdfa03bc"
+
+[[files]]
+path = "bin/files.json"
+size = 11827
+sha256 = "c2de8accb36225f0eaa5daf2664b6f19f21daf29a5f907538b76a5863183acd4"
+
+[[files]]
+path = "bin/imageformats/qgif.dll"
+size = 47928
+sha256 = "de1c1ea34cbc4156ce452023470e2145af4855128756d081d56e9a0997d0dda8"
+
+[[files]]
+path = "bin/imageformats/qico.dll"
+size = 46904
+sha256 = "af98cacb134525fab15cf2146a4e6b90266f14493e72e4d51df89a5caadea157"
+
+[[files]]
+path = "bin/imageformats/qjpeg.dll"
+size = 591672
+sha256 = "a8854ac38d2bb83e8018bdcbfc93420a876251b3d2a79933e1a3c9a8ed2a24cb"
+
+[[files]]
+path = "bin/notices/diffzilla-LICENSE"
+size = 1097
+sha256 = "602591b0a9e156005ff630d585f016e4d957789bd2a71bb4ac3886094a557f43"
+
+[[files]]
+path = "bin/notices/encoding-indexes/LICENSE"
+size = 16315
+sha256 = "85dc6f5ccb57a6fe8c33d158f9fc8fc7ee5655a5d3db2cdd131c6a3d0f48a864"
+
+[[files]]
+path = "bin/notices/encoding-indexes/README.md"
+size = 1144
+sha256 = "f10a6484c54f8fa12c81a8f7c3564a5db90771c3e54a49207da4d4e8b724db46"
+
+[[files]]
+path = "bin/notices/nlohmann-json/LICENSE.MIT"
+size = 1076
+sha256 = "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603"
+
+[[files]]
+path = "bin/notices/nlohmann-json/README.md"
+size = 974
+sha256 = "5a3b47770e7e705023fe99a52d575519b345ea4671e2904500366e164c860f5d"
+
+[[files]]
+path = "bin/notices/picosha2/LICENSE"
+size = 1064
+sha256 = "6c30eb1f37554ec4199cb82a8c86d9e7a852da78a757832bebb03ac9ddc44ff1"
+
+[[files]]
+path = "bin/notices/picosha2/README.md"
+size = 968
+sha256 = "43600cc1bf45dde5af228463bddd2e7115509bf8311e0c59bc242576084e70c3"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/AFL-2.1.txt"
+size = 8948
+sha256 = "93bb4f7417aa775bab9026cc3d0af28aeb64451fc5a8ec651876785edd8eaf9b"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/Apache-2.0.txt"
+size = 10398
+sha256 = "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/BSD-2-Clause.txt"
+size = 1276
+sha256 = "8fda146749ca071ac9cdce2e24d25444676ea48d1f9dccc2b7c15c054b717db8"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/BSD-3-Clause.txt"
+size = 1469
+sha256 = "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/BSD-4-Clause.txt"
+size = 1672
+sha256 = "83faa0d205c316ce3efeafee465b6a165914fb29595968c08dc6437021b7b6fd"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/BSL-1.0.txt"
+size = 1340
+sha256 = "3abd6471b9a9a08d65ce771143f8e278bb4c1aeb10c1c2d476935a6b049653f5"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/Bitstream-Vera.txt"
+size = 8816
+sha256 = "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/CC0-1.0.txt"
+size = 7048
+sha256 = "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/FTL.txt"
+size = 6743
+sha256 = "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/GFDL-1.3-no-invariants-only.txt"
+size = 22955
+sha256 = "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/GPL-2.0-only.txt"
+size = 18092
+sha256 = "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/GPL-2.0-or-later.txt"
+size = 18092
+sha256 = "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/GPL-3.0-only.txt"
+size = 35147
+sha256 = "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/HPND.txt"
+size = 1188
+sha256 = "67ac968431270291f5e9cd3ed76705e1169f57082ee102093b2543b28cef63cf"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/IJG.txt"
+size = 1815
+sha256 = "1cb448f5e2e6d3aca60943f4eee1a04675628dc0266a074a42bc1560ebc28d61"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/IPL-1.0.txt"
+size = 11789
+sha256 = "d5328e672fb1bff47ee18e890784541453380081cf3771bb7b3c06fc19c7d503"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/Imlib2.txt"
+size = 1986
+sha256 = "8846f2baba1a7f4c36f7ca19a923a000d8a21afa37cf0fe006f6ce88a6058a89"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/LGPL-2.1-or-later.txt"
+size = 25906
+sha256 = "1ccf09bf2f598308df4bed9cd8e9657dc5cd0973d2800318f2e241486e2edf3f"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/LGPL-3.0-only.txt"
+size = 7651
+sha256 = "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/Libpng.txt"
+size = 4120
+sha256 = "58fe669792f9b4e0740bf75ecfe90b5326128bb2ce7e27e1c342abd9db4d8ea6"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt"
+size = 1852
+sha256 = "0526625fcc746a42d3f19a0ab357d3dc8479fdbe3bfd168825498f50215c7a63"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/LicenseRef-ICC-License.txt"
+size = 463
+sha256 = "9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/LicenseRef-Lcs-Telegraphics.txt"
+size = 139
+sha256 = "c10225ebbd5191bfdd761b0d7752c785f2453ab665d6c454473fb12d254668aa"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/LicenseRef-Qt-Commercial.txt"
+size = 462
+sha256 = "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/LicenseRef-SHA1-Public-Domain.txt"
+size = 144
+sha256 = "65d86b8ec6b1cd8b8f6e64fd8710274ba00d6a3c520e00dfdcd1c3d2071f3305"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/Linux-syscall-note.txt"
+size = 624
+sha256 = "3f9e477523febab58de8b716ccfbcf02e6ef1c8e7728953905e8558637abe2a9"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/MIT-Khronos-old.txt"
+size = 1306
+sha256 = "3c58021633974f9ed3c3d445a374240a5244fd039628f4d7f6f3e674bc8e6694"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/MIT-open-group.txt"
+size = 897
+sha256 = "c55d2ab72d8a4f9e9cd8fbd1379268e575e8cfa16874affa5899b75a6d754514"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/MIT.txt"
+size = 1111
+sha256 = "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/MPL-2.0.txt"
+size = 16726
+sha256 = "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/Qt-GPL-exception-1.0.txt"
+size = 965
+sha256 = "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/SPL-1.0.txt"
+size = 23547
+sha256 = "f58f2f30909982445f97f1a61667261920a7caeab21ef5bea1b740f5b144d141"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/Unicode-3.0.txt"
+size = 1995
+sha256 = "80bb6294022d8764adb36a9d65ebb6bd94efb1865918a71e31e6c247607d7634"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/X11.txt"
+size = 1338
+sha256 = "e2936c6509784b4f0ec27bac74182393866fad9422b29a70e085ff14aba87193"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/Xerox.txt"
+size = 965
+sha256 = "b6bc52205d01e10cf43dbb7b8aec06dcaa3b21d1486e7c9c0bec329ee8244d8d"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/Zlib.txt"
+size = 1465
+sha256 = "d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/blessing.txt"
+size = 244
+sha256 = "592db1199aab67aafe4515db9808b420db122083807c5329b2f061951e79acbe"
+
+[[files]]
+path = "bin/notices/qt/LICENSES/libpng-2.0.txt"
+size = 5345
+sha256 = "7317e078e2d3b5d7ba5a6159e650945153262b44b76f6700f8e9edb261c5143e"
+
+[[files]]
+path = "bin/notices/qt/README.md"
+size = 1799
+sha256 = "1686779e68f7372cd8d2e9a4160991e9b18dcea6d9524edb3da50e3ad10dd8eb"
+
+[[files]]
+path = "bin/notices/qt/SOURCES.json"
+size = 11002
+sha256 = "1df756fc741fd0bcbbac21d682a2a5d424a3d2db577d74b0a0abff8b01625a6b"
+
+[[files]]
+path = "bin/notices/qt/qtbase-6.11.2.spdx.json"
+size = 3863318
+sha256 = "a5c6018dd0b4096e66f697ce98b83f0ac3f8c9424720e090a1d5b00125179a24"
+
+[[files]]
+path = "bin/notices/similar/LICENSE"
+size = 10847
+sha256 = "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+
+[[files]]
+path = "bin/notices/similar/README.md"
+size = 1454
+sha256 = "b31acdd23e393191f8ab3b5da2922dfe77753c1b947997f2e1f893a59869f1bd"
+
+[[files]]
+path = "bin/notices/tomlplusplus/LICENSE"
+size = 1094
+sha256 = "529bc3900a9571e49db285b0df432397e70b881cc3bf48de6667ae74ff4b06d8"
+
+[[files]]
+path = "bin/notices/tomlplusplus/README.md"
+size = 1124
+sha256 = "e014f7e1b40737b37ca64ce704656e7ff68e9448f58dab95c8ad5faa0ba77ea8"
+
+[[files]]
+path = "bin/notices/zycore/LICENSE"
+size = 1122
+sha256 = "7991ec4481a82c51d196f7440fda34c578aab51f8b9c7023935c6e03b57638bd"
+
+[[files]]
+path = "bin/notices/zycore/PROVENANCE.md"
+size = 333
+sha256 = "36474b3c14d81e35dd6681aeb04c8d690dd62637e400f0c6431fe30c2ed16812"
+
+[[files]]
+path = "bin/notices/zydis/LICENSE"
+size = 1122
+sha256 = "e5e99718209e94baaf3e9cbf6f64aa3329c9e73c63b1ab47e10f29d81974e6f3"
+
+[[files]]
+path = "bin/notices/zydis/PROVENANCE.md"
+size = 329
+sha256 = "b2dcdcaace4fe3e5236df16cca4431a869202024959855bf75f0175773769158"
+
+[[files]]
+path = "bin/platforms/qwindows.dll"
+size = 991032
+sha256 = "d94c584a18829d11fbf3aefd07e7b1e189e0cf063a0515826960037efa7465df"
+
+[[files]]
+path = "bin/qt.conf"
+size = 27
+sha256 = "d23e982f2910242a2bcdf7dabe68b036de9d2bb8ffad64fa9f86020c3ad118a4"
+
+[[files]]
+path = "bin/source-manifest.json"
+size = 3566
+sha256 = "2073ae66640028543fd5428ead1c937966f20a50b3913518036512484c049d37"
+
+[[files]]
+path = "bin/styles/qmodernwindowsstyle.dll"
+size = 240440
+sha256 = "f6b88d403d7175f5b830d4958264690e5c8bbaf0148e1ccf42d52704b0480792"
+
+[[files]]
+path = "mcp-src/LICENSE"
+size = 1076
+sha256 = "3d795096e26388c65eef22805d018815276e335fb2b696d0212edc5b33021a16"
+
+[[files]]
+path = "mcp-src/diffzilla_mcp/__init__.py"
+size = 93
+sha256 = "e6f155c40b13744f337477ce643b1c5fed52b11135e6ac275deb18ace3b7ac87"
+
+[[files]]
+path = "mcp-src/diffzilla_mcp/__main__.py"
+size = 6225
+sha256 = "3763a485a26770ee4c2b927468dd12e5a007089f9c825b78ef6f8f6e7e4835bd"
+
+[[files]]
+path = "mcp-src/diffzilla_mcp/backend.py"
+size = 14949
+sha256 = "a1fb76681d0240ea9cf437dd8b1f39411f829f9a34b6a108e4823e16a92d2795"
+
+[[files]]
+path = "mcp-src/diffzilla_mcp/bridge.py"
+size = 2435
+sha256 = "61d0471e1130e1dcceccbf92c48880fc6c2626fc1fa72cf8f94d02feac5c5608"
+
+[[files]]
+path = "mcp-src/diffzilla_mcp/connect.py"
+size = 8384
+sha256 = "fd6444281bfc004c4475814de8b63271bd3e8d541556080684ceb7a44b028656"
+
+[[files]]
+path = "mcp-src/diffzilla_mcp/schemas.py"
+size = 43071
+sha256 = "bbb4cc88bb77a99e6c1990cdce5708862b913fd7156b2d702b909d6e24eba5cb"
+
+[[files]]
+path = "mcp-src/diffzilla_mcp/server.py"
+size = 23698
+sha256 = "d174f419fe9a7a62616e4c20ba9c6cf7398c8718205332cfe4aa4d66a36ae794"
+
+[[files]]
+path = "mcp-src/pyproject.toml"
+size = 441
+sha256 = "2bc4c0b6d46349ccabb8f61582793148766b484778b0c7ff67329e7ddd9bf69d"
+
+[[files]]
+path = "mcp-src/requirements.lock"
+size = 626
+sha256 = "77d5163f279920056787bc8d0f7c7544a69e00200be3d039d8a0c89917ba73e4"

@@ -1,0 +1,47 @@
+{
+  "root": "vc6",
+  "basis": "Existing user-specified VC6 installation; component versions identify this installed mixed front/backend, not original Dune provenance.",
+  "components": [
+    {
+      "path": "VC98/Bin/CL.EXE",
+      "sha256": "0c4a635fc6229d70a153295158b2a6f306c4ef5af19ca5d43902f7c7ab17c52a",
+      "file_version": "12.0.8168.0"
+    },
+    {
+      "path": "VC98/Bin/C1.DLL",
+      "sha256": "d1b25d84da1d3d0d460996ea298488cb183b857e1b90628147983114ac4ab55f",
+      "file_version": "12.0.8472.0"
+    },
+    {
+      "path": "VC98/Bin/C1XX.DLL",
+      "sha256": "28c355499c2f8090910624734faff31fe719a69a8aac7dd44b2ce64addf96ee2",
+      "file_version": "12.0.8472.0"
+    },
+    {
+      "path": "VC98/Bin/C2.DLL",
+      "sha256": "a0cc45f83fd0ed009aa4f43df5598105a1049ad9675de0b1089be7cce7d3c153",
+      "file_version": "12.0.8447.0"
+    },
+    {
+      "path": "Common/MSDev98/Bin/MSPDB60.DLL",
+      "sha256": "16e25634d8a886c6cd5e5a566815105d815d063cd2d0840b8ad7da7e623309b9",
+      "file_version": "6.0.8168.0"
+    },
+    {
+      "path": "VC98/Bin/LINK.EXE",
+      "sha256": "9672e578fdfaa43bdb8e9c16071682988665cb90bba2904bf02f6a5576d8ffbc",
+      "file_version": "6.0.8447.0"
+    },
+    {
+      "path": "VC98/Bin/CVTRES.EXE",
+      "sha256": "83b602ed8e69e979fc9557f482a4a4c6c9a97b4ad67b879aedeacd2b09e5b20b",
+      "file_version": "5.0.1736.1"
+    }
+  ],
+  "headers": {
+    "files": 993,
+    "tree_sha256": "a606e508a9263a9878e836e6b874107a711de6856e2774517b19e1cb060b0559"
+  },
+  "final_linker": "Default: separately pinned VC5 SP3 LINK with VC5 SDK/runtime libraries. Pinned link6 is an optional diagnostic alternative.",
+  "installation": "Relative to local/toolchains; installed from a Visual Studio 6 installation by ws toolchain install vc6-compiler vc6-headers."
+}

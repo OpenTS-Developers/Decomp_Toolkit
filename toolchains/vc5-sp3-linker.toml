@@ -1,0 +1,43 @@
+# Toolchain component. Generated from the verified installation; files are installed to
+# local/toolchains/vc5-sp3/<path>. `media` names the member when it differs on the source media.
+schema = 1
+id = "vc5-sp3-linker"
+toolchain = "vc5-sp3"
+description = "Visual C++ 5.0 SP3 linker (LINK 5.10.7303) with its PDB, CVPACK and disassembler DLLs"
+optional = true
+rules = "compilers/vc5"
+versions = {link = "5.10.7303", mspdb50 = "5.0.7113", cvpack = "5.0.7113", msdis100 = "1.0.7103"}
+# Optional: the Dune makefile currently links with VC5 RTM LINK (the SP3 line is commented out).
+traced_by_dune_build = 0  # files opened by a full build, unit build and link audit (2026-11-22)
+
+[[sources]]
+kind = "archive"
+name = "vs5SP3bins.zip"
+sha256 = "82762e1250d38c34407d4e2b7040bc1d2110103f09efe3bdd78cd1d3f2283adb"
+note = "SP3 binaries; members at the archive root"
+
+[[sources]]
+kind = "repository"
+name = "archaic-msvc/msvc500sp3"
+url = "https://github.com/archaic-msvc/msvc500sp3"
+note = "All 4 files match by content (git blob hash, 2026-11-22)"
+
+[[files]]
+path = "LINK.EXE"
+size = 464896
+sha256 = "04c892989f4cc8076ef45e033215eb7aefbdf1459cbee9b13a81f8ddb718b579"
+
+[[files]]
+path = "MSPDB50.DLL"
+size = 174592
+sha256 = "730497a2cc447ad0ea91c52ed9aa1b9d21572f4ca37ce686937946c5a98f7f8c"
+
+[[files]]
+path = "CVPACK.EXE"
+size = 74240
+sha256 = "62f51b0d705d10426d5b38fc6340859d0bfc829d9d93f27d12a6caa8a2ebe6c6"
+
+[[files]]
+path = "MSDIS100.DLL"
+size = 127760
+sha256 = "2abf240e688910b903065c2c26321d1dc3aecb82186fdbee113a01c9ef3d8943"

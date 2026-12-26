@@ -1,0 +1,2244 @@
+# Toolchain component. Generated from the verified installation; files are installed to
+# local/toolchains/vc5/<path>. `media` names the member when it differs on the source media.
+schema = 1
+id = "vc5-headers"
+toolchain = "vc5"
+description = "Visual C++ 5.0 RTM C/C++, Win32 SDK and ATL headers"
+optional = false
+rules = "compilers/vc5"
+# Whole header directories: a header subset breaks as soon as source includes another header.
+traced_by_dune_build = 94  # files opened by a full build, unit build and link audit (2026-11-22)
+
+[[sources]]
+kind = "media"
+name = "VS97ENT3.iso"
+sha256 = "4ed82c2bfa4a1c84ca68ffb25d776c17837dbf05aea05c7c3f947698d49abe93"
+note = "Visual Studio 97 Enterprise disc 3 (Visual C++ 5.0); files are plain members of the image"
+
+[[sources]]
+kind = "container"
+name = "Microsoft Visual Studio 97 Enterprise.7z"
+sha256 = "7b7a414004a7244f3f93628b0ba6e02e98d4db508b41fcfedf38217294a64a76"
+member = "VS97ENT3.iso"
+note = "Four-disc archive; disc 3 is extracted first"
+
+[[sources]]
+kind = "repository"
+name = "archaic-msvc/msvc500"
+url = "https://github.com/archaic-msvc/msvc500"
+note = "All 443 files match by content (git blob hash, 2026-11-22); layout differs, so installs match files by size and SHA-256"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ACCCTRL.H"
+size = 8711
+sha256 = "45f3c8c40516b2d79c5a5c9dd6a1dadd65467d43559ae31533ca2acbacdda47d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ACLAPI.H"
+size = 14090
+sha256 = "07908c09c3e9c4567e00e27090ac8c361a99df251f42461b67124349f0ed0c2d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ACTIVSCP.H"
+size = 45596
+sha256 = "45c24b1434f07d89ded2b99230fbf95d1b808a9784ec0d43fc4cdb7656f370f2"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ALGORITHM"
+size = 47468
+sha256 = "41901844babe0db68e268850cbd1db6c1feecd1e3ae3e5f56310acdb948d4cde"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ALPHAOPS.H"
+size = 43059
+sha256 = "8f23d46ca4f3051cca08c7af5cfc422ff472f9668d20f2eeacc767f8d2aef4eb"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ASPTLB.H"
+size = 17564
+sha256 = "9071e838db4c6c037db8e9a7659dca8e3760fcf4287d3c41246a26b63a0f873b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ASSERT.H"
+size = 1469
+sha256 = "f6757fd6b3cbc1c006b0e6cc59d3c88e7632afb8a9231302c6a75a0a1f13a10e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ATALKWSH.H"
+size = 4608
+sha256 = "53dc5ff565ae7fcb60cf38a6ea4a895dab1754e5294620ad3d93f3cf37e1bb21"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/BASETYPS.H"
+size = 8965
+sha256 = "fca871a31d737543ffdcf5e97cee2d488b187fcece2b8395f04a10cf681c3ef9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/BITSET"
+size = 6965
+sha256 = "7ae65413621f0f6e6808cceee38399651606afd93a27b56075fd6e8e9ddbd235"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CALLCONV.INC"
+size = 7004
+sha256 = "044e0712a074c7fd61e1a4ca04fac1ff860f028d289c92e320b01cc9c7690bb5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CASSERT"
+size = 188
+sha256 = "56c695a41af2060ad94c0c901db4dcbbcfbfda4dc028d5c3440105de96413f1b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CCTYPE"
+size = 359
+sha256 = "7b568fed41ef6f72b3520df855f3c3a06a85dbe149a7847a9b67133fdb9c9fbf"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CDERR.H"
+size = 2197
+sha256 = "da0d72c38f6268810b94f721845fb745979f290b2813e40796b7ea8f76fff2b0"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CERRNO"
+size = 359
+sha256 = "6bed50c01a35fff4df403e50f640522ccdbc644a8f872436e5576b99e7b8a61a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CFLOAT"
+size = 245
+sha256 = "a534e0bc21a7268139f8d0ec51a1122b348f589da6ad62e7fcb8b53f31161987"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CGUID.H"
+size = 3497
+sha256 = "8febc26d3a317c29a53e1da0a7e9af9bf1e44c6e91b695970c8e860e90e08669"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CISO646"
+size = 250
+sha256 = "52f20f09e7a25c28fd4bf9e53d1fe7d6770844fbf3984f2ed8456580bf60004a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CLIMITS"
+size = 250
+sha256 = "61d46a2f883cc6882b9aff02b0d923e9f69f563b066df3e6d64a7b929c439946"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CLOCALE"
+size = 365
+sha256 = "df430fc4abacbd0199f02afd5f39effcf51ddff440f2641ad9e726a96bd3fe10"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CMATH"
+size = 353
+sha256 = "cf1bbc98d84078b6e7a7b3fd25700d2faec759a73f7d6486f89b9ed2df467b2d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COLOR.DLG"
+size = 2820
+sha256 = "baf7d9b08e05d238c53ecf2535a6aa56cf36f9053023b90f8281f4abed93043c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COLORDLG.H"
+size = 1434
+sha256 = "5d64b0d0d07a71626474b4b619b14ec43bfbc5a5f44a7a07a32dea78d045b66f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COMCAT.H"
+size = 32382
+sha256 = "5d696fa9d4c4d1c758556c39840a6b3fb404ac252d5ebc197631c70f7b36e141"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COMCAT.IDL"
+size = 8208
+sha256 = "69a8f70477159cf96bc6ad326ac10e77b9dfe4e02b5b369b624fabd6d2bc891e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COMDEF.H"
+size = 39062
+sha256 = "6ade1790ce0097c080aad952be6b62315c98ecb7520f3467d28282aed40f21ec"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COMIP.H"
+size = 22023
+sha256 = "13ce52105b96f8bc4a16350db5cf69c5267150668849525dfb99d7ed1aa1f08a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COMMCTRL.H"
+size = 131448
+sha256 = "26b73003620e834199fb720217653df8a3979ae49a071a6d6824a69c54a1e55d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COMMDLG.H"
+size = 28166
+sha256 = "b7a108e6a73169d950e27f5e6cf66c673f52ec4b22088c8072fa3d88f962ec3d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COMPLEX"
+size = 11046
+sha256 = "51e6fc1ba858c35eff1d7be5743beed00968d56c1886fbb4bc77e6878b0fb665"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COMPOBJ.H"
+size = 435
+sha256 = "7913bc2b8b5c035672e726527e4a78acbab6de5b987c963b3b117b8531dd7084"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/COMUTIL.H"
+size = 43037
+sha256 = "5c8095387b38ff3c9e0501aad521f7bb29dc358fa9ea6433e9fa4b1b5add29d5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CONIO.H"
+size = 3183
+sha256 = "79bfd3396b000e5a5ee30e034bf80e96e35ce121544f155875f12394a8252581"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CPL.H"
+size = 8282
+sha256 = "64484adeec3e31f90dc94668a3c79e35b74457a55eae53ee29de47648c864c78"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CPLEXT.H"
+size = 2158
+sha256 = "3444cbd742a3e183f9e682a79ba9c65633e90a5f3f37146cddb6a52991debdf1"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CRTDBG.H"
+size = 13860
+sha256 = "b65d37a39192705ec50e1dd5275583e8f7a02a2048ca856a11e804b9d3aaad7d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CSETJMP"
+size = 364
+sha256 = "649eea4b482d52d180bcafa3af07c4b90e690fb21b0a2467f1860697cacf639a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CSIGNAL"
+size = 365
+sha256 = "a4e3b18fa2644d31ebf2f2ddcebc6f0c5bcc26c0af6b45d6a0f60db4e6cfe8e5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CSTDARG"
+size = 365
+sha256 = "5dcb65b25f6052e1092cf493b72739a63a34545c4256a91d398838953c0d9486"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CSTDDEF"
+size = 365
+sha256 = "e153c441cda216a63af0ea08b11f5a57a5f1b96a4726af9c0cd303a6cae20f14"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CSTDIO"
+size = 359
+sha256 = "6a9ab8e876a1c25a7d211f750f678dba5af2387f48126e8440460c97f3038b1c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CSTDLIB"
+size = 364
+sha256 = "13d25758fec7be0633815c5eca0ea64b708839a30778c305e8fc5902649244b5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CSTRING"
+size = 365
+sha256 = "1afed0b445f35093580a2a58ccf11af85574ee6208374e35de2bc0f6b044123d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CTIME"
+size = 327
+sha256 = "2b5208fc5396a396efc439d74a6a48604a2f2e4c3c5a4a98b0f96659907d0f20"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CTL3D.H"
+size = 2673
+sha256 = "dfae25124e38b73657575c104325f15caa229562b8aae285222ea048fff8ede2"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CTYPE.H"
+size = 12848
+sha256 = "0e78f9365bbefc267bc828eb62a284b9e264242735e1f8d62978a1d41a8aabf6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CUSTCNTL.H"
+size = 8537
+sha256 = "2c87897545c78a92cdfe7479adc892ad6b989a32acb6916208e5ffff630bcd50"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CUSTOMAW.H"
+size = 3368
+sha256 = "2af711c0b47049a66fcf35d421ec479eee4a9d5d0c1af4b36deab5f7179bd661"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CWCHAR"
+size = 359
+sha256 = "c2d3322d1e4e75e6d82a42498459a6352a6fb19a0169ceaa041d9c61654f0b4b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/CWCTYPE"
+size = 365
+sha256 = "1862b3fc2e6aa48147072f8e82e5e7e533c7e744ea49d98c08a24c4630df4834"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/D3D.H"
+size = 18414
+sha256 = "7e0b47e62ee61ec33b6c147e59faac1fbeab66672c643f7d6b46f939f7c17afe"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/D3DCAPS.H"
+size = 13527
+sha256 = "b21928defb7ca29d013d21bd0d3c5b475b88378c037d374066b26023352f8685"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/D3DRM.H"
+size = 5488
+sha256 = "7297a094c5fbab3b69c47e541c1d266021f1d093d5351f339866fc5f5e59b9c3"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/D3DRMDEF.H"
+size = 14133
+sha256 = "9903e5646c0130c6e5c1cbbc6895546b382212ede63c4f2c0cc52318e104a7a2"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/D3DRMOBJ.H"
+size = 32372
+sha256 = "141c8d1b04c109fb69033102d5fa3d46dd93393cd6703cd2c74575546cb1128d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/D3DRMWIN.H"
+size = 1180
+sha256 = "38b3f384697e7f5037c2d2efa0f884e0243a17705d5b9f7682e33d61c7f0fe9d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/D3DTYPES.H"
+size = 31957
+sha256 = "faa7c8bb2870b42ef0b65adf50c252ee836bc0694c54f0afb3f2eedb5afd1b62"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DAOGETRW.H"
+size = 5143
+sha256 = "7a4d346034b4013fa48029d0fa1e82d325ecaa3645a723dc85bbc71aac1b1c02"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DBDAOERR.H"
+size = 69776
+sha256 = "64eecde0de7889b0cba8f18fd93cd426041573507af432c49f480bad1a53e6dd"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DBDAOID.H"
+size = 11933
+sha256 = "f112603f59e21a8fdf88f6d35d69f2d8429a63dd53e74751c3388594dac399eb"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DBDAOINT.H"
+size = 43043
+sha256 = "e8bd9cf42025a88ae696ead7a6c5caa43ab0f8df1b7d175808778a03628bad28"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DBT.H"
+size = 10633
+sha256 = "5964be6758af30fca3af08cf1f787aec21e6ca749bcf17f652c26f07c8f1e4b6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DDE.H"
+size = 5072
+sha256 = "ef0fa2aa9775651ba62e96ea1ebdad1f038b0c220d5a2faa3fabe2bfd0f99758"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DDEML.H"
+size = 17868
+sha256 = "87280ef211e489bb59249143d61953843aa7b733a3f524b8face8731d59c0c75"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DDRAW.H"
+size = 102313
+sha256 = "fcaadaaf15d5ee85db3dd6a40f1eee2f0dd7aabcecc494579022c55d063ecf34"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DEQUE"
+size = 16456
+sha256 = "a2bea641a5569a34b5c491ccd5efefd4336c6957b21d4552b20bd0e19a2f1a19"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DIGITALV.H"
+size = 37699
+sha256 = "69a1c91738c1d460c60ff2b80434461681c99fe8c2d158575f4c6fbbdf89f192"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DIRECT.H"
+size = 3595
+sha256 = "594f853ea9c5225e76f61628d18e888078c74ff36fbad99ba5a6a3a901d0173d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DISPATCH.H"
+size = 437
+sha256 = "a5008f3f35a55cb94d7cb673141adad53c9f133996a9a9db09866654de0af1f9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DISPDIB.H"
+size = 11161
+sha256 = "8b9e4a1238df814d60b2abf9e340a677e7f354d030e21a20b9621059d992b681"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DLCAPI.H"
+size = 33975
+sha256 = "c98cae26f503b5285e465b2fd40e0fe1a6344a44d5bb5bd00e876f20dd8c1dda"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DLGS.H"
+size = 5692
+sha256 = "574abaa60ee96ca80c660badf12201a26d705f0aa0d2fd8461b3dfb2f3a64c44"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DOCOBJ.H"
+size = 51721
+sha256 = "bfba172e610e738e0061fbc0409a4430cc4932cac446c89af71995d3477cbf99"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DOCOBJ.IDL"
+size = 19123
+sha256 = "f8bfcb9c0e8524d846dcc99c486edd2129e0d099cf7acbf39911b6011edd3fdd"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DOS.H"
+size = 4605
+sha256 = "4981e802ac854a6359adcbf816628f6b90e6cf48eb5adb2d4314d05b21bfd6e4"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DPLAY.H"
+size = 10913
+sha256 = "1f8918161fd2f2e0b0c1cac127d966cdf89c31b161fc3e5319123518a87f6c86"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DRIVINIT.H"
+size = 34
+sha256 = "0d2c7be7aa884cf5573c122e433e8df33b647447fa6e0b2ec9e0ddbbd7f28b2e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DSOUND.H"
+size = 13356
+sha256 = "e1d10405620bf8fb08d355662c1b559b1348ae8d51ea95c38d56b6f45c68a085"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/DVOBJ.H"
+size = 424
+sha256 = "0fc0caa16a2b592a2b7f04ff073a346d9805bc4d613563ab5b7a5096442526ad"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/EH.H"
+size = 2144
+sha256 = "a3378d833d0c3d8451c58eca1b71ab490ec748afc7372dc0736547afcc2184e0"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ERRNO.H"
+size = 2641
+sha256 = "dff125d9d58872046f8a107be6e01041411e9514b6c724350d80a1df1d1f48fa"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ERROR.H"
+size = 14337
+sha256 = "d2e012762f9dd8c96769d25583580be1f8d41e9fcf3c05f722f222496abc1be5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/EXCEPTION"
+size = 1977
+sha256 = "f646ee34b6b4a8ec3344156a9f760c76e7305b2fe35b14e36533a80a0274de21"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/EXCHEXT.H"
+size = 30413
+sha256 = "35439a25719a333ed0854f522be9a44d77cbf92a6a4e86861c0f9a6a083b99c9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/EXCHFORM.H"
+size = 1796
+sha256 = "ffd578bd596996bbaa6ec30439bc4b5e2c328c0839d7fa4ace1cc212392c91b2"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/EXCPT.H"
+size = 3960
+sha256 = "f55feba8c0b082fd6fcb4b0c4994f45524663268201caacdd6debe7a11c57f40"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/EXDISP.H"
+size = 10024
+sha256 = "b0633cba55043a77fd0ec9982f6a1b7b7e106cc4c41a85baef4b8203bf8b11a6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/EXDISP.ODL"
+size = 15586
+sha256 = "78675f86ccf35b33878e0188f77f8a3111c22931d2370b40896cfe16be23088f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/EXDISPID.H"
+size = 1518
+sha256 = "4d39054158733a3c66a2b9d6b53694f5bb481a681b86cf47f88c744fc2b211aa"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FCNTL.H"
+size = 2292
+sha256 = "4ccffd15f6f3e0570a0e455f1ab6b8fc81d37dac647185ebcd1d2196052c74d2"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FILEOPEN.DLG"
+size = 5133
+sha256 = "5507b4307e43eb88ebb178a2fa54805888d53bdfca6b3455713a3357b56d3c5d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FINDTEXT.DLG"
+size = 3559
+sha256 = "b8392e762ab4cf456d2007db827b0647b00e5f1f000d4c37822c64a4f176b442"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FLOAT.H"
+size = 11052
+sha256 = "aa957abe36ac55b78c089bf48801c91bbd93e9de354397f64e2654a5a3a7e4dd"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FONT.DLG"
+size = 6888
+sha256 = "1a4232b72578392bce8e170acd090b3ab022f505ab7147216b94bf8a7340b76b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FPIEEE.H"
+size = 5260
+sha256 = "8b01c7d1b400066867ebe898fed30a89de2db4d9befa023516c4112d77a41a15"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FSTREAM"
+size = 10140
+sha256 = "f7eb9138764ce83cc382d95cce9497d69bfb527c5c7b0ae995a78888298cff5c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FSTREAM.H"
+size = 4619
+sha256 = "f138c10a0fc1888ff604c9f4e97edb1dbb262246a98d5d4ba3063d212c9d2149"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FTSIFACE.H"
+size = 6789
+sha256 = "07251f77faa8bf835e3ba2de0719a1bbdb43bd2a1dec3449ddb1ec9222d06c94"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/FUNCTIONAL"
+size = 9374
+sha256 = "c2922479832bec8ddd2926c2a877958b1f95071d9c09f4d1d2ff061a85df7ac3"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/GL/GL.H"
+size = 68392
+sha256 = "93cc5ddcb29e60a8ad0a12e0f334c385a89e9b3c5ce857bef7a3acf735ab222c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/GL/GLAUX.H"
+size = 12024
+sha256 = "83b4f23cc2674ed2b25b1fe3d4ead8745ea17ce144186e358680470b6bc8c25f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/GL/GLU.H"
+size = 18282
+sha256 = "af02601e8df6c95eb96099793a33e600dd316b0f411127291ae1fc3a1136fe90"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/HLIFACE.H"
+size = 1879
+sha256 = "fd627e94281d4e340ba8544e42b8eaa8f42b6c751abbeb33fc60e7a05b4d17f0"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/HLIFACE.IDL"
+size = 1364
+sha256 = "1b2cf4d9214fd91deaf37ef3c6a21ea958459ed87878bbf91d7b6ee353e9a9cd"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/HLINK.H"
+size = 69266
+sha256 = "d7c2fbf6d77fbf274b60084afa02b060b443aa8b0cee567bf6a0a812e86a738a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/HLINK.IDL"
+size = 26488
+sha256 = "a450ee99907eb09d5bb5e42261d96ca885cf9b8904e1626a9fa01517d68193bc"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/HTTPEXT.H"
+size = 7775
+sha256 = "464ed8967979f1ccc5e5771570359f5412eda0994e063078d855165c3830a3c8"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/HTTPFILT.H"
+size = 12861
+sha256 = "d2b3c7ee29eb4c4144abaa5db5a204d0f86e8ade94b6d890adbae8cc70dc0897"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IDF.H"
+size = 12538
+sha256 = "db60ad385ca576966be3d8f722523477163d348d54ce906f9751aa90194e6934"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IDISPIDS.H"
+size = 430
+sha256 = "71c864fa88de2ddec64f1b96aea7a74b546f2f1d5dd1cda71362a31ffeaec650"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IMAGEHLP.H"
+size = 23452
+sha256 = "78c6337d7dbabe872b57ee452cf84c94222271273e6c9bc98a4f74043fcce034"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IME.H"
+size = 6939
+sha256 = "af56172311d024c4dd77424ce6e89e82adaf2aa620627d7abf954bb86b239ecf"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IMESSAGE.H"
+size = 8229
+sha256 = "3f25d1f243b4e7143e14e81100c39a5071187e91c5d425fd53c0d0c615e22e05"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IMM.H"
+size = 20961
+sha256 = "d024b7cd9fd5db3fd5dbcf1431e0eb3744c1710409a790c40e6c44c4f1d83e5a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/INETSDK.H"
+size = 1892
+sha256 = "1f2cff813ad986f7217188ccaca50881633e5c9d024e72d21da362f71ce3569c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/INETSDK.IDL"
+size = 1313
+sha256 = "10c85605dd2d4c3e6d65547e0430dcad28f1637138398a877b7027a0b9f323d8"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/INETSDK.MAK"
+size = 20724
+sha256 = "626044b18b5d7379aee72cec1706cebc8f50b92fbe335f9ab68d1a376f9d2cbb"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/INITGUID.H"
+size = 1442
+sha256 = "4008c88eaf8b849999b778e44666f848921758b32246e6e0ba935671a86a7b16"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/INITOID.H"
+size = 1467
+sha256 = "18cfaa4737a88d7a4395c6e88dc700280cdae96f5f1312d0ba84c09d0520f62e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/INTSHCUT.H"
+size = 15073
+sha256 = "c3f57e74c65a34ac3d8ec425cb41df20aeec4f14fe18dab57ab394fccbb909c7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IO.H"
+size = 7986
+sha256 = "0927a968494cdf433a43a1bb92cc4ee0a80dd660820929236ef26dcbef38935e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IOMANIP"
+size = 1953
+sha256 = "25c4f85f6168606c0504615501cb08b00f0e824d04bede54c0ac80b18374e5d7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IOMANIP.H"
+size = 4408
+sha256 = "50c19e3333e05bb429ceb7395b54adbcbe4a0c5b3229c049a71029fa1081f2aa"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IOS"
+size = 4793
+sha256 = "4c267f447d42e429e88567e0e3cfab0dcfe9ca8e17e02f162cba5e404442334d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IOS.H"
+size = 9101
+sha256 = "399c87da6fbe34ef30990044c4bf09dc51fa034612f382babba5f69a921af8f7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IOSFWD"
+size = 44692
+sha256 = "6e6d774920d166332c56d69ffbf0c623fcf6ed8dd5b72cdd7baf2a35d8360b28"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IOSTREAM"
+size = 786
+sha256 = "3e7a5db3d5f73f8fa0566030cf328778f3f3817e98bbcf3735933339e930aa2e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/IOSTREAM.H"
+size = 2373
+sha256 = "75cc4364a744bc13c322d712b644a767ff3fdde38f51f96679d9d500a0595d48"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ISGUIDS.H"
+size = 747
+sha256 = "0ab47057550749189fe6876d46c88642cfdd1e0908662c4481f8358b6d09109e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ISO646.H"
+size = 419
+sha256 = "e1b90de971d1449dc458500c5e18c0928eb43c64454270897717b8130aa0a7e6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ISTREAM"
+size = 15575
+sha256 = "3febba826551b8cd25fa4903b5c3d8b14d064125db6cdb85682cb1b11445f6b7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ISTREAM.H"
+size = 6626
+sha256 = "f8e0d07116c52e690d02d6cc32477988cea7483c75c1befcbf68ca65809d15d1"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ITERATOR"
+size = 8094
+sha256 = "e938637531f7706456d93cf7e0adef0044683db072b9296b97e2cb120958cb4d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LARGEINT.H"
+size = 5279
+sha256 = "3972d7ba09d2da646864367ddd2876e478515c9bf126b0dc10025130e54891bb"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LIMITS"
+size = 14116
+sha256 = "13b2d241d3c4d97c643d30c0a2d139784dd3be6bb92e8c4d3093a9b95042628e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LIMITS.H"
+size = 4133
+sha256 = "2368c986017e48c5b4c1f769c9395568b43c47959099cd8d60249211893d4123"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LIST"
+size = 13252
+sha256 = "6e768e0959c92851b56a630a4a04b9404d01470e94879a3aeaea45610de02711"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LISTING.INC"
+size = 1034
+sha256 = "418ac5c56584f355256bbe754626d0f3568ba7ba82131c47bb11194ca669b15f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LM.H"
+size = 1284
+sha256 = "cbe1d0a0a56696855f32082c30ca02034c0e04032f69cd6270448e8f5d83e888"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMACCESS.H"
+size = 40810
+sha256 = "dc5a5a9cc5e77def83681e8150dff07dfe9ff9918ba3d4547e43f4a70a45c833"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMALERT.H"
+size = 3738
+sha256 = "5c9bbded912cfca468f362ee5c8fed4dee87fe993203a38ba35100eebf082166"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMAPIBUF.H"
+size = 1321
+sha256 = "ca903051f98c3ce5a50eb8291a27ecfa776a13d61d1587a0da4f2e540c9410d9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMAT.H"
+size = 3576
+sha256 = "11a5e61ab82bc7206f70ef6a987f88ee495de374ba51a2b634858bb52bb635b8"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMAUDIT.H"
+size = 10910
+sha256 = "121016f8ea5bc85d3389bad0385d167bb01461ac4c84e7a0c80e2e07c2cd373a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMBROWSR.H"
+size = 5967
+sha256 = "2dc7950ed0e0506601f7435d0d04ba25e5716882afe79aee82f2c62208d2a2db"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMCHDEV.H"
+size = 5439
+sha256 = "93e0df9651e42226ee2e7b175ad04193661204088134ef3c156b85a178fad7d4"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMCONFIG.H"
+size = 1698
+sha256 = "65877d1b262d4fbacc28c3ea1398917f0cf3f5d14eafecbaa54ad5764cb17ee4"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMCONS.H"
+size = 7239
+sha256 = "923713e3ec51e5299d20aa3f1e4e09f5d99f0ae7bc599f5582f65e959137f025"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMERR.H"
+size = 36393
+sha256 = "864174ba8606936bea149afe7629cfe816d58558f6067491a6c1dd8b95aab7bc"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMERRLOG.H"
+size = 38479
+sha256 = "dd871006a8485094c475db66ad851c10db9298f2769a7c248b8d6cf67595ae5b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMMSG.H"
+size = 2125
+sha256 = "a7efc68f47c9943708433e1f15c078406c409e239fc7c809c6a0ab55207dea76"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMREMUTL.H"
+size = 2921
+sha256 = "3f455e341bf2733ccc26bf95daf338fed9601c68605f1253b08d1ddcf31d6728"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMREPL.H"
+size = 6726
+sha256 = "a8ae7deeed5c501f39624146818cfd9a31c67d90b25879f732255621ac5415d7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMSERVER.H"
+size = 47741
+sha256 = "1eedbcd1df303194166197c18590241d72e7de8f4a1344a642a8c58ede771c5d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMSHARE.H"
+size = 10475
+sha256 = "7cc14a50f1d238dc13b45f07617a80a7d64b2a44fadcff7bede82d03cf595a88"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMSNAME.H"
+size = 3065
+sha256 = "050bf8e368afe2727adaf59ab76718f8aecbcfbc1e19dfb68dc45f50b84ed959"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMSTATS.H"
+size = 5134
+sha256 = "4465700522e10915e89d13b4206ed571ce473a69f4625fa05887195cfb9688ff"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMSVC.H"
+size = 13334
+sha256 = "2539ce4ade3269deeaacfb957cc6bacb2787f8372a817119a277e5a173c68e3a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMUSE.H"
+size = 3641
+sha256 = "8d119dbcd6a3cd75cb35bd039d027b24cc87190ed652f03e6ad84cc0d1759a3b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMUSEFLG.H"
+size = 676
+sha256 = "ea49d78a242d33cd5617c1e57789e482e8080c21155179631ad1d209bb15ddd4"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LMWKSTA.H"
+size = 16742
+sha256 = "9c095b97e4f77f724e7652c968d1117a0404c2e4df379047a79d85757c630778"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LOADPERF.H"
+size = 1407
+sha256 = "a61ab28ff95073a8e23fdfb9e08622f074fc79c49ee4ece4e878661358297a2c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LOCALE"
+size = 6626
+sha256 = "13cadb6651fda4b61bda77a16c4ebdda05bcba90c88be7c5a1cacd2a7135e843"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LOCALE.H"
+size = 3308
+sha256 = "79a020c7b8546e5ec7fe16869c224c5958673ee1270e55f515db41a90d30afec"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LSAPI.H"
+size = 11774
+sha256 = "fe25cd15619096ee2691be90827a0a6a7e782b07fedc1dfb031fcf412376d1a5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/LZEXPAND.H"
+size = 1679
+sha256 = "a425be116f26a76708161a4ce687ab3cd3d4aa60efae9cb818f5498a60b9c452"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MALLOC.H"
+size = 4429
+sha256 = "20ff8cb5dad5d7e5d3805f6f5ebd09cf28ba4ad934b9eae18d31957080b17243"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAP"
+size = 11291
+sha256 = "e7cb10ca3c85fd08b7640773493fe0a628bab887caf8b448c055d1a9eb8397f9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPI.H"
+size = 11857
+sha256 = "d6f33a2165294f2c107f927aefc13aa6f513efef35d94f76088e96f77e314df5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPICODE.H"
+size = 10528
+sha256 = "25ae02ef56360267bda70779e86695879919b16655b969fd4adae9e00fd818ab"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIDBG.H"
+size = 24876
+sha256 = "dce70699a3a4741190a0ef59a5f085b690ccb244f054eab0a16e0aafe07b6bb6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIDEFS.H"
+size = 103616
+sha256 = "bb2832fd8eff1f1d709e5cd051307c4e8bf5069547e738cd825d7ab7edd04b7a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIFORM.H"
+size = 28081
+sha256 = "b1f7f2748a2bfc952dcf8473cd91e46f97892e23e7eccb2ece41b18d26cb4ea7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIGUID.H"
+size = 11650
+sha256 = "d7f37c13e868e2c723cdd3e21d8dac3969372a808794760e71b072e36f6b1049"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIHOOK.H"
+size = 2649
+sha256 = "546cb7d65852bf337cba9e7f2ea03d080d7487f3e0b02f86ba8e16b6e48e1cb7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPINLS.H"
+size = 6893
+sha256 = "3f2213b6085b92722b931915485e5eb13186e8237c56e18a0f1bad5a96219272"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIOID.H"
+size = 2759
+sha256 = "012bb89218b775bb98ed529717cbd5d22e03641428aee4eb72f38f20fe468452"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPISPI.H"
+size = 47359
+sha256 = "9d51047132eedfa622e2380a23685f8e7ae3c84106233a55c9781e87a8521064"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPITAGS.H"
+size = 68440
+sha256 = "f32d56a993062bd4d0e757ddcef912a130d2256b0375cab6fe243bc3640d1527"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIUTIL.H"
+size = 30573
+sha256 = "2d4eb2432bd8ce11b6633c293d85e72287acb966ffedeb9f8286cd0f0b49ecf7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIVAL.H"
+size = 90055
+sha256 = "268af0f1a3eabd58aff0c708a1c027f4b190e4659be3c3411cbc78e6ae0857ae"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIVB.BAS"
+size = 10479
+sha256 = "11150c20c572af7fdf8aa937bc7a1fc73a01a1067ac6e86d70fce7eaea27d22f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIWIN.H"
+size = 15665
+sha256 = "5d057090d3e2aebe27e3ba05d8088bc277ac2411e9e1f1c38375a4f7ff203968"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIWZ.H"
+size = 1977
+sha256 = "d60bf962f725a8ccf3405bbd2c67789791530d0c7957a85a878f0cde04963c46"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MAPIX.H"
+size = 28494
+sha256 = "52c41c8310f920b17665fc38aa907440a82b48d232e0028b9125facb60c44b19"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MATH.H"
+size = 20528
+sha256 = "a0602d2e6276de71dc6fe9e3e2c4f4a8361661a451a3a95add70449b11ed3a46"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MBCTYPE.H"
+size = 4712
+sha256 = "3780b14302d54750e7b501c71fa106717639dd11a7c6e183774c5699756314af"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MBSTRING.H"
+size = 7570
+sha256 = "839e2bdb4ebb49f239968da75a4e44e156d66c0cf26ec6a41bf044e870d0a3d1"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MCIAVI.H"
+size = 2989
+sha256 = "d8a88860b199bcac47a3354c5e01e4e0fcc77aee26edcaeeede6d289e61cd6c3"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MCX.H"
+size = 3915
+sha256 = "10e6cd5919883ed49ba3ea3fcf792b8c521cb9b2c9c80e2bcb6d7b04131927ac"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MEMORY"
+size = 5389
+sha256 = "b041fc1d25eca45e71cc6fb9a642e0bc2a1990df372c65978e3b6ade045e041a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MEMORY.H"
+size = 2660
+sha256 = "07eafcaf009d367bae5f30ca427cf24eae20ac9e264dbd338b9e0a9491e2cf07"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MGMTAPI.H"
+size = 5210
+sha256 = "7ae0a1d1f30548c2a95c31948c62f6926ed18b8f36f7ddb56fd52e3addd2b410"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MIDLES.H"
+size = 5962
+sha256 = "b9d228bea879c85c83d3d1868e716409626dec70c64f33b0627f509d43181537"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MINMAX.H"
+size = 451
+sha256 = "940fffaef2d31cd2ca4d9fa72a738ae029a346ba7d970e0273476d81e55d5e41"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MMREG.H"
+size = 69235
+sha256 = "1a9e0d1b90da5235efac6f30fe786e2e2f7e9b9e530533fc6cbe8662b68255da"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MMSYSTEM.H"
+size = 154496
+sha256 = "3ba7c98ffc53b070a60d3ea18fb3b0cdb4c0ceb1743fad6239d6dda9cb8c09f0"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MONIKER.H"
+size = 435
+sha256 = "c904a4967cf57b43c0561dd7d3e763026dacb0be26a051b2129c1a326bdc0be3"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MSACM.H"
+size = 58508
+sha256 = "618f3739acb35392f685c8f3da0861999753310dde118d2b5b0f5f5e5c0e7077"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MSACMDLG.DLG"
+size = 2902
+sha256 = "b66b5820f57e8c2ce9dd9d80e9aaf31bedd56f816b4adccc5c8bc3bd3b342ffd"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MSACMDLG.H"
+size = 1029
+sha256 = "043ce4d92924e21f0975a0ee4b08230b6017a80a8cca1cbca20b41b50a46c1b7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MSCONF.H"
+size = 13545
+sha256 = "5c0169b871392a5a612527dbc66cbcc866a030b822a07d55f009614fc92ef8ae"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MSFS.H"
+size = 16926
+sha256 = "c3cf6da4a4dee5675c33e5d04163f1e5b4b1efa617bd0bfb2a806a6c19774b84"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MSPAB.H"
+size = 2143
+sha256 = "2b92cfdd4354ef2061673d477c5f591653ddb70afd55b14b513b5d202fc78805"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MSPST.H"
+size = 4977
+sha256 = "1a91b0e4d95acb4dbabadb21b84806606c8d83ea668b84378da2e74bad57e6f0"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MSSTKPPG.H"
+size = 1191
+sha256 = "bfb1b7fdcd3c5164e843a1c43aba19f3004f8b1bd5a73a4aeff5376397dbc4dc"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MSWSOCK.H"
+size = 4189
+sha256 = "c34752d2456927fb4079f65b7c2268a0664b7fab0f15427cb27a33b2a92403bd"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MTX.H"
+size = 19513
+sha256 = "3ec1d6265ab61acf12a3f2bfc785a9e32415d8d19992a68c4bfe8b4cc88ead46"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MTXATTR.H"
+size = 1522
+sha256 = "23a848c7fdb7a4c8834cbde7191e8d84c34f2f52623dcc3212db2cb6af922c0b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/MTXSPM.H"
+size = 26216
+sha256 = "dcac2b8c14d50466acf6e31740938b80c8a4d5d76a048f13e8f7f6ad7d6fe756"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/NB30.H"
+size = 12693
+sha256 = "ea9df4be61e7a50a2aae841d5da8344d45692c5a39bb0b327858509fb762fe72"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/NDDEAPI.H"
+size = 14642
+sha256 = "fc1c98a2ca54b1795163da5c1fbd99e64e0312ed8de29b4399cb00bbd27a34b4"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/NDDESEC.H"
+size = 3146
+sha256 = "5535af67cbd8278e1eadddae8b866e4e188f1d726520a4d29d186c76d4e65e8e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/NEW"
+size = 1269
+sha256 = "35b985267e72078c386502be65f3235c103442d507986f14e550d82f3c7df11e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/NEW.H"
+size = 2509
+sha256 = "922371c2ee1379ec6643837f7f40ab22bc3c5c43e89a32a1bc34450c4c1fb0a7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/NSPAPI.H"
+size = 18996
+sha256 = "8e25734ade5946ab79b4e60a09ec7f93dfb2f9837795de189af176a54990aabf"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/NTSDEXTS.H"
+size = 1502
+sha256 = "e7cbd509585c316dbf55c5a803090cb6084d5b0b16ae4a50ede82cb037d89566"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/NTWIN32.MAK"
+size = 26
+sha256 = "755a060653d2ba2775384bad070ab25840517555132a76b4fa838fc1ffa6a518"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/NUMERIC"
+size = 3731
+sha256 = "1b7e927232e7fc714b03b03731555a2d5d9eb52d5527ff3b9c19ceb7f77646d7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OAIDL.H"
+size = 197254
+sha256 = "7907293e23cab3f5f6993eb2f206d57692811b2da99eae9d180fe7a367d1ee73"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OAIDL.IDL"
+size = 53167
+sha256 = "03ecb146eaf421a7a55ffd4d9d96d48db9f42427446c25a32c5e18cf17f40126"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJBASE.H"
+size = 30028
+sha256 = "17bb4450555c046ad995c8af7d921296b510cf30f916f56f23c232b800b6c418"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJERROR.H"
+size = 301
+sha256 = "932fec5abb544b96817dd372331460a7574526866b562e9492d1a42d62112619"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJIDL.H"
+size = 330903
+sha256 = "dbfb3320d07a3944de5769fd8efba3b31e3e160921c35e2661889dfbff81226f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJIDL.IDL"
+size = 67505
+sha256 = "697fc19169ab5d0c9baf2ac181f0a3cdc7edcf617983b418044f868f414487c3"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/ADDAUTO.H"
+size = 1133
+sha256 = "0dce30042b7823b987c92f3e2ccc271f85bf46e05ea8ce3d019082961cfbacd5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/ADDGUID.H"
+size = 965
+sha256 = "4002ef84c432689539c2e64ec8e3c41456eb1ea67d8a471b736d300b268809fb"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/APPAUTO.H"
+size = 19869
+sha256 = "cd10f348e44c1b4ea91d82c8ac3c03838bf7b1824d0b43425a8803471b3fd1f0"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/APPDEFS.H"
+size = 4359
+sha256 = "450e8c1647c412e9a031c077a3dcd2545e9a627a7adb573b7605c9faff58becb"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/APPGUID.H"
+size = 2971
+sha256 = "0a9cee25cbf8b85e21be6fbd2a212b4fb4430c1c734fc7c24c89412eb46038ad"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/BLDAUTO.H"
+size = 5982
+sha256 = "1f025c93c321358236d5a66cbbae50607afc06b35e8d5918a4cc5ba63ad799e9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/BLDDEFS.H"
+size = 1958
+sha256 = "04b1258b90215abb1bcdd1069e440f2f79b5b087f449b3c2fce8469b628ca47a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/BLDGUID.H"
+size = 1642
+sha256 = "42764e8750fdc48e4c2500c352b1ef4052ce10b05bd635fcc34489b2e125f55a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/DBGAUTO.H"
+size = 8063
+sha256 = "9e88d52cc6d7dcd1d85f0347af2bcc3bde1e499be9c1eddf1d3f30bbc320a138"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/DBGDEFS.H"
+size = 1356
+sha256 = "0f85a2ee8ee27734cbc603e2a8edb819624778046bdf3c9831475e80bbf32559"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/DBGGUID.H"
+size = 1767
+sha256 = "b0ef671b4adc48f9ef9e69f364da81523362ee8f773347a9ad2597fd6b767387"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/TEXTAUTO.H"
+size = 12853
+sha256 = "702efcc4054899adacee5928671717b82fa167167d997563ff7048731996e319"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/TEXTDEFS.H"
+size = 2151
+sha256 = "268d814c2e43567e616f7571ce857d1c691a0f3fa697fc4ecb27e2d0834e2312"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJMODEL/TEXTGUID.H"
+size = 1874
+sha256 = "b3137b2a536c8ce1f06a83bf73b2ec54a2f68daedc564c644deac45fb9418479"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OBJSAFE.H"
+size = 7808
+sha256 = "24d67e9a152b7ae1553c30143e86c33aa77afc967c98408db51478cc1b9dd64a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OCIDL.H"
+size = 244528
+sha256 = "5456c20d0929e86d25ddc0718dac1e5335be6f84423403fca1cdf0a5e0c72c10"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OCIDL.IDL"
+size = 37316
+sha256 = "bc578fa9291751d30669b79bbb0a0d6b4865fd9d644032f1f9e382835dc6c143"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ODBCINST.H"
+size = 15315
+sha256 = "5ef2891f5f07602e6a60f44a8c777c3b5bfebdb3e371e21a30d63fcd1950a00b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLE.H"
+size = 25650
+sha256 = "a3a8c2c7fe2913fa103b09c6ede7b31dec9443c15e4662ddd2db617c75986071"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLE2.H"
+size = 12682
+sha256 = "a22c4339e6e64a90e7ef75fcdbacc752c59852e11bc15649cae3cdf5813d55ae"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLE2VER.H"
+size = 664
+sha256 = "dea2798e6947e486711ab6554201b90e2f7a3a9772652aa24f9f89f4839bbf0c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLEAUTO.H"
+size = 33100
+sha256 = "a34e06ca11208ed48bf83e3631a2901772088687d21bb949c9d41623d5ba5271"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLECTL.H"
+size = 20424
+sha256 = "605f13171a890142ba90a85c8c1013d3c9ad76771b56bd7f7f27ae42f349a7fb"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLECTLID.H"
+size = 824
+sha256 = "9a4311d3b11f2bd35f12958823304737370dbf4661e6721853bb1781669c8a73"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLEDLG.H"
+size = 74489
+sha256 = "b0ec62fadc374617af0cf235261612ed9ab29d7875fec3c807842519d2be957b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLEIDL.H"
+size = 159627
+sha256 = "06d9e9bd79bd50902d56ced82d6dc310f3478e4d98f77cb0a98026e27d998f3d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLEIDL.IDL"
+size = 28120
+sha256 = "b82e1fd41334a64c69dfa471b88621d46ec0068ec7d7ecdae8adfc6e31eba661"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLENLS.H"
+size = 22637
+sha256 = "b7bd56a2f34fba2ebdc263d9610c0d43738c6a8e28eb3aa201a0b6dcb2b2f792"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OLESCRPT.H"
+size = 9335
+sha256 = "78132720d29ee3a5810191940286291532e767e5386e7d924b35ae0cb7d0a169"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OSTREAM"
+size = 11567
+sha256 = "e35dc1802b943be632f39a9644d36b5cccfe53c14e5293ece37c539590f6446f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/OSTREAM.H"
+size = 4908
+sha256 = "b2d9b73b227bcafce209d9042a13b16687c489efa098de37f5931ec20b211eb1"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PBT.H"
+size = 1409
+sha256 = "6e96b834406ba52d455e52a15586eeb8f253089ed1777eebac0c9329d8efc4ee"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PCRT32.H"
+size = 1534
+sha256 = "5b349b69ce488ac7ba6d208e992602bfe7c1e7021fad16146a95cb8a48d39b00"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PDH.H"
+size = 16235
+sha256 = "c5501dfd13a5dabe33b7c52f54fe494e2e25e6622081792de491cfdda8be0c66"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PDHMSG.H"
+size = 8303
+sha256 = "a16533f7c222c91080590b53769849aaa3c18c206327e2121a0153a45db16152"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PENWIN.H"
+size = 106402
+sha256 = "f71288eb01d5c4a57dee46584ba920458a5f48eb0a852382450bf22b82f6afe1"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PLAN32.H"
+size = 915
+sha256 = "57bd6aac86d4c777a356e881188f6b7bcf3d43059495f28bfa6b062cc90f321f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/POPPACK.H"
+size = 1023
+sha256 = "2285f7d4b158ae700dd5c2840fea412613238e7b90384ef8853bd5350e417e67"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PRNSETUP.DLG"
+size = 5851
+sha256 = "96eeb1af055196c15dfdfe6243788af5061d3d38b25f1cc08645954ce1459ce5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PROCESS.H"
+size = 9450
+sha256 = "14279bb085709692eabc00e3ce74886ab1c584a6d2bcac19d25c83f2c726f618"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PRSHT.H"
+size = 12580
+sha256 = "21989b733a0ea8e0f74e95865239ebb349084608902aabf7bf7b13cd6d060bcd"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PSHPACK1.H"
+size = 911
+sha256 = "28725bcd47f82df5b75ee8e8057cbbb9818386533f12ad538d8fbe0c1bc00953"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PSHPACK2.H"
+size = 911
+sha256 = "e9bab3bee620c8af1adf83c49eb75910bb3cdd2a049123a13e6a60f5296ee921"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PSHPACK4.H"
+size = 911
+sha256 = "e7fe25e42321b87ddac3f409523d363179b9d48841c013924a06df1f7dbfe416"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/PSHPACK8.H"
+size = 911
+sha256 = "52d62aa2959c87054194387de0e84f223fa88e8b4092e28f312f7e636dfc8658"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/QUEUE"
+size = 3407
+sha256 = "9f0741de6c7405e80397a34834d5b418881e52778a1d10e84ec07491e63c034c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RAS.H"
+size = 32269
+sha256 = "45288661e83020c5b13317ca9ffc56b918b79694ffee7568169b47aec29dd4b6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RASDLG.H"
+size = 6445
+sha256 = "8ac3846ceb7a5ff17605428737122a799fe72042a34ce2fb6e8bb7b55f246553"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RASERROR.H"
+size = 18219
+sha256 = "e9c4f90d9cc4ddd18f54af337b59f8a056e52f095b56a4dd4a8ce2d351b3d73b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RASSAPI.H"
+size = 10573
+sha256 = "4afe2d3909f8dca6b8a3cc6caf078ab5f20e8abdd6c3d3c3e4b6a15c15f5d425"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RASSHOST.H"
+size = 4620
+sha256 = "bf1063d87a0da0ac52e7af43099d3e0aa4de267e64d630a5e63a727abb94c888"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RECGUIDS.H"
+size = 567
+sha256 = "f70f555481edb76dc04dc1325d9a41dbbfa4ecaae7e27fd91d15643ce3a75697"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RECONCIL.H"
+size = 5560
+sha256 = "c29a546aa23dfcf31c2ed5d49b7630cab2df12c692233c8bfb23cc00f95df6d9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/REGSTR.H"
+size = 60127
+sha256 = "1eb00a480adee2df78130cddfaddeedc8682885b3d489bf666bf0580716ca70a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RICHEDIT.H"
+size = 29848
+sha256 = "1f44a1e9ad0d564c5c70cdcb06c78f161498a6ea48ba1d7b3157f2f9654db75e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RICHOLE.H"
+size = 6473
+sha256 = "091443305d977dec5f08e984819144e07d52d986fa88359db7defab03a9d5c2f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RPC.H"
+size = 1983
+sha256 = "3d7e3afb3600d79164e3a63d7192ac70750e40d1cda11b8759d46e27a7cf03b4"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RPCDCE.H"
+size = 42018
+sha256 = "8c23d02c36ae0e5a91996d8ffc1530ac0fc07c24f638d5349bbd8c7325049775"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RPCDCEP.H"
+size = 9678
+sha256 = "05de5cf218e56e213ea9658341eaf60e393954309a880b05ac69ed4366ed7ac2"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RPCNDR.H"
+size = 75799
+sha256 = "a2af090d449fe24f8218367e79630e803fcbaf992a432c98483cf4bf291a671f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RPCNSI.H"
+size = 14654
+sha256 = "b9fb67d0f6b53dd16a262ded2d5099ef07465c9db8450b9ebfdc6d4a5ea4a8bf"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RPCNSIP.H"
+size = 1176
+sha256 = "389e9ab616c887452ad891a7efea363a9f15c4bfe37b56c7ffa791bc83455972"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RPCNTERR.H"
+size = 1569
+sha256 = "380678ead8758442cc7ad69e99c8b0fb887af547a7e522ee89afa28390cabdfa"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/RPCPROXY.H"
+size = 18105
+sha256 = "2e11a762ee0d6330a65c65a317b0a20d309eb6b70fda283fe6e15bfc82561b15"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SCODE.H"
+size = 214
+sha256 = "6af76fd0feaf53bfd6a4ed790e0709b7792523b42e4091f79339ebb7c7a8dc8e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SCRNSAVE.H"
+size = 8622
+sha256 = "fc39e6838e016622dedb928c7cada636beb2e7838d987f63ce251f27b9a90ac0"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SEARCH.H"
+size = 2559
+sha256 = "ff145be9146e262185ce52b945715aabd8fcf9c7cb7d9bf9acb2fb32da14cb22"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SEHMAP.H"
+size = 557
+sha256 = "24f90e904d7343c1fc97a23273c9fcf43fea7ad9d836dc93d866e7ac1e9b446f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SERVPROV.H"
+size = 5953
+sha256 = "6aaec1577504adb027663ed9bae221b7b4c7b9186bd5c5fa9fd50324fe5b0199"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SERVPROV.IDL"
+size = 2372
+sha256 = "9d222a32a8ac1c4a5a9cf4e8c8d44c96e7c97c023632fca6c4794dce5f648a34"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SET"
+size = 9089
+sha256 = "8716c08544059c07195b6c9fa9bf78e044b30606edecff9901a8a3d6d16c5ae7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SETJMP.H"
+size = 8092
+sha256 = "5cabb2d3e4b553ada92ff7ed6356ebbbd3d8e5e41f309464b6e1f9471cdba630"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SETJMPEX.H"
+size = 956
+sha256 = "8ca441d5794f44a45006e8ae6eed67b1992a97450f578e4b7a89badade037325"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SETUPAPI.H"
+size = 102225
+sha256 = "6a78d6f4c505c37523dfddc57749fa85d593d953161e68f7099b50a73d58fbc0"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SHARE.H"
+size = 828
+sha256 = "b0042e04a9f3ae44516e636401e55b854592d40c87d9cb404331819f5dda8629"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SHELLAPI.H"
+size = 16824
+sha256 = "494520fe788d0538cb27158d2dad7f6a5366852ad86f840643a8dc702f146e31"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SHLGUID.H"
+size = 4747
+sha256 = "750948814b501b97daa2b01b113c1f98c7c26350e5a056d2a1f88d6838340ebc"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SHLOBJ.H"
+size = 94740
+sha256 = "d586603a9b1398565a0ee8aaf3cbdf90afcbd6a1571f80b3303a6e7047ebfc0e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SIGNAL.H"
+size = 2833
+sha256 = "541c15930abcae306a63bfc7f379077e4e85df7be1fb47931ba62d4232caef14"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SMPAB.H"
+size = 1233
+sha256 = "aa95286cde12c59ddc15af841876ec8efb310d66cc8f4931d2306182ac5ff02c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SMPMS.H"
+size = 1892
+sha256 = "e3429d3f16b1491e2b2a2e87fde6708bf258a38b6e99f1e98d4a05e7269cc400"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SMPXP.H"
+size = 3778
+sha256 = "44099dd65ee514335c72974757e5c17b97adac82f2ff282d78d91885afdfcc8a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SNMP.H"
+size = 16987
+sha256 = "c1332cceeb8621605a2f369de647a175104d40cd739d6c80d8cc739efadb8dc1"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SPORDER.H"
+size = 1944
+sha256 = "4afd19a56f05d7f2bb2628ea5b2ff68f69b921c99fd7bf1dd8bc42ce91e4cf60"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SQL.H"
+size = 29810
+sha256 = "a0c999d14a48be82e66e8f3b8ad737210faee7a2017af0526c3d0fbafef07854"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SQLEXT.H"
+size = 76694
+sha256 = "8465cc028ed3494bcb3c68fa1205af3f301e1e3bed61da8aa06fa03af035e418"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SQLTYPES.H"
+size = 6621
+sha256 = "6cb192f2776e12e7d192513dea1a891bc014866c57b3decabe343eac029d5f41"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SQLUCODE.H"
+size = 22825
+sha256 = "4011e476c86c4931dfc021b7ab72c981e759f6d581aa0ff78244057dcb0a2c26"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SSTREAM"
+size = 8311
+sha256 = "5755aeb77e0523ba355aa7c893f1eb43402c9abc318c7eddcef76dec36426d1a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STACK"
+size = 2179
+sha256 = "b5fb446de3cf0cf27a0c57ae734da29c949212e8471269094d47053fb8665b5a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STDARG.H"
+size = 4730
+sha256 = "0b757d642e8c3825d898f8856c810c3d5b30709a28b76fb0f832f3c71b9b7a35"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STDDEF.H"
+size = 2458
+sha256 = "54177f0a56974ea8db942bc2e09343762aee85be504e31b6d97ebc58b873b6a9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STDEXCEPT"
+size = 2933
+sha256 = "f1459cfadefcdacee3835b803f3a24743849738e26876b6384614da1bea2841a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STDEXCPT.H"
+size = 1935
+sha256 = "45bd19ff1fbb96fb951afdd1e0ccdda6e9b1b82a8a4177cc9740e0465fed1c46"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STDIO.H"
+size = 13087
+sha256 = "b8347d1031e2425177c047a69121adffa39d41932c38c95a45b71c1c59378652"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STDIOSTR.H"
+size = 2082
+sha256 = "7e455e128b216e3f6c4daa582909429f5687050cf40e30e2d9a3800dc23824af"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STDLIB.H"
+size = 19150
+sha256 = "a2ebec0508c7d684a414ea988204c30e3a12b189c713a19755fa763c3badcd67"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STORAGE.H"
+size = 435
+sha256 = "e2992e19ef3db36eebac56534016a1e113373514c89108e3da0ea4669c3a54b9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STREAMB.H"
+size = 5419
+sha256 = "889ff1940366bae6f55d85d5e652ec6e022178fd4add858fd91450e19af897b2"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STREAMBUF"
+size = 5967
+sha256 = "4b4abb101501fcadc8b7ff7d7b755e959862e9d352cabbf92bfb034ae1570fa9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STRING"
+size = 6794
+sha256 = "79da91ac25e0c5bb51afed13e5d04ef49d497ee2c8b05a1d4d631c89d499f9bf"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STRING.H"
+size = 9170
+sha256 = "92d11aac755a3a7e633bb13f5af986ec7df57db9c1e5a02b5eb48ce876a796ec"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STRSTREA.H"
+size = 3074
+sha256 = "62a3a199cbb9158a184f6c123a974ded3552dee2a0bf791fff11d9041afe2fb6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/STRSTREAM"
+size = 3696
+sha256 = "b471d3dd33fa8d74afabfe2d824a070147036dc17349c8c0156001742333590c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SVCGUID.H"
+size = 16113
+sha256 = "1f858453047daab505dcbf4f4bd89f730f1be86af69c62a0762cf19964833f4c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SVRAPI.H"
+size = 47005
+sha256 = "3287280188ec88e91a8562310b84c6ab168943d29e91678bdbd158c74e803c49"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SYS/LOCKING.H"
+size = 1012
+sha256 = "55d316c6b228a335ac6e4a8e549c1fb053f4b6f91436393786ab19440c876437"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SYS/STAT.H"
+size = 4310
+sha256 = "f3e310d37d7cb0ab758482054bc0ebe12391a8ab08ed2d832792412c0642d7c0"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SYS/TIMEB.H"
+size = 2580
+sha256 = "270b425fb2a3bfe4d120bede76ca91cc6a8f446f0f610d8649da67c8a5df37ac"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SYS/TYPES.H"
+size = 1625
+sha256 = "7144b7cf0dfed6bc5e9c4eca4f9150de6871eafd64295fd16dd6339edab9cfe3"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/SYS/UTIME.H"
+size = 3048
+sha256 = "eddf8a95f457f1195826f6cde926b41d138e71fa4209709f44707b1fa5e433ce"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/TAPI.H"
+size = 150246
+sha256 = "1898da92a18a8719b7965d7fbd354b721bbb733778038f1ef455b8b3d9f54b75"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/TCHAR.H"
+size = 27828
+sha256 = "d0c6496bc679e9dad3474c6a3378799ae098cc1b9599c706c2f79ffb46e96805"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/TIME.H"
+size = 7494
+sha256 = "62fdcd5f775e049b77e7b0c8901166e1c919e0892129bd0583169b644d06bda6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/TLHELP32.H"
+size = 6068
+sha256 = "16534a7d616bef74caddea0c872cbd3b421a42a29482032cbfa8da403920569a"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/TNEF.H"
+size = 14111
+sha256 = "e8f396815d6c9df830342fc758e5a398046521364236005568a9c744cef7889c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/TSPI.H"
+size = 41575
+sha256 = "f0022355fc2f5eec60dc892897bcaaea98d2004058a0476bb24416e1077705ed"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/TYPEINFO"
+size = 2742
+sha256 = "bbb87d423002adbe2d5f96ca96a05f309f543b3b335f31b75b13055b68d8cde9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/TYPEINFO.H"
+size = 2074
+sha256 = "408188c5694da94140fbe121eae18970d7eba9eca177292ac1557c13bf59322d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/UNKNWN.H"
+size = 9289
+sha256 = "c8aa825b43be35df38faea40dd4c6eda2874fbd50dd3af62ebf2896ecbe92ca1"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/UNKNWN.IDL"
+size = 2001
+sha256 = "c341250c103c67a9f159fbc05137891cf5aec59d57e1d0a73d3681552425a0cc"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/URLHLINK.H"
+size = 89
+sha256 = "37fb0d178a2a1e10cfda3cf9b85512d47591b7367f02863b29cd4bc8e0b84df9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/URLMON.H"
+size = 83404
+sha256 = "955185d0a584975cbbb9cac0ff8312fd7e2c22516c6dbdf849b81432ddb83b02"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/URLMON.IDL"
+size = 38958
+sha256 = "a9c87e57059e02e02c52d3176750706e245b05ca1f57cbb740c6929183657d1b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/USE_ANSI.H"
+size = 812
+sha256 = "4308b695c65dbdf79dc4b4899a22f12ebdd45b6893dc3e0b84eb01da87c284ea"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/USEOLDIO.H"
+size = 1028
+sha256 = "6483f5858039c3c846b35ddcb91a3185e86d8638dfedcb9eb9298a5f09dfe9e5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/UTILITY"
+size = 11147
+sha256 = "f118a768e36453a78afd9265eac37bdd9f1bf4719c0268cb88bd079ad5b88f69"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/VALARRAY"
+size = 29906
+sha256 = "61ffb9b26201211fddea816d6630747bf50655830ab02ab5bcf66e8a860ed102"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/VARARGS.H"
+size = 4675
+sha256 = "3ac9156aa56310e20c9ad832e9847abadae833c25dbe716ade7c5b27bafd6e68"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/VARIANT.H"
+size = 435
+sha256 = "768eb7d6472dca15919f21325f978d72a9a841342c7aee38422a96c083cffd8c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/VCR.H"
+size = 20052
+sha256 = "f2e74594dec21dbfc61fa26d7069cd7ec8d6b90abc8f930496a19d319a1ec3ed"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/VDMDBG.H"
+size = 13476
+sha256 = "a3048cbcaa26e32ae542a73aae59356e9fa2eb85af00932a027ff4e8e47f225c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/VECTOR"
+size = 18616
+sha256 = "4e22b908720bf1eaaa4538a8569f2eccc69a80eab05ec90a8964e796b538d0c9"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/VER.H"
+size = 113
+sha256 = "9d2defe156d1bbaca2f93fd28a10d54ce9ca371da5bd74bd444b2408b49d4283"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/VFW.H"
+size = 139508
+sha256 = "093f20fcb404307312d8813a8bc0d0100d676ce3e6ec6a3643277ea6a4070cea"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/W32CHICO.MK"
+size = 26
+sha256 = "755a060653d2ba2775384bad070ab25840517555132a76b4fa838fc1ffa6a518"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WCHAR.H"
+size = 24960
+sha256 = "2f164e0938146d9e0097a865fd327f05003dc7a86d3517ec2cfb74dfc1869a56"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WCTYPE.H"
+size = 7037
+sha256 = "5fd89bd8d7a87ee39675034665ae2c97ab7690da1dd23ed7e563a45e3588300e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WDBGEXTS.H"
+size = 13287
+sha256 = "15abc0f22ba3e151c8aabe497364ada293b0af065a8acd55affb499f28abf4f6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WFEXT.H"
+size = 6531
+sha256 = "b23c57923bf3ab01e9e9961eecec682defe1d6c12702b829c6be8b6f21df2646"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WIN32.MAK"
+size = 15011
+sha256 = "3d020935a613e10199ffa408bd65a3ff4adc5914a4713bee71fd981c0a89cf95"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINBASE.H"
+size = 154540
+sha256 = "343f4e188107520e0e215bcb074c95924a999d0debf36ecd5a74fbedc43c9e2f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINCON.H"
+size = 14592
+sha256 = "e5f81f33185cade977c962bb25f46255dc71a51352a1cde230025f2cfdb3af8f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINCRYPT.H"
+size = 13176
+sha256 = "169cafded4dd1da79b1b86eaee91d73fb8ed3b4a35a83ba75304015bee48c38d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINDEF.H"
+size = 6760
+sha256 = "766cb00a0cfef84ae773f88426b3daf2be078651e3edb7f1e9c37a0ccdc55cd6"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINDOWS.H"
+size = 4903
+sha256 = "1de22ddc1b079d330a8f5b02338a5ad5681b060cf3ac86f984a243ff2bdd9303"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINDOWSX.H"
+size = 73255
+sha256 = "d9c77bbf5277ad035594e27b5184eee58511982fee61906a55efe86d9633fd41"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINDOWSX.H16"
+size = 68578
+sha256 = "b85228c01045fec93cdd1cf71dc2ab9da3601e37579ab2866b1e977990f51dc5"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINERROR.H"
+size = 203050
+sha256 = "c0c74a389028deb19cb407b2159bee4fc1c789f25f8bf212b46ee15083f119ce"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINGDI.H"
+size = 147629
+sha256 = "23f25eec95cf776f75add1c694f0cb920e8e54dd9bf26320755e864ac76f0554"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WININET.H"
+size = 78807
+sha256 = "1fb432d122edfdae35d51fa078dbdad22034a842631a5dd04d07c418e2b4c5ba"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINIOCTL.H"
+size = 30511
+sha256 = "f6c3419d24056a055ba6fe10c850bc6fd225d0609bbe70c6b18b2057c27bea71"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINNETWK.H"
+size = 22739
+sha256 = "3ec8a55f41ea158638963d32fafdd068688e53083686416c3e106ea82bfe4cea"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINNLS.H"
+size = 39651
+sha256 = "7fff71440b5eb8bc49ee2fef8586d815159c4f0632b513d7b3b9ef9d02012249"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINNLS32.H"
+size = 2125
+sha256 = "3501959368a070aebc8a9212c4a7188d02e1f517e1a5f4c69bb08dfde32a35d4"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINNT.H"
+size = 179078
+sha256 = "1dd56925da5382831a1cc2ce3dd35421608f495d5e17600ed49a723a265f6ea2"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINPERF.H"
+size = 28279
+sha256 = "cd783635384bc6c59a79c17b1ff3c4045a2103fb827158d809f8a32c6dc3de15"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINREG.H"
+size = 14324
+sha256 = "0737d6be515977cf2e3574e9071b8f2f1d6e7bd835db538ab91d5ee4ca758f1d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINRESRC.H"
+size = 53424
+sha256 = "11b7cb81346fdb5868a17e28e6d478a33e63a0e30cab57b9fb0fdf7b77620cdf"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINSOCK.H"
+size = 33611
+sha256 = "4f74706eb39d851b15bfb2d05b473e9ec1f3ca331ac917e686081ad0d2fbbb11"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINSOCK2.H"
+size = 93959
+sha256 = "4865b037234d0852380d27f192cbf8cf731fba8b61af81812945e84ff092a2cb"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINSPOOL.H"
+size = 52635
+sha256 = "9b94359ceaf4fa70e634e688c19345b5648dff46a9fba26380648a52fa961f71"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINSVC.H"
+size = 19076
+sha256 = "fef31bda20de40b9f769317ede721d0f3b897ebce4d9c1617d04c6617bd7fd42"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINTRUST.H"
+size = 11053
+sha256 = "9c436a094e017e7a15ee1135775f83b3c98834e55ca9c14602bd998d01c1ff6c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINUSER.H"
+size = 192575
+sha256 = "df89c70f2c4392643f25d8b7e70d19b2052041d3bf4e2cb08f671ee6483a20ea"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINVER.H"
+size = 9504
+sha256 = "3300c37a50556184b9350efed0340bd745543c90e5b4eb732b545c0e5ffbd9ab"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WINWLX.H"
+size = 21983
+sha256 = "4375eed586648aa0dc58c9fcdb5473720561567feafbbe72f3f42b0d1cb674ef"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WOWNT16.H"
+size = 4380
+sha256 = "d3ad622905215abb616452c412710de73b3bcdebcee01d0615ab25edc8497ab4"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WOWNT32.H"
+size = 9744
+sha256 = "7b3077a7da4144abd73494311d85f34d46ecd483d2e14afd6619693891143cb7"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WPAPI.H"
+size = 2731
+sha256 = "43e5206b5c8d88b92efb9a863463415b8b01ddc6f6cf5639bbe72f5de9144018"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WPGUID.H"
+size = 800
+sha256 = "5251c55dccdb6979069a8d7fde0d81a96b01e72a6c1240c5f6ff5881fc5104af"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WPOBJ.H"
+size = 2038
+sha256 = "333ca61cf0bec70b22bfa8cac9621210a267d4c7393208b12209951ddb13b9fa"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WPSPI.H"
+size = 8411
+sha256 = "4087163e8fcd90ca2d6393919d423039d43022a46ee87c7ee3b8bb5abc76b1f8"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WS2ATM.H"
+size = 16643
+sha256 = "690c78676c597786d489247a8ef54559e0c2fa145125bf228cd1119a126c7c88"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WS2SPI.H"
+size = 18485
+sha256 = "db1b48999cd214e8a7c3f2bd279a8d7e963c56bb78ac1064a80bdc6f3ffd79ae"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WS2TCPIP.H"
+size = 2611
+sha256 = "01cf55d3f2f303683cc3af9b51308d566dab313e7322aa9fb5e7ebfcc4ed52bf"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WSHISOTP.H"
+size = 3355
+sha256 = "1bb77ffd5c35b0e690f56865b36f05c78eb3f788eb9ed1c869051eb8ec3e5033"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WSIPX.H"
+size = 1941
+sha256 = "2e396caed2f2f4bb1127b8e93857f8d92e58429e35d66b813d2e13fece626005"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WSNETBS.H"
+size = 2257
+sha256 = "c2fc34f4099ae38705ccf9a794ea2f00c5ee0878f19e4b230a9efea573d9d41b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WSNWLINK.H"
+size = 9315
+sha256 = "c685acd640c3ef5aeb6298bcb35702529b1c6de2efcf23eb22cc2b062a195969"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WSVNS.H"
+size = 1250
+sha256 = "91f5460cfe00002d66ebcce560aac8f7f4e81ff5bc25fda8bf2424a8940b4d9f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WSVV.H"
+size = 1590
+sha256 = "140bf06777704cb69870e01dced50cb48028f73af24410cd47bc25430a2e9db4"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WTYPES.H"
+size = 29754
+sha256 = "b78d73651e374bdb981ce3be29d255b9733165c8ea88234a36d68849357f6b7f"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/WTYPES.IDL"
+size = 38273
+sha256 = "78208315ad3969188480a58f7f0b695c10d57af33c5ba6e5a1d4e6a56c4e933c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XCMC.H"
+size = 14014
+sha256 = "9068beb3876fa065846839b1dd1a08db487aed683fad3d8155f323eb4268fc20"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XCMCEXT.H"
+size = 2726
+sha256 = "0a9da3e37be391fbe14301431db99459e3289fa17a4570033722f7b43e4d1897"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XCMCMSX2.H"
+size = 1039
+sha256 = "93dbfddc6366d3ac27c5844e2879e4b01fb85e2968805232e10552fafe768561"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XCMCMSXT.H"
+size = 1816
+sha256 = "f17ef835605487ac886678352e08a8c99b238c2ed1b123d58c825d8a7f3a2cf3"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XCOMPLEX"
+size = 8970
+sha256 = "8d369799f83a401e09c737f7c682ef985d14dd55b01bc440dc7fc6ed46224c1b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XIOSBASE"
+size = 6712
+sha256 = "50c0d3ca068dda1e1e632c35e1d2a1983ebfb67552337638f7ae0df2503901ae"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XLOCALE"
+size = 26260
+sha256 = "4d025d10b389a2e182b3bcc731908b13fb9ce66322238efa22b649be1a8abe8c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XLOCINFO"
+size = 2971
+sha256 = "8de35554955ae6519f331e05ce5de10c3b238e5c80749c9fd4a47b9b37f57eaa"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XLOCINFO.H"
+size = 3052
+sha256 = "b0f0654638ae5c888a598b96f08840df0cd61244f275705760ed6ab62f50303e"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XLOCMON"
+size = 15428
+sha256 = "2dbc24e6fcd0081d226955b4b46b90637e9d81757715dd002dda90d0713f986d"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XLOCNUM"
+size = 20272
+sha256 = "f1c995c4c3a700f792af6fe7925f9e0138d966d7c4606450e14850d9d385c489"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XLOCTIME"
+size = 8348
+sha256 = "070d2b61abb5ae2e5c8ed1a8db46185caf11a48521e645e00403788271860d85"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XMEMORY"
+size = 3252
+sha256 = "bdacce13917bc81f91d5f95ff91ff9312ea552c4b06654ec4935cf0857de299b"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XSTDDEF"
+size = 1486
+sha256 = "c4e12b89471a906180fc3bc28a326277aa0b94f35944289972a531dfab53b087"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XSTRING"
+size = 19647
+sha256 = "284b12f405472bc436c1a329b8eb1965a0abacab995abb2079197a9dd90e2690"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XTREE"
+size = 30640
+sha256 = "65f1b44e085c7a3e8f8961885a436c10574a5e947c87a50ce5987b72477f0192"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/XUTILITY"
+size = 4072
+sha256 = "64463a35aac49b8cff4aae38236607b8bd12460522e44b294a869bb43034bb25"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/YMATH.H"
+size = 1616
+sha256 = "ed4d68dc82608736f60978c84bcd1b9c3edbdfde463515f7ac4e8de7f295abca"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/YVALS.H"
+size = 2111
+sha256 = "a08fd9b7f4b285a96f22ad1d02a38136b15050261c04df79b52359b253b9661c"
+
+[[files]]
+path = "DEVSTUDIO/VC/INCLUDE/ZMOUSE.H"
+size = 7305
+sha256 = "5431ce7744153788a7379c0c918f438d0b9331862b188b974508950fa4b26f4d"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLBASE.H"
+size = 28842
+sha256 = "7a3e9f99a644240c234cc6bdc474046ebac2c135e4156bb97bf32482c524f8b2"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLCOM.H"
+size = 58053
+sha256 = "7eb5eb9b1f26b8c4588c35c37256ecfa0725cc23021df2806c88918439813a5b"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLCONV.CPP"
+size = 4292
+sha256 = "87494430a9d72a588b0d78de9fdce6d26539c31f90bd5dcc23b08615ea747b31"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLCONV.H"
+size = 8167
+sha256 = "0630c691fa3e1b5383feb3727f35b9c2e4f199cc3b969577c558404aad4f1ddc"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLCTL.CPP"
+size = 30458
+sha256 = "b96500d698bdff2d0c97bc85b2b6bc5992267d60a9e0d69c30e5fa4896112858"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLCTL.H"
+size = 75900
+sha256 = "be93816f855b1c171ff43fc19155a59b4df549ee698ddba8ce4a67451d7766bc"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLIFACE.H"
+size = 11553
+sha256 = "4925e2a983559349f9152c12c726dab90e5120a882cf8be77ed2830ab8af76fe"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLIFACE.IDL"
+size = 1739
+sha256 = "3144ef365ad0706f7942824f4173126c08d446d136415cf66b27702506bc3f3b"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLIMPL.CPP"
+size = 67749
+sha256 = "9f888d819194d4eded65364a8c38015afe43662d11df7009da53617cb893e896"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLWIN.CPP"
+size = 17626
+sha256 = "61b5e4b6cd41104accddb76eb62ebba2af6fed7dcaa8e7c8a52a1afb4a014cda"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/ATLWIN.H"
+size = 31622
+sha256 = "6742412a842928c4272733e946812789f8d745f0e5e20e8ba3269f58995dc4cd"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/BUILD_.H"
+size = 248
+sha256 = "3f70d855d48ec609737b0bf096b6bbc5843e66bcd67062de5323d3239fe6cc49"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/STATREG.CPP"
+size = 23457
+sha256 = "d285fda64ba5bcce5cacb477236beed5d97becd7e131e88037a6d53e75454b80"
+
+[[files]]
+path = "DEVSTUDIO/VC/ATL/INCLUDE/STATREG.H"
+size = 5872
+sha256 = "05645c4604dddb490ba50b4f71d401ac31665927f1ce59cc6f6c8d5d4101fb9e"

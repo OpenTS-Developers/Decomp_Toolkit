@@ -1,0 +1,123 @@
+# Toolchain component. Generated from the verified installation; files are installed to
+# local/toolchains/vc5/<path>. `media` names the member when it differs on the source media.
+schema = 1
+id = "vc5-rtm-compiler"
+toolchain = "vc5"
+description = "Visual C++ 5.0 RTM compiler, linker, librarian, NMAKE, resource and inspection tools"
+optional = false
+rules = "compilers/vc5"
+versions = {cl = "11.00.7022", link = "5.00.7022", nmake = "1.62.7022"}
+# Minimal set: every tool the build, audits and preflight run, plus their private DLLs (traced and PE-import checked).
+# MSPDB50, MSDIS100 and MSVCP50 are also placed beside the tools in VC/BIN so child processes find them app-locally.
+traced_by_dune_build = 18  # files opened by a full build, unit build and link audit (2026-11-22)
+
+[[sources]]
+kind = "media"
+name = "VS97ENT3.iso"
+sha256 = "4ed82c2bfa4a1c84ca68ffb25d776c17837dbf05aea05c7c3f947698d49abe93"
+note = "Visual Studio 97 Enterprise disc 3 (Visual C++ 5.0); files are plain members of the image"
+
+[[sources]]
+kind = "container"
+name = "Microsoft Visual Studio 97 Enterprise.7z"
+sha256 = "7b7a414004a7244f3f93628b0ba6e02e98d4db508b41fcfedf38217294a64a76"
+member = "VS97ENT3.iso"
+note = "Four-disc archive; disc 3 is extracted first"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/CL.EXE"
+size = 46080
+sha256 = "bf9f9c74f756fed96e13f7f9a4273495c7dde0a1fb968e3ef6d760ad6d73dfeb"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/C1.DLL"
+size = 563984
+sha256 = "e519dfe6f45cc0503b7aac43d125b2f156305269b89f0dc765c40d29627c0943"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/C1XX.DLL"
+size = 1047312
+sha256 = "fea1e9fbbc2d204202f1a5ea61e5a938b17a92acda57e16dd53d4ec01c9d186b"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/C2.EXE"
+size = 630544
+sha256 = "6d1406af5f62647347cfa7175cd7e108b838d6841a546396f29252198a14d73d"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/LINK.EXE"
+size = 359424
+sha256 = "279544809e6353c8e622eb88aea94e86b0258f3c4b8a976373bf4d68a41b63e1"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/LIB.EXE"
+size = 4608
+sha256 = "f8124cf4c5f0744700a4c718d79f39fa45f3781b437db4faa7d09a272ef67053"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/NMAKE.EXE"
+size = 68608
+sha256 = "db18b84da26b3a3f9762a8ec70a03d1ed4e9643d01fc9767e39355c1073e8fed"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/DUMPBIN.EXE"
+size = 4608
+sha256 = "1780865d7f4945e23375e01d155afe859e0c04c8b91037ec0353c901ce26de31"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/EDITBIN.EXE"
+size = 4608
+sha256 = "d5b6b2056e1d1539959d1ce108cf588aa506b4f7b35c27c33419970b68d1a2b3"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/CVTRES.EXE"
+size = 16144
+sha256 = "0f82167cd888105224463feef5cadebaef970c12932597919e3033d77ed3de6c"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/BSCMAKE.EXE"
+size = 68608
+sha256 = "463ab4c647d4a5befc0da979e8387bfd78efb14ac1eee7335656b0e98adb0534"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/GUTILS.DLL"
+size = 67984
+sha256 = "686c3a96de9995f73e28ab8be8e24ee774d532d3f43ea34390891b0f51a51bf1"
+
+[[files]]
+path = "DEVSTUDIO/SHAREDIDE/BIN/MSPDB50.DLL"
+size = 167424
+sha256 = "06aaaca9c928bdef790259c9c30328529e10d1ec2f77da09c4ff74de7734fe69"
+
+[[files]]
+path = "DEVSTUDIO/SHAREDIDE/BIN/MSDIS100.DLL"
+size = 117520
+sha256 = "c54d1bf7bc7bf321ad8a903f083f34b0f12ec984761c0280ff9a72190798c0cb"
+
+[[files]]
+path = "DEVSTUDIO/SHAREDIDE/BIN/RC.EXE"
+size = 7952
+sha256 = "14a84379d318c76760bd550afaece03b5e8b39b49cbf6de7e0f7f0eac8216242"
+
+[[files]]
+path = "DEVSTUDIO/SHAREDIDE/BIN/RCDLL.DLL"
+size = 108304
+sha256 = "3c36f9b3d433eb5354655796659d6247684df8158b367d334969183b35454f3c"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/MSPDB50.DLL"
+size = 167424
+sha256 = "06aaaca9c928bdef790259c9c30328529e10d1ec2f77da09c4ff74de7734fe69"
+media = "DEVSTUDIO/SHAREDIDE/BIN/MSPDB50.DLL"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/MSDIS100.DLL"
+size = 117520
+sha256 = "c54d1bf7bc7bf321ad8a903f083f34b0f12ec984761c0280ff9a72190798c0cb"
+media = "DEVSTUDIO/SHAREDIDE/BIN/MSDIS100.DLL"
+
+[[files]]
+path = "DEVSTUDIO/VC/BIN/MSVCP50.DLL"
+size = 565760
+sha256 = "91cd76f9fa3b25008decb12c005c194bdf66c8d6526a954de7051bec9aae462a"
+media = "DEVSTUDIO/VC/REDIST/MSVCP50.DLL"

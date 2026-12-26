@@ -1,0 +1,77 @@
+schema = 1
+id = "directx52-sdk"
+toolchain = "vc5"
+description = "Microsoft DirectX 5.2 SDK i386 import libraries, GUID archive and headers"
+optional = false
+
+[[sources]]
+kind = "media"
+name = "DX_SDK_v52.rar"
+url = "https://archive.org/details/DXSDKV52"
+note = "Read single members of the archive without executing the SDK installer; the archive itself was not hashed"
+
+[[files]]
+path = "DXSDK52/Include/D3D.H"
+media = "d3d.h"
+size = 47237
+sha256 = "5b0c6a5e06d72885c08a8b21ffca7aa53f7dd7e59009859ce3fa516ba3b33486"
+
+[[files]]
+path = "DXSDK52/Include/D3DCAPS.H"
+media = "d3dcaps.h"
+size = 13897
+sha256 = "2ef94628529be4ded9d40474e1e30b5f2da7d1d7db2515835d6666954d324ee3"
+
+[[files]]
+path = "DXSDK52/Include/D3DTYPES.H"
+media = "d3dtypes.h"
+size = 39881
+sha256 = "c3ebd6b58861a5b9ddafd6631c84275c4c2b197fe00afd1807ecf6841c6f67a5"
+
+[[files]]
+path = "DXSDK52/Include/DDRAW.H"
+media = "ddraw.h"
+size = 137509
+sha256 = "623ed553f6a52584cecf9280765c1807a5753836165da4acbac249094b5f063f"
+
+[[files]]
+path = "DXSDK52/Include/DPLAY.H"
+media = "dplay.h"
+size = 66842
+sha256 = "546bef5a76cf6c394b455096f86fc9525fd588f00811cbf21706f56f2a0ca516"
+
+[[files]]
+path = "DXSDK52/Include/DPLOBBY.H"
+media = "dplobby.h"
+size = 22135
+sha256 = "6e8029d35c4d514cad22871c447b4a221b0dbdf3f7b24607b162156388a70bb9"
+
+[[files]]
+path = "DXSDK52/Include/DSOUND.H"
+media = "dsound.h"
+size = 40943
+sha256 = "67f7c8a9f665e826bebbfae68cdace844201b0dbd33374e3c71e4e295edba098"
+
+[[files]]
+path = "DXSDK52/Lib/DDRAW.LIB"
+media = "ddraw.lib"
+size = 15336
+sha256 = "ff9b53803b300dfec1e9c3403acdc4614474bbb82c256d1a9c930c6d84ab783a"
+
+[[files]]
+path = "DXSDK52/Lib/DPLAYX.LIB"
+media = "dplayx.lib"
+size = 5328
+sha256 = "fbd8f636bfea34649b850bf89139bf715862f1b3cdb2a3c9ab8a7bbe6cb2e67c"
+
+[[files]]
+path = "DXSDK52/Lib/DSOUND.LIB"
+media = "dsound.lib"
+size = 5646
+sha256 = "d3fa26193425aa6f8036803b9b3d54844de0e818d3cd5127a4e82270eb076c82"
+
+[[files]]
+path = "DXSDK52/Lib/DXGUID.LIB"
+media = "dxguid.lib"
+size = 56332
+sha256 = "1f41db9101614d4ac19a681d399c074e6166b566315ac62c4d913556582aef85"

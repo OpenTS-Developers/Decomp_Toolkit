@@ -1,0 +1,25 @@
+schema = 1
+id = "vc5-period-qsort"
+toolchain = "vc5-period-qsort"
+description = "VC5 LINK with the period CRT equal-key ordering"
+generated = true
+recipe = 1
+requires = ["vc5-rtm-compiler", "vc5-headers", "vc5-crt"]
+
+[[inputs]]
+path = "vc5/DEVSTUDIO/VC/BIN/LINK.EXE"
+sha256 = "279544809e6353c8e622eb88aea94e86b0258f3c4b8a976373bf4d68a41b63e1"
+
+[[inputs]]
+path = "vc5/DEVSTUDIO/VC/CRT/SRC/QSORT.C"
+sha256 = "37a22e1c956ec6ec8cc74c560866e48008960dce27bd7b47809094550729538a"
+
+[[files]]
+path = "LINK.EXE"
+size = 359424
+sha256 = "2ea8b96b75bc5b6cbbe6bb6272028359f03dd5a4617d2a460a58020df3bf6a9d"
+
+[[files]]
+path = "msvcrq.dll"
+size = 5632
+sha256 = "01e31980166ebdd89068615a8e92435aac49cc775c72b4bccaf05690c7a91f6d"

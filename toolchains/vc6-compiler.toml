@@ -1,0 +1,51 @@
+# Toolchain component. Generated from the verified installation; files are installed to
+# local/toolchains/vc6/<path>. `media` names the member when it differs on the source media.
+schema = 1
+id = "vc6-compiler"
+toolchain = "vc6"
+description = "Visual C++ 6.0 compiler and linker as installed (mixed service-pack file versions)"
+optional = false
+rules = "compilers/vc6"
+versions = {cl = "12.0.8168.0", c1 = "12.0.8472.0", c1xx = "12.0.8472.0", c2 = "12.0.8447.0", link = "6.0.8447.0", mspdb60 = "6.0.8168.0"}
+# Used by Dune for the VQA modules. Not split into RTM/SPn components until media evidence settles the versions.
+traced_by_dune_build = 7  # files opened by a full build, unit build and link audit (2026-11-22)
+
+[[sources]]
+kind = "installation"
+name = "Microsoft Visual Studio (VC98)"
+note = "Existing user installation; mixed file versions, no installation media identified yet"
+
+[[files]]
+path = "VC98/Bin/CL.EXE"
+size = 65536
+sha256 = "0c4a635fc6229d70a153295158b2a6f306c4ef5af19ca5d43902f7c7ab17c52a"
+
+[[files]]
+path = "VC98/Bin/C1.DLL"
+size = 675889
+sha256 = "d1b25d84da1d3d0d460996ea298488cb183b857e1b90628147983114ac4ab55f"
+
+[[files]]
+path = "VC98/Bin/C1XX.DLL"
+size = 1196083
+sha256 = "28c355499c2f8090910624734faff31fe719a69a8aac7dd44b2ce64addf96ee2"
+
+[[files]]
+path = "VC98/Bin/c2.dll"
+size = 737329
+sha256 = "a0cc45f83fd0ed009aa4f43df5598105a1049ad9675de0b1089be7cce7d3c153"
+
+[[files]]
+path = "VC98/Bin/LINK.EXE"
+size = 462901
+sha256 = "9672e578fdfaa43bdb8e9c16071682988665cb90bba2904bf02f6a5576d8ffbc"
+
+[[files]]
+path = "VC98/Bin/CVTRES.EXE"
+size = 15632
+sha256 = "83b602ed8e69e979fc9557f482a4a4c6c9a97b4ad67b879aedeacd2b09e5b20b"
+
+[[files]]
+path = "Common/MSDev98/Bin/MSPDB60.DLL"
+size = 180276
+sha256 = "16e25634d8a886c6cd5e5a566815105d815d063cd2d0840b8ad7da7e623309b9"

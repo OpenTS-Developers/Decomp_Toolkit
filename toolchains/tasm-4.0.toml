@@ -1,0 +1,23 @@
+# Toolchain component. Generated from the verified installation; files are installed to
+# local/toolchains/tasm/<path>. `media` names the member when it differs on the source media.
+schema = 1
+id = "tasm-4.0"
+toolchain = "tasm"
+description = "Borland Turbo Assembler 4.0 (TASM32)"
+optional = false
+versions = {tasm = "4.0"}
+# Candidate assembler; not proof of the original Dune assembler version.
+traced_by_dune_build = 1  # files opened by a full build, unit build and link audit (2026-11-22)
+
+[[sources]]
+kind = "archive"
+name = "CnCNet_RedAlert_Build_Dependencies.zip"
+sha256 = "0ddb8c4ec0f358bfb0d60953dd158b36b9ecbf9e56dde52b8cd510612c5bef96"
+url = "https://downloads.cncnet.org/CnCNet_RedAlert_Build_Dependencies.zip"
+note = "Only TASM/BIN/TASM32.EXE; the archive also holds a different WATCOM106/TASM32.EXE, not used"
+
+[[files]]
+path = "TASM32.EXE"
+size = 163840
+sha256 = "0307e863a7769d944fd8621c6d9d8b859f72d6c2acea20bd970934d1c406203d"
+media = "TASM/BIN/TASM32.EXE"
