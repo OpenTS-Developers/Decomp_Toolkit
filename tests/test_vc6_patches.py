@@ -98,6 +98,13 @@ class PatchTargets(unittest.TestCase):
         self.assertEqual(json.loads(selector.read_text())['export_path'], 'local/ref/ts1-117')
         self.assertFalse(ws_paths.config('reference_selector', 'ts1').exists())
 
+    def test_several_defines(self):
+        path = self.target / 'game.toml'
+        path.write_text(path.read_text().replace('define="TS_PATCH=117"', 'define=["TS_PATCH=115","_DEMO"]'))
+        makefile, _ = self.build.prepare('ts1-117', self.source, 'public', ws_paths.native_root('ts1-117'))
+        for command in ('/Gr /DTS_PATCH=115 /D_DEMO', '/coff /DTS_PATCH=115 /D_DEMO', 'rc /d NDEBUG /D TS_PATCH=115 /D _DEMO'):
+            self.assertIn(command, makefile.read_text())
+
     def test_bad_variant_settings(self):
         path = self.target / 'game.toml'
         manifest = path.read_text()

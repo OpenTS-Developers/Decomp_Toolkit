@@ -211,7 +211,7 @@ def prepare(game, source, layout, output, overlay=None, suffixes=True):
     if not description.exists():
         description = target['source'].parent / 'build.vc6.toml'
     spec = tomllib.loads(description.read_text())
-    if define := target.get('variant', {}).get('define'):
+    for define in target.get('variant', {}).get('define', []):
         for flags in ('game_flags', 'vqa_flags', 'asm_flags'):
             spec[flags].append('/D' + define)
         if 'resource_flags' in spec:

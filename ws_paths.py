@@ -209,9 +209,10 @@ def _game(gid):
         variant = data['variant']
         if not isinstance(variant, dict) or not isinstance(variant.get('base'), str) or variant['base'] not in known:
             raise SystemExit(str(path) + ': variant.base must name a registered game')
-        define = variant.get('define', '')
-        if 'define' in variant and (not isinstance(define, str) or not re.fullmatch(r'[A-Za-z_]\w*(?:=\w+)?', define, re.ASCII)):
-            raise SystemExit(str(path) + ': expected one variant.define such as TS_PATCH=202')
+        defines = variant.get('define', [])
+        defines = variant['define'] = [defines] if isinstance(defines, str) else defines
+        if not isinstance(defines, list) or not all(isinstance(d, str) and re.fullmatch(r'[A-Za-z_]\w*(?:=\w+)?', d, re.ASCII) for d in defines):
+            raise SystemExit(str(path) + ': expected variant.define such as TS_PATCH=202, or a list of them')
         # A copied adapter or selector must never build or refresh the parent game.
         for name in ('build', 'unit', 'reference'):
             command = data.get('adapters', {}).get(name)
