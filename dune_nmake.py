@@ -100,6 +100,8 @@ def compile_commands(log, source_root=SRC):
         command = argv(line)
         for argument in command[1:]:
             candidate = argument.split(',')[0].replace('\\', '/').removeprefix('./')
+            if '/recorded/code/' in candidate:
+                candidate = candidate.rsplit('/recorded/', 1)[1]
             if candidate in known:
                 if candidate in result:
                     raise ValueError('Multiple native compile commands for ' + candidate)
@@ -153,11 +155,12 @@ def capture(label=None):
     snapshots = {folder: snapshot(folder) for folder in folders}
     make_sha = sha(source_root / 'build.vc5.toml')
     save = lambda name, value: (run / name).write_text(json.dumps(value, indent=2) + '\n', encoding='utf-8')
-    from dune_build import check_masm
+    from dune_build import check_masm, link_tool
     tools = {'nmake', 'link', 'lib', *[p['tool'] for p in providers]}
     spec = description(source_root)
     environments = {tool: check_masm() if tool == 'ml' and spec.get('masm') == 'vc6' else preflight(tool=tool)
                     for tool in tools}
+    environments['linker'] = link_tool(spec)
     extent_sources = masm_function_extent_sources(source_root)
     if extent_sources - {p['source'] for p in providers if p['tool'] == 'ml'}:
         raise ValueError('MASM extent registry contains a non-provider')
@@ -303,9 +306,21 @@ def verify_archive(output, source_root, group, objects):
         actual[name] = member.payload
     if set(actual) != {path.name for path in expected}:
         raise ValueError('Archive differs from declared members of ' + group)
+    converted = []
     for path in expected:
-        if actual[path.name] != path.read_bytes():
+        data = path.read_bytes()
+        if data[:1] == b'\x80':
+            # LIB stores a TASM member as COFF. Compare a fresh conversion, excluding only the COFF timestamp.
+            from dune_link_order import map_coff_object
+            obj, _ = map_coff_object(path, output / 'archive-checks' / group / path.name)
+            data = obj.read_bytes()
+            payload = actual[path.name]
+            if data[:4] + data[8:] != payload[:4] + payload[8:]:
+                raise ValueError('Archive differs from checked OMF conversion: ' + path.name)
+            converted.append(path.name)
+        elif actual[path.name] != data:
             raise ValueError('Archive member differs from native object: ' + path.name)
+    return converted
 
 
 def verify_link(output):
@@ -320,8 +335,9 @@ def verify_link(output):
     maptext = (output / 'Dune2000.map').read_text()
     artifacts = ['Dune2000.exe', 'Dune2000.map', 'link.rsp', 'resource.res']
     expected = {}
+    converted = []
     for group, members in groups.items():
-        verify_archive(output, source_root, group, members)
+        converted.extend(verify_archive(output, source_root, group, members))
         artifacts.extend([group + '.lib', group.lower() + '.rsp'])
         expected.update({Path(obj).name: group for obj in members})
     origins = re.findall(r'(?i)\b(volcheck|VQALib|VQM):([^\s:]+\.obj)\b', maptext)
@@ -347,7 +363,7 @@ def verify_link(output):
     return {'status':'passed','direct_game_objects':len(direct),'archive_members':len(expected),
             'archives': {group: len(members) for group, members in groups.items()},
             'dxguid_members': linked_guids,
-            'archive_payloads_equal_native_objects':True,'extracted_members':extracted,
+            'archive_payloads_equal_native_objects':not converted,'verified_omf_conversions':converted,'extracted_members':extracted,
             'unextracted_members':sorted(set(expected)-set(extracted)),
             'resources':verify_resources(output/'Dune2000.exe',output/'resource.res'),
             'artifacts':{name:{'path':str(output/name),'sha256':sha(output/name)}

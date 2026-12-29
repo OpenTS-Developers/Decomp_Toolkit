@@ -13,7 +13,10 @@ from pathlib import Path
 TOOLKIT = Path(__file__).resolve().parent   # <workspace>/toolkit
 ROOT = TOOLKIT.parent                       # the workspace root
 LOCAL = ROOT / 'local'
-DEFAULT_GAME = 'dune2000'
+# The Dune audit adapters share these defaults, including imports that bind them at startup.
+DEFAULT_GAME = os.environ.get('WS_DUNE_AUDIT_TARGET', 'dune2000')
+if not re.fullmatch(r'dune2000(?:-[a-z0-9]+)?', DEFAULT_GAME):
+    raise SystemExit('Invalid Dune audit target')
 
 
 def _confined(base, *parts):
@@ -130,11 +133,24 @@ def project_modules(game=DEFAULT_GAME, *, folder=None):
     folder = folder or project(game)
     diff = folder / 'diff.toml'
     units = tomllib.loads(diff.read_text(encoding='utf-8')).get('units', {}) if diff.is_file() else {}
+    # A folded definition can give the Dune comparison unit its own ID.
+    # Only use a unique unit of the same name, with an explicit object override.
+    explicit = {}
+    if game == 'dune2000' or game.startswith('dune2000-'):
+        import csv
+        for path in sorted((folder / 'comparison-units').glob('*.csv')):
+            with path.open(encoding='utf-8-sig', newline='') as stream:
+                for unit in csv.DictReader(stream):
+                    key = (unit['module'], unit['name'])
+                    explicit[key] = unit['id'] if key not in explicit else None
     rows = []
     for path in sorted((folder / 'modules').glob('*.toml')):
         data = tomllib.loads(path.read_text(encoding='utf-8'))
-        rows.append({'id': data['id'], 'name': data['name'],
-                     'object_path': units.get(data['id'], {}).get('object_path', data.get('object_path'))})
+        unit_id = explicit.get((data['id'], data['name']))
+        if unit_id not in units:
+            unit_id = data['id']
+        rows.append({'id': unit_id, 'name': data['name'],
+                     'object_path': units.get(unit_id, {}).get('object_path', data.get('object_path'))})
     return rows
 
 

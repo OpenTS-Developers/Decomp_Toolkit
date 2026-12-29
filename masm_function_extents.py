@@ -46,7 +46,7 @@ def load_inputs(receipt):
 
 def command_paths(receipt):
     command = receipt['command']
-    need(len(command) == 10 and command[1:6] == ['/nologo', '/coff', '/Cp', '/X', '/DD2K'],
+    need(len(command) == 10 and command[1:5] == ['/nologo', '/coff', '/Cp', '/X'] and command[5].startswith('/DDUNE_PATCH='),
          'producer', 'Unsupported actual MASM command')
     need(command[6].startswith('/Fo') and command[7].startswith('/Fl') and command[8] == '/c',
          'producer', 'Actual command requires exactly /Fo, /Fl and one source')

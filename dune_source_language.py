@@ -27,7 +27,7 @@ def asm_arguments(relative, obj, source_root, *, vqa=False, extra=()):
     flags = ['/nologo','/coff','/Cp','/X']
     flags += ['/I'+str(path) for path in includes]
     flags += ['/DWIN32','/DNDEBUG']
-    flags += ['/D_MBCS','/D_LIB'] if vqa else ['/D_WINDOWS','/DD2K']
+    flags += ['/D_MBCS','/D_LIB'] if vqa else ['/D_WINDOWS']
     # Microsoft documents /Fo as placement-sensitive: it must precede /c.
     return flags + list(extra) + ['/Fo'+str(obj),'/c',str(relative)]
 def checked_object_paths(sources):

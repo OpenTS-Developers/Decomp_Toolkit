@@ -25,7 +25,7 @@ class NativeBuildTests(unittest.TestCase):
 
     def test_native_inventory(self):
         providers=nm.inventory()
-        self.assertEqual(len(providers),69)
+        self.assertEqual(len(providers),70)
         by={p['object']:p for p in providers}
         self.assertEqual(by['code/moviecode/clear.obj']['source'],'asm/moviecode/clear.asm')
         self.assertEqual(by['code/moviecode/scale.obj']['tool'],'tasm')

@@ -24,14 +24,75 @@ import ws
 import ws_paths
 import ws_toolchain
 
-GAME = 'dune2000'
+GAME = ws_paths.DEFAULT_GAME
 VQA = ws_paths.ROOT / 'libs/vqalib/code'
 VQM = VQA.parent / 'vqm'
 EXE = 'Dune2000.exe'
 
 
-def description(source_root):
+def recipe(source_root):
     return tomllib.loads((Path(source_root) / 'build.vc5.toml').read_text(encoding='utf-8'))
+
+
+def description(source_root):
+    return apply_variant(recipe(source_root), ws_paths.game(GAME).get('variant', {}))
+
+
+def apply_variant(spec, variant):
+    """Overlay a release on a fresh copy of the shared build description. A variant's defines take the place of the shared ones."""
+    defines = variant.get('define') or spec.get('define', [])
+    if isinstance(defines, str):
+        defines = [defines]
+    if variant.get('vqa_compiler', 'cl6') not in ('cl', 'cl6') or variant.get('vqa_assembler', 'ml') not in ('ml', 'tasm'):
+        raise ValueError('Unknown VQA compiler or assembler')
+    if variant.get('vqa_compiler') == 'cl':
+        spec['vqa_compiler'] = 'cl'
+        spec['vqa_flags'] = ['/nologo', '/W3', '/O2', '/DWIN32', '/DNDEBUG', '/D_MBCS', '/D_LIB', '/Zi']
+    if variant.get('vqa_assembler', 'ml') == 'tasm':
+        spec['vqa_assembler'] = 'tasm'
+    for name in variant.get('single_pass', []):
+        spec.setdefault('sources', {}).setdefault(name, {})['tasm_flags'] = [f for f in spec['tasm_flags'] if f != '/m']
+    for define in defines:
+        for key in ('game_flags', 'vqa_flags', 'masm_flags', 'tasm_flags'):
+            spec[key].append('/D' + define)
+        for library in spec.get('import_libraries', []):
+            library['hint_flags'].append('/D' + define)
+        for settings in spec.get('sources', {}).values():
+            if 'tasm_flags' in settings:
+                settings['tasm_flags'].append('/D' + define)
+        spec['resource_flags'].extend(['/d', define])
+    if 'line_paths' in variant:
+        spec['line_paths'] = variant['line_paths']
+    link = variant.get('link', {})
+    for key, value in link.items():
+        if key == 'archive_sources':
+            continue
+        if key == 'linker' and value in ('link5sp3', 'link'):
+            spec[key] = value
+        elif key in ('link_flags', 'libraries', 'dxguid_symbols'):
+            spec[key] = value
+        elif key in spec['link'] or key == 'include':
+            spec['link'][key] = value
+        else:
+            raise ValueError('Unknown Dune variant link setting: ' + key)
+    for name, group in link.get('archive_sources', {}).items():
+        if group not in ('vqm', 'vqalib', 'volcheck'):
+            raise ValueError('Unknown Dune archive: ' + group)
+        if name in spec['link']['game']:
+            spec['link']['game'].remove(name)
+        if name not in spec['link'][group]:
+            spec['link'][group].insert(0, name)
+    return spec
+
+
+def link_tool(spec):
+    if 'linker' not in spec:
+        return ws_toolchain.game_linker(GAME)
+    from vc5_environment import tool_path, preflight
+    tool = spec['linker']
+    preflight(tool=tool)
+    path = tool_path(tool)
+    return {'path': str(path), 'tool': tool, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()}
 
 
 def source_tool(source):
@@ -55,7 +116,7 @@ def providers(source_root, spec=None):
     groups += [('VQALib', name, False) for name in spec['link'].get('vqalib_unordered', [])]
     groups += [('VQM', name, True) for name in spec['link']['vqm']]
     for group, name, ordered in groups:
-        shared = group in ('VQALib', 'VQM')
+        shared = group in ('VQALib', 'VQM') and not name.startswith(('asm/', 'code/'))
         source = library_source(group, name, source_root) if shared else name
         if shared:
             obj = 'code/' + group.lower() + '/' + PurePosixPath(name).stem + '.obj'
@@ -63,7 +124,10 @@ def providers(source_root, spec=None):
             obj = str(PurePosixPath('code/' + name[4:] if name.startswith('asm/') else name).with_suffix('.obj'))
         if not (Path(source_root) / source).is_file():
             raise SystemExit('Missing Dune build input: ' + source)
-        result.append({'object': obj, 'source': source, 'group': group, 'tool': source_tool(source), 'ordered': ordered,
+        tool = source_tool(source)
+        if shared:
+            tool = spec.get('vqa_assembler' if tool == 'ml' else 'vqa_compiler', tool)
+        result.append({'object': obj, 'source': source, 'group': group, 'tool': tool, 'ordered': ordered,
                        'listing': bool(spec.get('sources', {}).get(name, {}).get('listing'))})
     if len({p['object'] for p in result}) != len(result):
         raise SystemExit('Two Dune sources build the same object')
@@ -112,8 +176,8 @@ def libraries(spec, out):
                  for e in spec.get('import_libraries', [])}
     generated.update({name: out / (name + '.lib') for name in ('volcheck', 'VQALib', 'VQM')})
     order = spec['libraries']
-    if len(set(order)) != len(order) or not generated.keys() <= set(order) or order[-2:] != ['VQALib', 'VQM']:
-        raise ValueError('Expected unique libraries, volcheck among them, followed by VQALib and VQM')
+    if len(set(order)) != len(order) or not generated.keys() <= set(order):
+        raise ValueError('Expected unique libraries including all generated Dune libraries')
     return [generated.get(name, Path(name + '.lib')) for name in order]
 
 
@@ -125,7 +189,7 @@ def object_step(provider, spec, out, places, programs, extra=(), action='/c'):
     fill = lambda flags: [f.format(**places) for f in flags]
     tool = provider['tool']
     if tool in ('cl', 'cl6'):
-        flags = fill(spec['game_flags' if tool == 'cl' else 'vqa_flags']) + setting.get('flags', []) + list(extra)
+        flags = fill(spec['vqa_flags' if provider['group'] in ('VQALib', 'VQM') else 'game_flags']) + setting.get('flags', []) + list(extra)
         program = 'cl.exe' if tool == 'cl' else '"' + programs['cl6'] + '"'
         pch = [f'/Fp"{stem}".pch'] if tool == 'cl6' else []
         outputs = [action] + ([f'/Fo"{obj}"', f'/Fd"{stem}".pdb'] if action == '/c' else [])
@@ -143,6 +207,26 @@ def object_step(provider, spec, out, places, programs, extra=(), action='/c'):
         preprocess = []
     return {'tool': tool, 'command': command, 'target': obj, 'argument': win(source), 'preprocess': preprocess,
             'digest': hashlib.sha256(command.encode()).hexdigest()}
+
+
+def recorded_source(source_root, output, item, paths):
+    """Keep the original file as the dependency and translate only the path in recorded #line directives."""
+    source = item['source']
+    if not paths or item['group'] != 'Game' or item['tool'] != 'cl':
+        return source
+    data = (source_root / source).read_bytes()
+    updated = data
+    for old, new in paths.items():
+        prefix = old.replace('\\', '\\\\').encode('ascii')
+        replacement = new.replace('\\', '\\\\').encode('ascii')
+        updated = re.sub(rb'(?m)^(#line [0-9]+ ")' + re.escape(prefix), lambda m: m[1] + replacement, updated)
+    if updated == data:
+        return source
+    copy = output / 'recorded' / source
+    copy.parent.mkdir(parents=True, exist_ok=True)
+    if not copy.exists() or copy.read_bytes() != updated:
+        copy.write_bytes(updated)
+    return Path(os.path.relpath(copy, source_root)).as_posix()
 
 
 def prepare(source_root, output, extra=None):
@@ -172,12 +256,19 @@ def prepare(source_root, output, extra=None):
             response = 'objects/' + item['object'][:-4] + '.rsp'
             vc6_build.write_changed(output / response, '\n'.join(defines) + '\n')
             added.append('@' + out + '\\' + win(response))
-        step = object_step(item, spec, out, places, programs, added)
+        source = recorded_source(source_root, output, item, spec.get('line_paths'))
+        settings = spec
+        if source != item['source']:
+            settings = dict(spec, game_flags=['/I' + win(PurePosixPath(item['source']).parent), *spec['game_flags']])
+        step = object_step(dict(item, source=source), settings, out, places, programs, added)
         if defines:
             step['digest'] = hashlib.sha256('\n'.join([step['command'], *defines]).encode()).hexdigest()
         step['source'] = str(source_root / item['source'])
         steps['objects\\' + win(item['object'])] = step
-        lines += [f'{step["target"]}: {win(item["source"])}', '\t' + step['command'], *([vc6_build.STRIP_SUFFIXES] if defines else []), '']
+        inputs = win(item['source'])
+        if source != item['source']:
+            inputs += ' ' + win(source)
+        lines += [f'{step["target"]}: {inputs}', '\t' + step['command'], *([vc6_build.STRIP_SUFFIXES] if defines else []), '']
     targets = lambda group: [s['target'] for s, p in zip(steps.values(), items) if p['group'] == group]
     sdk = []
     for entry in spec.get('import_libraries', []):
@@ -185,13 +276,15 @@ def prepare(source_root, output, extra=None):
         hint_obj, lib = f'{out}\\sdk\\{stem}_hint.obj', f'{out}\\sdk\\{stem}.lib'
         flags = [f.format(**places) for f in entry['hint_flags']]
         flags = [f'/I"{f[2:]}"' if f.startswith('/I') and Path(f[2:]).is_absolute() else f for f in flags]
-        lines += [f'{hint_obj}: {win(entry["hint"])}', '\tcl.exe ' + ' '.join(flags) + f' /Fo"{hint_obj}" {win(entry["hint"])}', '',
+        vc6_build.write_changed(output / 'sdk' / (stem + '_hint.flags'), ' '.join(flags) + '\n')
+        lines += [f'{hint_obj}: {win(entry["hint"])} {out}\\sdk\\{stem}_hint.flags', '\tcl.exe ' + ' '.join(flags) + f' /Fo"{hint_obj}" {win(entry["hint"])}', '',
                   f'{lib}: {win(entry["definition"])} {hint_obj}',
                   f'\tlib.exe /nologo /machine:I386 /def:{win(entry["definition"])} /out:"{lib}" "{hint_obj}"', '']
         sdk.append(lib)
     res = f'{out}\\resource.res'
     rc = win(spec['resource'])
-    lines += [f'{res}: {rc}', '\trc.exe ' + ' '.join(spec['resource_flags']) + f' /fo"{res}" {rc}', '']
+    vc6_build.write_changed(output / 'resource.flags', ' '.join(spec['resource_flags']) + '\n')
+    lines += [f'{res}: {rc} {out}\\resource.flags', '\trc.exe ' + ' '.join(spec['resource_flags']) + f' /fo"{res}" {rc}', '']
     archives = []
     for group in dict.fromkeys(p['group'] for p in items if p['group'] != 'Game'):
         library = f'{out}\\{group}.lib'
@@ -207,7 +300,7 @@ def prepare(source_root, output, extra=None):
             f'/out:"{exe}" /map:"{out}\\Dune2000.map"', *[f'"{t}"' for t in targets('Game')], f'"{res}"',
             *[f'"{lib}"' for lib in libraries(spec, Path(out))]]
     vc6_build.write_changed(output / 'link.rsp', '\n'.join(link) + '\n')
-    linker = ws_toolchain.game_linker(GAME)
+    linker = link_tool(spec)
     vc6_build.write_changed(output / 'linker.json', json.dumps(linker, indent=2) + '\n')
     command = 'link.exe' if linker['path'] == 'link' else '"' + linker['path'] + '"'
     lines += [f'{exe}: ' + ' \\\n '.join(targets('Game') + archives + [res] + sdk + [f'{out}\\link.rsp', f'{out}\\linker.json']),
@@ -250,7 +343,8 @@ def link_inputs(output, source=None):
         return vc6_build.link_inputs(GAME, output, 'Dune2000.map', roots)
     path = output / 'link-inputs.json'
     path.unlink(missing_ok=True)
-    vc6_build.draft_link_inputs(source / 'project', output, 'Dune2000.map', roots, path)
+    project = ws_paths.project(GAME).relative_to(ws_paths.source(GAME))
+    vc6_build.draft_link_inputs(source / project, output, 'Dune2000.map', roots, path)
 
 
 def run(source_root, output, target, steps, *, full=False, only=None):
@@ -383,4 +477,9 @@ if __name__ == '__main__':
     action = sys.argv[1] if len(sys.argv) > 1 else ''
     if action not in ('build', 'unit'):
         raise SystemExit(__doc__)
-    (build_main if action == 'build' else unit_main)(sys.argv[2:])
+    args = sys.argv[2:]
+    if args[:1] == ['--target']:
+        if len(args) < 2 or ws_paths.game(args[1]).get('variant', {}).get('base') != 'dune2000':
+            raise SystemExit('Expected a Dune variant after --target')
+        GAME, args = args[1], args[2:]
+    (build_main if action == 'build' else unit_main)(args)

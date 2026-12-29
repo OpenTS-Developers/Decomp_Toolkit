@@ -467,7 +467,13 @@ def cmd_audit(args):
         return 0
     if args.kind not in kinds:
         raise SystemExit('Unknown audit ' + repr(args.kind) + '; known: ' + ', '.join(kinds))
-    return subprocess.run([sys.executable, '-B', str(ws_paths.adapter_script(kinds[args.kind])), *args.rest], cwd=ROOT).returncode
+    env = os.environ.copy()
+    extra = []
+    if ws_paths.game(args.game).get('variant', {}).get('base') == 'dune2000':
+        env['WS_DUNE_AUDIT_TARGET'] = args.game
+        if args.kind == 'link-inputs':
+            extra = ['--out', str(ws_paths.native_root(args.game))]
+    return subprocess.run([sys.executable, '-B', str(ws_paths.adapter_script(kinds[args.kind])), *extra, *args.rest], cwd=ROOT, env=env).returncode
 
 
 def cmd_run(args):
