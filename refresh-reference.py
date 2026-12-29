@@ -38,7 +38,7 @@ def write_selector(path, current, manifest):
                 'native_cli': CLI.relative_to(ROOT).as_posix(), 'native_cli_sha256': manifest['diffzilla_cli_sha256'],
                 'note': 'Current reference selector. History is in git.'}
     tracked = json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
-    if any(tracked.get(k) != selector[k] for k in ('export_id', 'native_cli_sha256')):
+    if any(tracked.get(k) != selector[k] for k in ('export_path', 'export_id', 'native_cli_sha256')):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(selector, indent=2) + '\n', encoding='utf-8', newline='\n')
 

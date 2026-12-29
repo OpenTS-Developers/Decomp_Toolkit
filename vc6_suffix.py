@@ -203,9 +203,10 @@ def read_header(path):
 
 def list_path(game):
     """The game's suffix list, or None when its build does not use one."""
-    folder = ws_paths.source(game).parent
+    target = ws_paths.game(game)
+    folder = target['source'].parent
     name = tomllib.loads((folder / 'build.vc6.toml').read_text(encoding='utf-8')).get('bss_suffixes')
-    return folder / name if name else None
+    return target['path'].parent / name if name else None
 
 
 def read_list(path):
@@ -312,9 +313,9 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog='ws suffixes', description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('game')
     parser.add_argument('--output', type=Path,
-                        help='file to write (default: the list build.vc6.toml names, or bss_suffixes.toml beside it)')
+                        help='file to write (default: the list build.vc6.toml names, or bss_suffixes.toml, beside the target game.toml)')
     args = parser.parse_args(argv)
-    make(args.game, args.output or list_path(args.game) or ws_paths.source(args.game).parent / 'bss_suffixes.toml')
+    make(args.game, args.output or list_path(args.game) or ws_paths.game(args.game)['path'].parent / 'bss_suffixes.toml')
 
 
 if __name__ == '__main__':

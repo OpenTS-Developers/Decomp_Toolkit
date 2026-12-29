@@ -87,7 +87,7 @@ def compiler_directory(game, output, source):
 def temp_name(game, directory):
     # TEMP length also changes VC6's RTTI output. Keep the full path the same length
     # when a workspace configures a different short TEMP base.
-    prefix = 'ts' if game == 'tibsun' else game
+    prefix = game.replace('tibsun', 'ts', 1)
     digits = ws_paths.TEMP_BUDGET - len(str(ws_paths.temp_base().resolve() / prefix))
     return prefix + str(int(directory.name)).zfill(digits)
 
@@ -194,18 +194,36 @@ def import_library_rules(output, definition, argument):
 STRIP_SUFFIXES = f'\t"{sys.executable}" -B "{Path(__file__).with_name("vc6_suffix.py")}" strip $@'
 
 
+def target_folder(target, checkout):
+    """The target's game.toml directory in a source checkout, including a patch's subdirectory."""
+    root = target['source'].parent
+    folder = target['path'].parent
+    return checkout / folder.relative_to(root) if folder.is_relative_to(root) else folder
+
+
 def prepare(game, source, layout, output, overlay=None, suffixes=True):
     """NMAKE file for one source tree. overlay (an untracked TOML file) adapts the file lists for another tree:
     remove = [names], game/assembly = [extra names], [object_names] source name -> object stem.
     suffixes=False leaves out the .bss name suffixes, for tools that read the objects themselves."""
     # A checkout of the game repository (a worker's) brings its own build description; another tree uses the game's.
+    target = ws_paths.game(game)
     description = Path(source).parent / 'build.vc6.toml'
     if not description.exists():
-        description = ws_paths.source(game).parent / 'build.vc6.toml'
+        description = target['source'].parent / 'build.vc6.toml'
     spec = tomllib.loads(description.read_text())
+    if define := target.get('variant', {}).get('define'):
+        for flags in ('game_flags', 'vqa_flags', 'asm_flags'):
+            spec[flags].append('/D' + define)
+        if 'resource_flags' in spec:
+            spec['resource_flags'].extend(['/D', define])
     extra = tomllib.loads(overlay.read_text()) if overlay else {}
     removed = set(extra.get('remove', []))
-    suffixes = vc6_suffix.read_list(description.parent / spec['bss_suffixes']) if suffixes and spec.get('bss_suffixes') else {}
+    # The source list is shared; .bss order comes from this target's image, never the family's default.
+    folder = target_folder(target, description.parent)
+    suffix_path = folder / spec['bss_suffixes'] if suffixes and spec.get('bss_suffixes') else None
+    if folder != description.parent and suffix_path and not suffix_path.is_file():
+        suffix_path = None
+    suffixes = vc6_suffix.read_list(suffix_path)
     groups = {'game': [n for n in spec['game'] if n not in removed] + extra.get('game', []),
               'assembly': [n for n in spec['assembly'] if n not in removed] + extra.get('assembly', []),
               'vqa': [n for n in spec['vqa'] if n not in removed], 'vqm': [n for n in spec.get('vqm', []) if n not in removed]}
@@ -261,7 +279,8 @@ def prepare(game, source, layout, output, overlay=None, suffixes=True):
         resource_input = '"' + str(res) + '"'
     else:
         resource_input = 'sun.res'
-        lines.extend([f'sun.res: "{res}"', '\trc ' + ' '.join(spec['resource_flags']) + f' /i "{source}" /fo $@ "{res}"', ''])
+        # Unlike objects, the resource has no deps.json entry. Rebuild when its command changes too.
+        lines.extend([f'sun.res: "{res}" build.nmk', '\trc ' + ' '.join(spec['resource_flags']) + f' /i "{source}" /fo $@ "{res}"', ''])
     import_libraries = []
     for name in spec.get('import_libraries', []):
         lines.extend(import_library_rules(output, source / name, Path('source') / name))
@@ -393,12 +412,13 @@ def source_state(source):
 
 
 def build_project(game, source):
-    checkout_spec = source.parent / 'game.toml'
-    project = ws_paths.project(game)
-    if checkout_spec.is_file():
+    target = ws_paths.game(game)
+    folder = target_folder(target, source.parent)
+    checkout_spec = folder / 'game.toml'
+    if checkout_spec != target['path'] and checkout_spec.is_file():
         checkout = tomllib.loads(checkout_spec.read_text(encoding='utf-8'))
-        project = source.parent / checkout['project']
-    return project
+        return folder / checkout['project']
+    return target['project']
 
 
 def build_main(game, argv=None):

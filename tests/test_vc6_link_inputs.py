@@ -72,8 +72,8 @@ class LinkInputs(unittest.TestCase):
                 (source / name).touch()
             config = ('game=["z.cpp","a.cpp"]\nvqa=["v.cpp","b.cpp","p.asm"]\nvqm=["c.asm"]\nassembly=["y.asm","x.asm"]\n'
                       'game_flags=[]\nvqa_flags=[]\nasm_flags=[]\nlink_flags=[]\nlibraries=[]\nresource="test.res"\n')
-            with patch.dict(vc6_build.LIBRARY, {'vqa': (source, 'vqalib'), 'vqm': (source, 'vqm')}), patch.object(vc6_build, 'library_dirs', return_value=[]), \
-                    patch.object(vc6_build.ws_toolchain, 'game_linker', return_value={'path': 'link'}):
+            game = {'path': root / 'game.toml', 'source': source, 'toolchain': {'environment': 'vc6'}}
+            with patch.dict(vc6_build.LIBRARY, {'vqa': (source, 'vqalib'), 'vqm': (source, 'vqm')}), patch.object(vc6_build.ws_paths, 'game', return_value=game):
                 (root / 'build.vc6.toml').write_text(config)
                 makefile, _ = vc6_build.prepare('tibsun', source, 'public', root / 'out')
                 files = [line for line in (root / 'out/link.rsp').read_text().splitlines() if line.rstrip('"').endswith(('.obj', '.lib', '.res'))]

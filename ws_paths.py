@@ -6,6 +6,7 @@ version identity lives in stamp files (BUILD.json, local/ref/<game>.json).
 import functools
 import json
 import os
+import re
 import shutil
 from pathlib import Path
 
@@ -204,6 +205,20 @@ def _game(gid):
     for key in ('project', 'source'):
         data[key] = (base / data[key]).resolve()
     data['config'] = {k: (base / v).resolve() for k, v in data.get('config', {}).items()}
+    if 'variant' in data:
+        variant = data['variant']
+        if not isinstance(variant, dict) or not isinstance(variant.get('base'), str) or variant['base'] not in known:
+            raise SystemExit(str(path) + ': variant.base must name a registered game')
+        define = variant.get('define', '')
+        if 'define' in variant and (not isinstance(define, str) or not re.fullmatch(r'[A-Za-z_]\w*(?:=\w+)?', define, re.ASCII)):
+            raise SystemExit(str(path) + ': expected one variant.define such as TS_PATCH=202')
+        # A copied adapter or selector must never build or refresh the parent game.
+        for name in ('build', 'unit', 'reference'):
+            command = data.get('adapters', {}).get(name)
+            if command is not None and (not isinstance(command, list) or command[-1:] != [gid]):
+                raise SystemExit(str(path) + ': ' + name + ' adapter must end in ' + gid)
+        if not data['config'].get('reference_selector', base).is_relative_to(base):
+            raise SystemExit(str(path) + ': reference_selector must be local to this target')
     for binary in data.get('binaries', []):
         if 'location' in binary:
             binary['location'] = (base / binary['location']).resolve()
