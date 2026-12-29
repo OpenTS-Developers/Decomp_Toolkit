@@ -32,8 +32,8 @@ class PatchTargets(unittest.TestCase):
         self.enterContext(patch.dict(vc6_build.LIBRARY, {'vqa': (self.source, 'vqalib'), 'vqm': (self.source, 'vqm')}))
         (self.root / 'workspace.toml').write_text('[games]\ntibsun="games/tibsun/game.toml"\nts1="games/ts1/game.toml"\n'
                                                   'ts1-117="games/ts1/patches/117/game.toml"\n')
-        (self.family / 'build.vc6.toml').write_text('game=["unit.cpp"]\nassembly=[]\nvqa=["video.c"]\nvqm=["codec.asm"]\n'
-                                                   'game_flags=["/Gr"]\nvqa_flags=["/DVQA_TS117"]\nasm_flags=["/coff"]\n'
+        (self.family / 'build.vc6.toml').write_text('define=["TS_PATCH=117","TS_117A"]\ngame=["unit.cpp"]\nassembly=[]\nvqa=["video.c"]\nvqm=["codec.asm"]\n'
+                                                   'game_flags=["/Gr"]\nvqa_flags=["/D_LIB"]\nasm_flags=["/coff"]\n'
                                                    'resource="sun.rc"\nresource_flags=["/d","NDEBUG"]\nlink_flags=[]\nlibraries=[]\n'
                                                    'bss_suffixes="bss_suffixes.toml"\n')
         (self.family / 'bss_suffixes.toml').write_text('[unit]\nFamily="_zzAB"\n')
@@ -49,10 +49,12 @@ class PatchTargets(unittest.TestCase):
         self.assertEqual(self.build.build_project(gid, self.source), self.target / 'project')
         default, original = self.build.prepare('ts1', self.source, 'public', ws_paths.native_root('ts1'))
         makefile, steps = self.build.prepare(gid, self.source, 'public', ws_paths.native_root(gid))
-        self.assertNotIn('TS_PATCH', default.read_text())
+        for command in ('/Gr /DTS_PATCH=117 /DTS_117A', '/D_LIB /DTS_PATCH=117 /DTS_117A', 'rc /d NDEBUG /D TS_PATCH=117 /D TS_117A'):
+            self.assertIn(command, default.read_text())
+        self.assertNotIn('TS_117A', makefile.read_text())
         self.assertIn('@objects', default.read_text())
         self.assertNotIn('@objects', makefile.read_text())
-        for command in ('/Gr /DTS_PATCH=117', '/DVQA_TS117 /DTS_PATCH=117', '/coff /DTS_PATCH=117', 'rc /d NDEBUG /D TS_PATCH=117'):
+        for command in ('/Gr /DTS_PATCH=117', '/D_LIB /DTS_PATCH=117', '/coff /DTS_PATCH=117', 'rc /d NDEBUG /D TS_PATCH=117'):
             self.assertIn(command, makefile.read_text())
         for obj, step in steps.items():
             self.assertNotEqual(step['digest'], original[obj]['digest'])
@@ -110,7 +112,8 @@ class PatchTargets(unittest.TestCase):
         manifest = path.read_text()
         for before, after, error in [('"build","ts1-117"', '"build","ts1"', 'build adapter must end in ts1-117'),
                                      ('config/reference.json', '../../config/reference.json', 'reference_selector'),
-                                     ('TS_PATCH=117', 'TS_PATCH=117 /DOTHER', 'variant.define')]:
+                                     ('TS_PATCH=117', 'TS_PATCH=117 /DOTHER', 'variant.define'),
+                                     ('"TS_PATCH=117"', '["TS_PATCH=117","TS_PATCH=115"]', 'without repeated names')]:
             with self.subTest(after=after):
                 path.write_text(manifest.replace(before, after))
                 with self.assertRaisesRegex(SystemExit, error):

@@ -209,10 +209,7 @@ def _game(gid):
         variant = data['variant']
         if not isinstance(variant, dict) or not isinstance(variant.get('base'), str) or variant['base'] not in known:
             raise SystemExit(str(path) + ': variant.base must name a registered game')
-        defines = variant.get('define', [])
-        defines = variant['define'] = [defines] if isinstance(defines, str) else defines
-        if not isinstance(defines, list) or not all(isinstance(d, str) and re.fullmatch(r'[A-Za-z_]\w*(?:=\w+)?', d, re.ASCII) for d in defines):
-            raise SystemExit(str(path) + ': expected variant.define such as TS_PATCH=202, or a list of them')
+        variant['define'] = define_list(variant.get('define', []), str(path) + ': expected variant.define')
         # A copied adapter or selector must never build or refresh the parent game.
         for name in ('build', 'unit', 'reference'):
             command = data.get('adapters', {}).get(name)
@@ -224,6 +221,16 @@ def _game(gid):
         if 'location' in binary:
             binary['location'] = (base / binary['location']).resolve()
     return data
+
+
+def define_list(value, message):
+    """The release defines of a build description or a variant: one such as TS_PATCH=202, or a list of them."""
+    defines = [value] if isinstance(value, str) else value
+    if not isinstance(defines, list) or not all(isinstance(d, str) and re.fullmatch(r'[A-Za-z_]\w*(?:=\w+)?', d, re.ASCII) for d in defines):
+        raise SystemExit(message + ' such as TS_PATCH=202, or a list of them')
+    if len({d.split('=')[0] for d in defines}) != len(defines):
+        raise SystemExit(message + ' without repeated names')
+    return defines
 
 
 def source(gid=DEFAULT_GAME):

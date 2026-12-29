@@ -201,6 +201,18 @@ def target_folder(target, checkout):
     return checkout / folder.relative_to(root) if folder.is_relative_to(root) else folder
 
 
+def read_description(description, target):
+    """build.vc6.toml with the defines that name the release in every flag list. A variant's defines take the place of the family's."""
+    spec = tomllib.loads(description.read_text())
+    defines = target.get('variant', {}).get('define') or ws_paths.define_list(spec.get('define', []), str(description) + ': expected define')
+    for define in defines:
+        for flags in ('game_flags', 'vqa_flags', 'asm_flags'):
+            spec[flags].append('/D' + define)
+        if 'resource_flags' in spec:
+            spec['resource_flags'].extend(['/D', define])
+    return spec
+
+
 def prepare(game, source, layout, output, overlay=None, suffixes=True):
     """NMAKE file for one source tree. overlay (an untracked TOML file) adapts the file lists for another tree:
     remove = [names], game/assembly = [extra names], [object_names] source name -> object stem.
@@ -210,12 +222,7 @@ def prepare(game, source, layout, output, overlay=None, suffixes=True):
     description = Path(source).parent / 'build.vc6.toml'
     if not description.exists():
         description = target['source'].parent / 'build.vc6.toml'
-    spec = tomllib.loads(description.read_text())
-    for define in target.get('variant', {}).get('define', []):
-        for flags in ('game_flags', 'vqa_flags', 'asm_flags'):
-            spec[flags].append('/D' + define)
-        if 'resource_flags' in spec:
-            spec['resource_flags'].extend(['/D', define])
+    spec = read_description(description, target)
     extra = tomllib.loads(overlay.read_text()) if overlay else {}
     removed = set(extra.get('remove', []))
     # The source list is shared; .bss order comes from this target's image, never the family's default.

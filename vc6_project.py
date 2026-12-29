@@ -5,7 +5,6 @@ The project lives in local/dsp/<game> and is for browsing, editing and trying th
 import os
 import re
 import shutil
-import tomllib
 from pathlib import Path
 
 import native_nmake
@@ -25,7 +24,7 @@ class Project:
         description = self.source.parent / 'build.vc6.toml'
         if not description.is_file():
             raise SystemExit('ws dsp writes Visual C++ 6 projects; ' + game + ' needs other compilers too')
-        self.spec = tomllib.loads(description.read_text())
+        self.spec = vc6_build.read_description(description, ws_paths.game(game))
         self.environment = ws_toolchain.environment(game, tool='cl')
 
     def path(self, file):
@@ -123,5 +122,5 @@ class Project:
 
 
 def options(flags):
-    """Compiler or resource flags as the IDE writes them: /D "NAME"."""
-    return re.sub(r'(/D|/d) ?(\w+)', r'\1 "\2"', ' '.join(flags))
+    """Compiler or resource flags as the IDE writes them: /D "NAME" or /D NAME=VALUE."""
+    return re.sub(r'(/D|/d) ?(\w+)(?![\w=])', r'\1 "\2"', ' '.join(flags))
