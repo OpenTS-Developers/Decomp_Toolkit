@@ -1,0 +1,54 @@
+schema = 1
+id = "vc6-rtm-compiler"
+toolchain = "vc6-rtm"
+description = "Visual C++ 6.0 compiler and linker, original release (no service pack)"
+versions = {cl = "12.0.8168.0", c1 = "12.0.8168.0", c1xx = "12.0.8168.0", c2 = "12.0.8168.0", link = "6.0.8168.0", cvtres = "5.0.1720.1", mspdb60 = "6.0.8168.0"}
+rules = "compilers/vc6"
+
+[[sources]]
+kind = "media"
+name = "VCP600ENU1.iso"
+sha256 = "200daf7550bcc4d507dfa046157733cc538ac85aa58679fe391dd5a6bbebeaf9"
+note = "Visual C++ 6.0 Professional, disc 1, June 1998. Extract the disc (7-Zip reads it, the Windows tar.exe does not) and install from the directory"
+
+[[files]]
+path = "VC98/Bin/CL.EXE"
+media = "VC98/BIN/CL.EXE"
+size = 65536
+sha256 = "d9220fdfaf355c81f26e7b03c5dc628ec72ff81c99dc38ed98b1ad4bdbbb309c"
+
+[[files]]
+path = "VC98/Bin/C1.DLL"
+media = "VC98/BIN/C1.DLL"
+size = 667697
+sha256 = "ee14a2603a1339f95db2e396751f7e51b50e421731229fb2416a01f974689d80"
+
+[[files]]
+path = "VC98/Bin/C1XX.DLL"
+media = "VC98/BIN/C1XX.DLL"
+size = 1183795
+sha256 = "4095e9e8de5ac4b13dbfe310abb8de711475b1a92c5f94375919947937f3237e"
+
+[[files]]
+path = "VC98/Bin/c2.dll"
+media = "VC98/BIN/C2.DLL"
+size = 737329
+sha256 = "45187b0b6288240f73272a7c61e6329c50048a76e57db3bb87b6f0229e09e27d"
+
+[[files]]
+path = "VC98/Bin/LINK.EXE"
+media = "VC98/BIN/LINK.EXE"
+size = 462901
+sha256 = "08d3a4c9701c8f6c871b2c48bd74d07422aa1f86e5d9a4ddb2c9bd6a88b857e7"
+
+[[files]]
+path = "VC98/Bin/CVTRES.EXE"
+media = "VC98/BIN/CVTRES.EXE"
+size = 15632
+sha256 = "5e8377423582f57a94432209405fc3a96615e1799cbfab62787bed6ff40f8fe5"
+
+[[files]]
+path = "Common/MSDev98/Bin/MSPDB60.DLL"
+media = "COMMON/MSDEV98/BIN/MSPDB60.DLL"
+size = 180276
+sha256 = "7c90b80d42914562332e28c253415e72a80c6651003d08a9ffdc4ba6e27fc37c"

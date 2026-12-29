@@ -6,10 +6,12 @@ import pathlib
 import vc5_environment as vc5
 
 MANIFEST = pathlib.Path(__file__).resolve().parent / 'vc6/toolchain.json'
+# Environments: the service pack tools (vc6) and the original release (vc6-rtm, see vc6_rtm_environment.py).
+MANIFESTS = {'vc6': MANIFEST, 'vc6-rtm': MANIFEST.with_name('toolchain-rtm.json')}
 
 
-def configuration():
-    manifest = json.loads(MANIFEST.read_text(encoding='utf-8'))
+def configuration(profile='vc6'):
+    manifest = json.loads(MANIFESTS[profile].read_text(encoding='utf-8'))
     root = pathlib.Path(manifest['root'])
     if not root.is_absolute():
         root = vc5.TOOLCHAINS / root  # installed by `ws toolchain install` (vc6-compiler, vc6-headers)
@@ -25,8 +27,8 @@ def dune_preflight(ambient=None):
     return check_components(ambient)
 
 
-def check_components(ambient=None, extras=()):
-    manifest, root = configuration()
+def check_components(ambient=None, extras=(), profile='vc6'):
+    manifest, root = configuration(profile)
     pins = {}
     for entry in manifest['components']:
         path = (root / entry['path']).resolve()
@@ -62,7 +64,7 @@ def check_components(ambient=None, extras=()):
     digest = hashlib.sha256(json.dumps(headers, sort_keys=True).encode()).hexdigest()
     if len(headers) != manifest['headers']['files'] or digest != manifest['headers']['tree_sha256']:
         raise vc5.ToolchainError('VC6 headers differ from reviewed SDK inventory')
-    fingerprint = hashlib.sha256((vc5.sha(MANIFEST) + vc5.sha(pathlib.Path(__file__)) + ''.join(c['manifest_sha256'] for c in extras)).encode()).hexdigest()
+    fingerprint = hashlib.sha256((vc5.sha(MANIFESTS[profile]) + vc5.sha(pathlib.Path(__file__)) + ''.join(c['manifest_sha256'] for c in extras)).encode()).hexdigest()
     return {'status': 'ready', 'sdk': str(root), 'fingerprint': fingerprint,
             'files': [{'path': str(p), 'sha256': h} for p, h in all_files.items()], 'dependencies': dependencies,
             'headers': manifest['headers']}
@@ -93,18 +95,18 @@ TOOLS = {
 }
 
 
-def preflight(ambient=None, *, tool=None):
+def preflight(ambient=None, *, tool=None, profile='vc6'):
     from ws_toolchain import component
     if tool and tool.lower().removesuffix('.exe') not in TOOLS:
         raise vc5.ToolchainError('Unknown VC6 tool: ' + tool)
-    return check_components(ambient, [component(cid) for cid in ('vc6-build-tools', 'vc6-sdk')])
+    return check_components(ambient, [component(profile + cid) for cid in ('-build-tools', '-sdk')], profile)
 
 
-def environment(ambient=None, *, tool=None):
+def environment(ambient=None, *, tool=None, profile='vc6'):
     vc5.quiet_loader_errors()
     source = dict(os.environ if ambient is None else ambient)
-    preflight(source, tool=tool)
-    _, root = configuration()
+    preflight(source, tool=tool, profile=profile)
+    _, root = configuration(profile)
     env = {k: v for k, v in source.items() if k.upper() not in vc5.CLEAN}
     env['PATH'] = os.pathsep.join(map(str, [root / 'VC98/Bin', root / 'Common/MSDev98/Bin', *vc5.system_dirs(source)]))
     env['INCLUDE'] = os.pathsep.join(str(root / p) for p in ('VC98/Include', 'VC98/ATL/Include', 'VC98/MFC/Include'))
@@ -114,5 +116,5 @@ def environment(ambient=None, *, tool=None):
     return env
 
 
-def run_tool(tool, args, *, ambient=None, **kwargs):
-    return vc5.run_tool(tool, args, ambient=ambient, native_vc6=True, **kwargs)
+def run_tool(tool, args, *, ambient=None, profile='vc6', **kwargs):
+    return vc5.run_tool(tool, args, ambient=ambient, native_vc6=profile, **kwargs)

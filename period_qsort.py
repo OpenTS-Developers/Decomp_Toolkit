@@ -9,11 +9,12 @@ from contextlib import contextmanager
 
 import vc5_environment as vc5
 import vc6_environment as vc6
+import vc6_rtm_environment as vc6_rtm
 from vc6_imports import Image
 import ws_toolchain as tc
 
 # Component: its environment and the number of functions its LINK imports from MSVCRT.
-VARIANTS = {'vc5-period-qsort': (vc5, 97), 'vc6-period-qsort': (vc6, 115)}
+VARIANTS = {'vc5-period-qsort': (vc5, 97), 'vc6-period-qsort': (vc6, 115), 'vc6-rtm-period-qsort': (vc6_rtm, 115)}
 
 
 @contextmanager

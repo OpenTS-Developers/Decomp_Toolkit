@@ -234,6 +234,8 @@ def prepare(game, source, layout, output, overlay=None, suffixes=True):
     lines = []
     members = {}
     steps = {}
+    # The rules name no compiler path. Objects of another VC6 release are stale; those of the default stay valid.
+    toolchain = [n for n in [ws_toolchain.spec(game)[0]] if n != 'vc6']
     for group, names in groups.items():
         library = group in LIBRARY
         folder = LIBRARY[group][0] if library else source
@@ -272,7 +274,7 @@ def prepare(game, source, layout, output, overlay=None, suffixes=True):
                 cmd += ' ' + args[-1]
             rule = f'\t{cmd} /Fo$@ "{argument}"'
             steps[obj] = {'tool': 'ml' if assembly else 'cl', 'args': args, 'argument': str(argument), 'source': str(src),
-                          'digest': hashlib.sha256('\n'.join([rule, *defines]).encode()).hexdigest()}
+                          'digest': hashlib.sha256('\n'.join([rule, *defines, *toolchain]).encode()).hexdigest()}
             lines.extend([f'{obj}: "{src}"', rule, *([STRIP_SUFFIXES] if defines else []), ''])
     res = source / spec['resource']
     if res.suffix.lower() == '.res':

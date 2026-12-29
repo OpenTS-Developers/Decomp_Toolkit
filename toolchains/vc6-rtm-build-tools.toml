@@ -1,0 +1,46 @@
+schema = 1
+id = "vc6-rtm-build-tools"
+toolchain = "vc6-rtm"
+description = "VC6 librarian, NMAKE and resource compiler of the original release, with the assembler the originals used"
+versions = {ml = "6.13.7299", lib = "6.00.8168", nmake = "6.00.8168", rc = "5.00.1641"}
+rules = "compilers/vc6"
+
+[[sources]]
+kind = "media"
+name = "VCP600ENU1.iso"
+sha256 = "200daf7550bcc4d507dfa046157733cc538ac85aa58679fe391dd5a6bbebeaf9"
+note = "Visual C++ 6.0 Professional, disc 1, June 1998. Extract the disc (7-Zip reads it, the Windows tar.exe does not) and install from the directory"
+
+[[sources]]
+kind = "component"
+name = "vc6-build-tools"
+note = "ml.exe is not on this disc; the same file as in vc6-build-tools"
+
+[[files]]
+path = "Common/MSDev98/Bin/RC.EXE"
+media = "COMMON/MSDEV98/BIN/RC.EXE"
+size = 7440
+sha256 = "582d0e68739b1128199d0ffc12eb62f48a17a3216a791fd6be948ff9e2eb2ffa"
+
+[[files]]
+path = "Common/MSDev98/Bin/RCDLL.DLL"
+media = "COMMON/MSDEV98/BIN/RCDLL.DLL"
+size = 107792
+sha256 = "5932342fc326b056988cebc710b414592b81c9ba18b9ae247b838a6021f2e434"
+
+[[files]]
+path = "VC98/Bin/lib.exe"
+media = "VC98/BIN/LIB.EXE"
+size = 16436
+sha256 = "35aa049482a40f3ce04028200151cd6f1d417dc50de6bc7951e310654f167df9"
+
+[[files]]
+path = "VC98/Bin/nmake.exe"
+media = "VC98/BIN/NMAKE.EXE"
+size = 77882
+sha256 = "4e7cdfb0fdb6f73ba6c7c429d4ce70812ec80d42a1f8804981b44f8112f89e6e"
+
+[[files]]
+path = "VC98/Bin/ml.exe"
+size = 351744
+sha256 = "3159512d1fb4f8b9e4c9ec4125d06c3e9d9adc5a675715670f4ea705f5472705"

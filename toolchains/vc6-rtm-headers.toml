@@ -1,0 +1,5945 @@
+schema = 1
+id = "vc6-rtm-headers"
+toolchain = "vc6-rtm"
+description = "Visual C++ 6.0 headers, original release (VC98/Include)"
+rules = "compilers/vc6"
+
+[[sources]]
+kind = "media"
+name = "VCP600ENU1.iso"
+sha256 = "200daf7550bcc4d507dfa046157733cc538ac85aa58679fe391dd5a6bbebeaf9"
+note = "Visual C++ 6.0 Professional, disc 1, June 1998. Extract the disc (7-Zip reads it, the Windows tar.exe does not) and install from the directory"
+
+[[files]]
+path = "VC98/Include/_DBDAO.H"
+media = "VC98/INCLUDE/_DBDAO.H"
+size = 21864
+sha256 = "cd3fa85e187fec22bba9157d3cedca871a3f91b6cb1ebd8e5c9f7980401a4358"
+
+[[files]]
+path = "VC98/Include/_ENTRYID.H"
+media = "VC98/INCLUDE/_ENTRYID.H"
+size = 2571
+sha256 = "c4542c34a37e709374abd074931f4d480ccfad637842e3d9b049317a82c791dc"
+
+[[files]]
+path = "VC98/Include/ACCCTRL.H"
+media = "VC98/INCLUDE/ACCCTRL.H"
+size = 21912
+sha256 = "4fd431e279d7fd80934fae6f29b9dc7fcac5012ee4e5d86b591795941b279437"
+
+[[files]]
+path = "VC98/Include/ACLAPI.H"
+media = "VC98/INCLUDE/ACLAPI.H"
+size = 27863
+sha256 = "c22ca234162e3b41981bc8b2b09533ed44d887ca13f52464d8351f4da46250c7"
+
+[[files]]
+path = "VC98/Include/ACLCLS.H"
+media = "VC98/INCLUDE/ACLCLS.H"
+size = 3735
+sha256 = "4f6f3b7fb58191e3e1f3416f59bccc79d2f0ff4c60e91167270c75dddc096452"
+
+[[files]]
+path = "VC98/Include/ACLSID.H"
+media = "VC98/INCLUDE/ACLSID.H"
+size = 747
+sha256 = "f6420c3531908eb402de7669247039ac9ff9c513b519b62ea86cddcd87f4d3e3"
+
+[[files]]
+path = "VC98/Include/ACSMGTC.H"
+media = "VC98/INCLUDE/ACSMGTC.H"
+size = 269
+sha256 = "d9cc92be792107bff5030d4e29b8f5890a46cacfb7f2c02b51c971209ce10c71"
+
+[[files]]
+path = "VC98/Include/ACSSVCC.H"
+media = "VC98/INCLUDE/ACSSVCC.H"
+size = 267
+sha256 = "017e69dc750cd26bd25441312430e5261b958b59909ce006f17ed07e35d37edb"
+
+[[files]]
+path = "VC98/Include/ACTIVECF.H"
+media = "VC98/INCLUDE/ACTIVECF.H"
+size = 833
+sha256 = "9abf321d52b43239469625b8a39032dbe9057b33312a615b5e890ffcb65e7e4d"
+
+[[files]]
+path = "VC98/Include/ACTIVEDS.H"
+media = "VC98/INCLUDE/ACTIVEDS.H"
+size = 1111
+sha256 = "3236d35a7f282b1c58320c8009319ea3b8853548fd1f1d946a1c2c9fba5ce072"
+
+[[files]]
+path = "VC98/Include/ACTIVEX.MAK"
+media = "VC98/INCLUDE/ACTIVEX.MAK"
+size = 39805
+sha256 = "b70b7ad154e8408386c9d40632a2718ed0f0874bf126fdec4d1073d4c0c21bc7"
+
+[[files]]
+path = "VC98/Include/ACTIVEX.RCV"
+media = "VC98/INCLUDE/ACTIVEX.RCV"
+size = 3794
+sha256 = "0942aebcb02ae4d77ab4c3da4c8bb3308dad9bacbbcf53276757d097cc62ace4"
+
+[[files]]
+path = "VC98/Include/ACTIVEX.VER"
+media = "VC98/INCLUDE/ACTIVEX.VER"
+size = 2053
+sha256 = "9c391afd2ee64b51413a8be713cb64ab6a0cf79bf4e7c73ce37a925323b4feb3"
+
+[[files]]
+path = "VC98/Include/ACTIVSCP.H"
+media = "VC98/INCLUDE/ACTIVSCP.H"
+size = 68013
+sha256 = "f8c832cf0b86093ade47fde0103b0f59384d313a960026185340d6a082e2e2ca"
+
+[[files]]
+path = "VC98/Include/ACTIVSCP.IDL"
+media = "VC98/INCLUDE/ACTIVSCP.IDL"
+size = 17845
+sha256 = "c718fb876da2e617264e2a6c9d0f9d6f43eb44948002ee84c650e8428174eaf5"
+
+[[files]]
+path = "VC98/Include/ADDRLKUP.H"
+media = "VC98/INCLUDE/ADDRLKUP.H"
+size = 3402
+sha256 = "a0dcb3604639ed83126653b1db67c4c8469247589ba270fd76f08f5dee5140df"
+
+[[files]]
+path = "VC98/Include/ADMEX.H"
+media = "VC98/INCLUDE/ADMEX.H"
+size = 18946
+sha256 = "ba020d0aea4b2b3c46109cb7be043db45b75c42e4ef85ef5754bb31e82ea1f18"
+
+[[files]]
+path = "VC98/Include/ADMINEXT.H"
+media = "VC98/INCLUDE/ADMINEXT.H"
+size = 10051
+sha256 = "f26b558b8b8f3b42cfc29c41f17a29e76e74c6ecb082087c505d1361570c1613"
+
+[[files]]
+path = "VC98/Include/ADOID.H"
+media = "VC98/INCLUDE/ADOID.H"
+size = 2827
+sha256 = "df6edeb6cc1754cbf042cfef708e46fba613eae91110151ddc5e1706b285646c"
+
+[[files]]
+path = "VC98/Include/ADOINT.H"
+media = "VC98/INCLUDE/ADOINT.H"
+size = 343678
+sha256 = "cdd9cd2a7860d0045f4c006658fca7dcc6f9bf8ec6a021f585d7465f4d550ffb"
+
+[[files]]
+path = "VC98/Include/ADOMD.H"
+media = "VC98/INCLUDE/ADOMD.H"
+size = 135222
+sha256 = "ed1437a44fb4e7dd24ed82163561e020ea5a5a59d002c2eefa1f6267b1597639"
+
+[[files]]
+path = "VC98/Include/ADOMD.IDL"
+media = "VC98/INCLUDE/ADOMD.IDL"
+size = 14127
+sha256 = "ce5bf559c11ab0ddefc5a94ef2428e10b068472daefea55032c2486ffc21f8bc"
+
+[[files]]
+path = "VC98/Include/ADPTIF.H"
+media = "VC98/INCLUDE/ADPTIF.H"
+size = 5083
+sha256 = "a63d8f9524516c77c7dc9767271940aaa001340460316195b4027e4c9d82fdd6"
+
+[[files]]
+path = "VC98/Include/ADS.ODL"
+media = "VC98/INCLUDE/ADS.ODL"
+size = 1133
+sha256 = "b8739cb2b5ada48eed0517f4c4acaf2d93b565bbca29870fb9ecae47f0c06b30"
+
+[[files]]
+path = "VC98/Include/ADSDB.H"
+media = "VC98/INCLUDE/ADSDB.H"
+size = 1179
+sha256 = "da01515e931033ced0c182bf9d3a0069e0c5e950ad16308cb43d48d51cab2dad"
+
+[[files]]
+path = "VC98/Include/ADSERR.H"
+media = "VC98/INCLUDE/ADSERR.H"
+size = 5992
+sha256 = "9e126c9ad17bc47bd46ed8417a7d57874254f1784acf24e6d81db2a9b8a63558"
+
+[[files]]
+path = "VC98/Include/ADSHLP.H"
+media = "VC98/INCLUDE/ADSHLP.H"
+size = 3039
+sha256 = "7a784217ad578f92b1d223dad8e2ff2f14cfa2a568092b909105cd8e71f07b04"
+
+[[files]]
+path = "VC98/Include/ADSIID.H"
+media = "VC98/INCLUDE/ADSIID.H"
+size = 2185
+sha256 = "e1f4694039e8532fd6299856068cc3429b9790de0977da69fd8472262c5de64c"
+
+[[files]]
+path = "VC98/Include/ADSNMS.H"
+media = "VC98/INCLUDE/ADSNMS.H"
+size = 2280
+sha256 = "6d7985ab9422da508d0ea791e2c906ec59b022724600dd5f9bb5168231aba3a0"
+
+[[files]]
+path = "VC98/Include/ADSSTS.H"
+media = "VC98/INCLUDE/ADSSTS.H"
+size = 3774
+sha256 = "bdfe3a52f531da51d7f568848a1b44bd55d43a228f6696b775db8ac52a47ec5e"
+
+[[files]]
+path = "VC98/Include/ADVPUB.H"
+media = "VC98/INCLUDE/ADVPUB.H"
+size = 30610
+sha256 = "f5f69e72573aa37348854056347210fd32d20f231b9393ec13a225ad98404d67"
+
+[[files]]
+path = "VC98/Include/AGTCTL.H"
+media = "VC98/INCLUDE/AGTCTL.H"
+size = 171512
+sha256 = "9d29f76e5ad3066666336b9f482b1372d23a5add4cdba673df1b22d721464905"
+
+[[files]]
+path = "VC98/Include/AGTCTL_I.C"
+media = "VC98/INCLUDE/AGTCTL_I.C"
+size = 2401
+sha256 = "9c469eab51c890ab97eff5fe81ab0472ab225a3fce54fbcac1145348a205a331"
+
+[[files]]
+path = "VC98/Include/AGTERR.H"
+media = "VC98/INCLUDE/AGTERR.H"
+size = 4988
+sha256 = "43265a97d374f501ed198bcc96dad4f1f84cd711f71b96eda6877974f8107e5a"
+
+[[files]]
+path = "VC98/Include/AGTSVR.H"
+media = "VC98/INCLUDE/AGTSVR.H"
+size = 148886
+sha256 = "f2c04dad69d61f9e3fa29ec46711348b30193ae04d8267243807fd63fc627906"
+
+[[files]]
+path = "VC98/Include/AGTSVR_I.C"
+media = "VC98/INCLUDE/AGTSVR_I.C"
+size = 2300
+sha256 = "b5c05d8b6f36c50763409db4fe4bf74e79d9c3904fdbd8f1fc49b958bc93bfc8"
+
+[[files]]
+path = "VC98/Include/algorithm"
+media = "VC98/INCLUDE/ALGRITHM"
+size = 47549
+sha256 = "297c5066cbf219d614783f875780a3f324bc91e1cbe370ad9a0dbeee624ba0a7"
+
+[[files]]
+path = "VC98/Include/ALPHAOPS.H"
+media = "VC98/INCLUDE/ALPHAOPS.H"
+size = 43325
+sha256 = "8485257971c359cfd43636c7c09c82a1942743127e464cdd586adc893ac882f5"
+
+[[files]]
+path = "VC98/Include/AMAUDIO.H"
+media = "VC98/INCLUDE/AMAUDIO.H"
+size = 2032
+sha256 = "22f986a035a839723a06551160770ec09e6c771d46c8ceaf71079873c3ea9b2b"
+
+[[files]]
+path = "VC98/Include/AMRTPDMX.H"
+media = "VC98/INCLUDE/AMRTPDMX.H"
+size = 17550
+sha256 = "96277edefae41a6799d6a459fd1310e5e43c519b4ce4aff975ef4dbc1f97a980"
+
+[[files]]
+path = "VC98/Include/AMRTPNET.H"
+media = "VC98/INCLUDE/AMRTPNET.H"
+size = 2558
+sha256 = "a323a9237c75200ff880a76ff9825898e8f2c28a56d8402256a86f9ebf70699c"
+
+[[files]]
+path = "VC98/Include/AMRTPSS.H"
+media = "VC98/INCLUDE/AMRTPSS.H"
+size = 14269
+sha256 = "fad1e2e9195230406c837f00e5ab99101380e3990fb6ce21547518621428aa1c"
+
+[[files]]
+path = "VC98/Include/AMRTPUID.H"
+media = "VC98/INCLUDE/AMRTPUID.H"
+size = 5040
+sha256 = "bba0ee2591d84ff16a4f374eb3566c72935c26a4261adc804ba6d32b5ccee46b"
+
+[[files]]
+path = "VC98/Include/AMSTREAM.H"
+media = "VC98/INCLUDE/AMSTREAM.H"
+size = 80167
+sha256 = "91a6fc2fb9c8bef516059a8e4185736e8c0993ea4ccb6dadd85e9d6974b174f1"
+
+[[files]]
+path = "VC98/Include/AMSTREAM.IDL"
+media = "VC98/INCLUDE/AMSTREAM.IDL"
+size = 8591
+sha256 = "a50602a7687ee8b79d7b7396cd5a96e77e26e22986f08caee23333baa6aa7e84"
+
+[[files]]
+path = "VC98/Include/AMVIDEO.H"
+media = "VC98/INCLUDE/AMVIDEO.H"
+size = 19483
+sha256 = "cc038284783f59d072f2889b1c5eaac414798c1b296a2c2ea3ab8c218d57bcc5"
+
+[[files]]
+path = "VC98/Include/AMVPE.IDL"
+media = "VC98/INCLUDE/AMVPE.IDL"
+size = 5100
+sha256 = "382c6ef0feb15cfe3e24c5c939ec86e7c976a6ff47ae154c0ee562e0364915a9"
+
+[[files]]
+path = "VC98/Include/ANSIAPI.H"
+media = "VC98/INCLUDE/ANSIAPI.H"
+size = 5887
+sha256 = "c32d8dc78613737b1dfe3d798ff9ed4c69e9abf88bf869015c685fa7454322b2"
+
+[[files]]
+path = "VC98/Include/APPAVCAP.H"
+media = "VC98/INCLUDE/APPAVCAP.H"
+size = 5709
+sha256 = "c5c5ef6664cfc161737096be4f12456a3e81ccb6ebe6734e87fbd4d13def20eb"
+
+[[files]]
+path = "VC98/Include/APPC_C.H"
+media = "VC98/INCLUDE/APPC_C.H"
+size = 268
+sha256 = "b97df3eb182f6f0fa53b97ad764a05560cf98948436b623c7f9c5aaabfca0c25"
+
+[[files]]
+path = "VC98/Include/APPCCFG.H"
+media = "VC98/INCLUDE/APPCCFG.H"
+size = 13217
+sha256 = "7a80c12ff140f60009d5911ee79fe1561edc7ea06f88f1fa3a1c1120859a55ab"
+
+[[files]]
+path = "VC98/Include/APPFFTP.H"
+media = "VC98/INCLUDE/APPFFTP.H"
+size = 33557
+sha256 = "91722271a7d0a0245a7c810e3d01c1e285fc8a3be8300b5d6bd5a35e7558b7fb"
+
+[[files]]
+path = "VC98/Include/ASPTLB.H"
+media = "VC98/INCLUDE/ASPTLB.H"
+size = 125943
+sha256 = "d599a51a248adff898856d03f867f147fd1ac5e3037e50bf6ce1c98f119fb450"
+
+[[files]]
+path = "VC98/Include/ASSERT.H"
+media = "VC98/INCLUDE/ASSERT.H"
+size = 1173
+sha256 = "a8a6fe32217d88e0cccbb402bcb1ffc7b786d90240349e7ed0bda3e3ccd4551d"
+
+[[files]]
+path = "VC98/Include/ATALKWSH.H"
+media = "VC98/INCLUDE/ATALKWSH.H"
+size = 4605
+sha256 = "91539f7b2d3596b8d034ae27e0e1f1651dc4da29740984756b3b2ba57888e84b"
+
+[[files]]
+path = "VC98/Include/ATTRNAME.H"
+media = "VC98/INCLUDE/ATTRNAME.H"
+size = 26516
+sha256 = "70d14c3ee12bc75cea88cd8aef3ee0b6643dd5881a32d9ad7681b7880142ead9"
+
+[[files]]
+path = "VC98/Include/AUSTREAM.H"
+media = "VC98/INCLUDE/AUSTREAM.H"
+size = 22492
+sha256 = "dafb2db11a2a93d29eaa7f326f37b3b7ad5bf41704e1a7ac0440bbd90b2c22b5"
+
+[[files]]
+path = "VC98/Include/AUSTREAM.IDL"
+media = "VC98/INCLUDE/AUSTREAM.IDL"
+size = 1814
+sha256 = "a68d391006514042aab56fee26a3bafc142ca09a83fdbf2f3e9613931c91d083"
+
+[[files]]
+path = "VC98/Include/AVIFMT.H"
+media = "VC98/INCLUDE/AVIFMT.H"
+size = 8666
+sha256 = "ef57879940c9a6759e2ceea45ac3d2704594db99f807fb1fcf73ec2957af14ea"
+
+[[files]]
+path = "VC98/Include/AVIRIFF.H"
+media = "VC98/INCLUDE/AVIRIFF.H"
+size = 13819
+sha256 = "07fe4e8d5ee30b1df212eced0665982525c1fc80b4097e841e7f3827c752aed3"
+
+[[files]]
+path = "VC98/Include/AXCORE.IDL"
+media = "VC98/INCLUDE/AXCORE.IDL"
+size = 49129
+sha256 = "2819e65927b8e6688c8d2a9780a778ffeb0eef70781a85668504d176e97bd04e"
+
+[[files]]
+path = "VC98/Include/AXEXTEND.IDL"
+media = "VC98/INCLUDE/AXEXTEND.IDL"
+size = 130858
+sha256 = "b0b41c5906a1a935ea13f71ac58c92624c778e23d95fc6377a72917ff13d1cec"
+
+[[files]]
+path = "VC98/Include/BASEMAKE.INC"
+media = "VC98/INCLUDE/BASEMAKE.INC"
+size = 16525
+sha256 = "c77f99f9d7c311df38ccaea6f6385582d586e68a623663e231efd2882779e69b"
+
+[[files]]
+path = "VC98/Include/BASETSD.H"
+media = "VC98/INCLUDE/BASETSD.H"
+size = 3369
+sha256 = "a35a8c17af8854048436905913be53088570407279f8b8b17d2b26f93d77cc35"
+
+[[files]]
+path = "VC98/Include/BASETYPS.H"
+media = "VC98/INCLUDE/BASETYPS.H"
+size = 8965
+sha256 = "8c3e7d90edb03e7afcb5dc4660957afea21a5969a4276e378aa941cb7ce4cde7"
+
+[[files]]
+path = "VC98/Include/BDNAPI.H"
+media = "VC98/INCLUDE/BDNAPI.H"
+size = 10165
+sha256 = "f5a622777c81bdacde7c0004e45b5ceec3339c32d512d71e914d1965df019483"
+
+[[files]]
+path = "VC98/Include/BH.H"
+media = "VC98/INCLUDE/BH.H"
+size = 21045
+sha256 = "cfd14978f59ece9a622b89079fc9f2f2200f0200f0643312f32af173194b9c5a"
+
+[[files]]
+path = "VC98/Include/BH.MAK"
+media = "VC98/INCLUDE/BH.MAK"
+size = 12314
+sha256 = "f0868a41719aeec6e293cf0b4ef2855a1fcbf1948541e770948ab495a41fc531"
+
+[[files]]
+path = "VC98/Include/BHCOMMON.VER"
+media = "VC98/INCLUDE/BHCOMMON.VER"
+size = 4030
+sha256 = "4825348f2c2d9f3a5e9a3e44ff5ad5a497374dbd5096ff6ac29be45d4131f4bd"
+
+[[files]]
+path = "VC98/Include/BHERR.H"
+media = "VC98/INCLUDE/BHERR.H"
+size = 25369
+sha256 = "5a8c7f69094eb542aa279bdc7bf2c07a28b894c98f32c80f10d61367451bbbcd"
+
+[[files]]
+path = "VC98/Include/BHERR.INC"
+media = "VC98/INCLUDE/BHERR.INC"
+size = 2735
+sha256 = "94ab04c7c53414d55687a9721b7a183cae8e8acbe162521151e3c1711dd18970"
+
+[[files]]
+path = "VC98/Include/BHFILTER.H"
+media = "VC98/INCLUDE/BHFILTER.H"
+size = 9717
+sha256 = "fa42e179edf835c1a34ad494d459e5bfe42a05eff3ae01767cbfbc820c9d06ba"
+
+[[files]]
+path = "VC98/Include/BHSUPP.H"
+media = "VC98/INCLUDE/BHSUPP.H"
+size = 7250
+sha256 = "5786998e42e6812fb059b944f0af025df6fddf4e473ce9bb86a0f914d5d592ff"
+
+[[files]]
+path = "VC98/Include/BHTYPES.H"
+media = "VC98/INCLUDE/BHTYPES.H"
+size = 25173
+sha256 = "0aeedf6a49392c7dc40262360fdaf2e7dfd5f6d020b50bdc56eeda6b91c2d2fd"
+
+[[files]]
+path = "VC98/Include/BHVER.H"
+media = "VC98/INCLUDE/BHVER.H"
+size = 187
+sha256 = "9d56036ca57ca495272afeb732f585fca9cd18c729059d4c1777dd87a2d3d151"
+
+[[files]]
+path = "VC98/Include/BITSET"
+media = "VC98/INCLUDE/BITSET"
+size = 7016
+sha256 = "d74ec845717070fa5ac221a66ef27e3603ea90d68476e61722ef8efb679e1355"
+
+[[files]]
+path = "VC98/Include/BKOFFICE.MAK"
+media = "VC98/INCLUDE/BKOFFICE.MAK"
+size = 17936
+sha256 = "66b503fad9a3ffd10fa22fec53867d9d3c1ec6eacc4ff3aeb3ccc14ade5b4889"
+
+[[files]]
+path = "VC98/Include/BLBERR.H"
+media = "VC98/INCLUDE/BLBERR.H"
+size = 261
+sha256 = "45c00b6898003b5291150745471fa77d0c4fad62f3400bac045557f608652f91"
+
+[[files]]
+path = "VC98/Include/BPCPRI.H"
+media = "VC98/INCLUDE/BPCPRI.H"
+size = 2522
+sha256 = "09e2d5426774f043b306bebfe2e49aaabfd5f9160f9be8ee5a38347846ff5a46"
+
+[[files]]
+path = "VC98/Include/BPCREG.H"
+media = "VC98/INCLUDE/BPCREG.H"
+size = 30902
+sha256 = "6b06c97e203cb9ddc3c6cfb9139290fe0db8df0d592da0c71180f09c376be368"
+
+[[files]]
+path = "VC98/Include/BPCSUSP.H"
+media = "VC98/INCLUDE/BPCSUSP.H"
+size = 4470
+sha256 = "d40cffed2c5f4721c0f38630606762a48af3015fbe32ca3fd9da0b1262d21a58"
+
+[[files]]
+path = "VC98/Include/BRADM.IDL"
+media = "VC98/INCLUDE/BRADM.IDL"
+size = 5402
+sha256 = "eee9184f21bd243bff8ca254af7c8de7b96d5ed1d9301fd86f440d0e8b5d0c84"
+
+[[files]]
+path = "VC98/Include/BRERROR.H"
+media = "VC98/INCLUDE/BRERROR.H"
+size = 5843
+sha256 = "cd8086feccbadfb07b04906f12d3095427ec237b9c4b06b451ed09efbffa2c17"
+
+[[files]]
+path = "VC98/Include/BRIDGE.H"
+media = "VC98/INCLUDE/BRIDGE.H"
+size = 7789
+sha256 = "5a511f85ad875632bcbcdf4ecfccb6137ef156039f3f148985b3ba6a2b773889"
+
+[[files]]
+path = "VC98/Include/BRPROP.H"
+media = "VC98/INCLUDE/BRPROP.H"
+size = 4100
+sha256 = "b448372632122c2d30d232bb067ef3468eb3ba38100da84b3560ea7ef467ce4b"
+
+[[files]]
+path = "VC98/Include/BRTEST.H"
+media = "VC98/INCLUDE/BRTEST.H"
+size = 327
+sha256 = "52efba205965ce9dbed46c843620e3d564ba954697f66d957a63bb049b781061"
+
+[[files]]
+path = "VC98/Include/BTTNCUR.H"
+media = "VC98/INCLUDE/BTTNCUR.H"
+size = 7557
+sha256 = "6b9052419211cfe6dbc2d4592548d78200299587c396632b2f0e5c3dd6803bbd"
+
+[[files]]
+path = "VC98/Include/BUFFER.H"
+media = "VC98/INCLUDE/BUFFER.H"
+size = 4614
+sha256 = "458bae8ee773b4d15cef5266cfdbf6eeeb4f0ca2b42228853a1251b8bab52ad2"
+
+[[files]]
+path = "VC98/Include/CALLCONV.INC"
+media = "VC98/INCLUDE/CALLCONV.INC"
+size = 7004
+sha256 = "fc9cb507ba22c43b7310e1d7b3d0d95bf44c2226bb1c947746cf7e4c7ce688c6"
+
+[[files]]
+path = "VC98/Include/CASSERT"
+media = "VC98/INCLUDE/CASSERT"
+size = 188
+sha256 = "56c695a41af2060ad94c0c901db4dcbbcfbfda4dc028d5c3440105de96413f1b"
+
+[[files]]
+path = "VC98/Include/CCTYPE"
+media = "VC98/INCLUDE/CCTYPE"
+size = 410
+sha256 = "06849a2087e0a8d3dab727191cf131482fd571d8824f8f4daf6823ac377362af"
+
+[[files]]
+path = "VC98/Include/CDERR.H"
+media = "VC98/INCLUDE/CDERR.H"
+size = 2194
+sha256 = "a14babc72611e7e0422a5cd2d9b7129e92b54012d7b741bba9c6c056ec579c04"
+
+[[files]]
+path = "VC98/Include/CDIALOG.H"
+media = "VC98/INCLUDE/CDIALOG.H"
+size = 1880
+sha256 = "b9c50483e1b55c91d67ad369caac7e9d418e5802e53acdfdf662f78065666946"
+
+[[files]]
+path = "VC98/Include/CERRNO"
+media = "VC98/INCLUDE/CERRNO"
+size = 410
+sha256 = "c190fbd0a361d6ecef8b331fe41fb6743e947dc5edcea6e47fb46f2b375805b6"
+
+[[files]]
+path = "VC98/Include/CERTADM.H"
+media = "VC98/INCLUDE/CERTADM.H"
+size = 16640
+sha256 = "c31411fcc2f6183bd300aad8167814bafb9f2a39c006ba43f64b131415c59fb4"
+
+[[files]]
+path = "VC98/Include/CERTCLI.H"
+media = "VC98/INCLUDE/CERTCLI.H"
+size = 26979
+sha256 = "02bb2afc638c53e754fa1e4c72bcf03b2d54108caa39d838a3efa0e6d78ee168"
+
+[[files]]
+path = "VC98/Include/CERTENC.H"
+media = "VC98/INCLUDE/CERTENC.H"
+size = 82350
+sha256 = "a9c1eaf477fea24c75ce1eef1ff1ae0e6d6a9d19999c3b96ca0d0049a89d966f"
+
+[[files]]
+path = "VC98/Include/CERTEXIT.H"
+media = "VC98/INCLUDE/CERTEXIT.H"
+size = 9337
+sha256 = "85aa09e9d6059ee82e8b713f529a048eeef023db9f10dac446eba82ffe2cbaa9"
+
+[[files]]
+path = "VC98/Include/CERTEXT.H"
+media = "VC98/INCLUDE/CERTEXT.H"
+size = 1406
+sha256 = "53ce259cfc75b82c18d3571e3f18635d66840a41b5ccb7a73b4541dea4e1437e"
+
+[[files]]
+path = "VC98/Include/CERTIF.H"
+media = "VC98/INCLUDE/CERTIF.H"
+size = 35769
+sha256 = "985b2f881875b4ed865f06ab8d27574a8ac42a1a5a864cc229a52620279775d8"
+
+[[files]]
+path = "VC98/Include/CERTPOL.H"
+media = "VC98/INCLUDE/CERTPOL.H"
+size = 9655
+sha256 = "0c75c74bf6639579dc9f146b4d2606fe4a3666250a5919ed294d0f721b886ed2"
+
+[[files]]
+path = "VC98/Include/CERTSRV"
+media = "VC98/INCLUDE/CERTSRV"
+size = 10261
+sha256 = "777423cddfa8f401b9f5761c2edc5cd2c866a21b9c424c7c4fdf4abecabb9665"
+
+[[files]]
+path = "VC98/Include/CERTSRV.H"
+media = "VC98/INCLUDE/CERTSRV.H"
+size = 12826
+sha256 = "c97354948ea336a8d8a42a871d1ac8f5eda2c0454d25cc972b006ab1494a126a"
+
+[[files]]
+path = "VC98/Include/CFLOAT"
+media = "VC98/INCLUDE/CFLOAT"
+size = 296
+sha256 = "4e0797d3efc001dd5c022178aa4afb79f8730962d1d3459ee5d6a9aa5e5728df"
+
+[[files]]
+path = "VC98/Include/CGUID.H"
+media = "VC98/INCLUDE/CGUID.H"
+size = 3716
+sha256 = "6af904de567e90bba4a8a33e340c6fb7570e681454bb0f49ca873319c40b4f73"
+
+[[files]]
+path = "VC98/Include/CHANMGR.H"
+media = "VC98/INCLUDE/CHANMGR.H"
+size = 15347
+sha256 = "445893a77163a890cc473183e5b588ebe7f177a4e3b2a29af8c34f37f024fa6b"
+
+[[files]]
+path = "VC98/Include/CHANMGR.IDL"
+media = "VC98/INCLUDE/CHANMGR.IDL"
+size = 6014
+sha256 = "eaf79c1cf0624b258cb4610a50f9e2e4dade52f8b27f57f59aa39b7c0503c061"
+
+[[files]]
+path = "VC98/Include/CHANNELT.H"
+media = "VC98/INCLUDE/CHANNELT.H"
+size = 5710
+sha256 = "adecad53c1948abeb8c7ecc1579b5d87a308e3d8dfabcf0f92599e926bb1bbab"
+
+[[files]]
+path = "VC98/Include/CHANSTR.H"
+media = "VC98/INCLUDE/CHANSTR.H"
+size = 2942
+sha256 = "3623941b436bd50677c6cbec1b85f37d2eca75c0171810f2bece3005c074d7cd"
+
+[[files]]
+path = "VC98/Include/CHPROP.H"
+media = "VC98/INCLUDE/CHPROP.H"
+size = 2515
+sha256 = "b7fd8cac674446c483546e69b944df3e3d6d2cfb0003e473fb707538a7a34c1e"
+
+[[files]]
+path = "VC98/Include/CIERROR.H"
+media = "VC98/INCLUDE/CIERROR.H"
+size = 16876
+sha256 = "0a4abfdfd45ca4a399f841eae56a1d10edbbca399426b74e0c66f5632f20a6bb"
+
+[[files]]
+path = "VC98/Include/CISO646"
+media = "VC98/INCLUDE/CISO646"
+size = 301
+sha256 = "b3125a44542981362ed534f86576a5c58ab72ae9f23ca2f16917949c35e056bd"
+
+[[files]]
+path = "VC98/Include/CLIMITS"
+media = "VC98/INCLUDE/CLIMITS"
+size = 301
+sha256 = "561c8ed1df310fcf978865d234ae8586f18a0f2602df708798509c3d7047ca40"
+
+[[files]]
+path = "VC98/Include/CLOCALE"
+media = "VC98/INCLUDE/CLOCALE"
+size = 416
+sha256 = "7fe4f5c2aa40707e0bb108be854d6a7031846209e0c83344e48ee992c49bf1d7"
+
+[[files]]
+path = "VC98/Include/CLUADMEX.H"
+media = "VC98/INCLUDE/CLUADMEX.H"
+size = 53565
+sha256 = "cbfcd027e0fde70a818bab1e7182a45ba7c7be16367348b85c4179a1bd511c3f"
+
+[[files]]
+path = "VC98/Include/CLUADMEX.IDL"
+media = "VC98/INCLUDE/CLUADMEX.IDL"
+size = 11899
+sha256 = "0d2c3b2ca9f8d920daba3bd259a8ffa1dadeb5dd24116487e3574f1ac068fa29"
+
+[[files]]
+path = "VC98/Include/CLUSAPI.H"
+media = "VC98/INCLUDE/CLUSAPI.H"
+size = 60543
+sha256 = "c39a92360bf74419040eaaab73559ec9db99a60907f5c92975af54033431fcdd"
+
+[[files]]
+path = "VC98/Include/CLUSMSG.H"
+media = "VC98/INCLUDE/CLUSMSG.H"
+size = 9067
+sha256 = "b1604468b73a4cde7dbb275e7ffeecdc8b8c00550a2ab04435791465a2b904d2"
+
+[[files]]
+path = "VC98/Include/CMATH"
+media = "VC98/INCLUDE/CMATH"
+size = 404
+sha256 = "2458229d123ef68ba3aedae088f03291fe40002931aedf2034d29845b91983b9"
+
+[[files]]
+path = "VC98/Include/CMC.H"
+media = "VC98/INCLUDE/CMC.H"
+size = 268
+sha256 = "15d6547cf441faf832d7913464c26e52056874545d4e64c6d530eb93ac43a7c7"
+
+[[files]]
+path = "VC98/Include/CMDPROC.H"
+media = "VC98/INCLUDE/CMDPROC.H"
+size = 1318
+sha256 = "0993b29035a5d8eda9ae46c0afa0bf92e266500b5769c3e7a6aa020c028926bc"
+
+[[files]]
+path = "VC98/Include/CODECS.H"
+media = "VC98/INCLUDE/CODECS.H"
+size = 4542
+sha256 = "20b193c2f87dc2c9139fd4f31b1e872389c39bd81d2b4afb01046ba1d111dac8"
+
+[[files]]
+path = "VC98/Include/COLOR.DLG"
+media = "VC98/INCLUDE/COLOR.DLG"
+size = 2866
+sha256 = "2c448382b081e4e47be2c3839722d8ea0a4025c35799a91135bcb47051808d68"
+
+[[files]]
+path = "VC98/Include/COLORDLG.H"
+media = "VC98/INCLUDE/COLORDLG.H"
+size = 1434
+sha256 = "55adaf49d04b355cc3885a22764789044f61b13c976b35b90e53c1542608d8ce"
+
+[[files]]
+path = "VC98/Include/COMCAT.H"
+media = "VC98/INCLUDE/COMCAT.H"
+size = 34607
+sha256 = "5459d597514244f4355b21d6ddffdc38c94985b900084ede2b3332eed677f460"
+
+[[files]]
+path = "VC98/Include/COMCAT.IDL"
+media = "VC98/INCLUDE/COMCAT.IDL"
+size = 8786
+sha256 = "6867796918dcf2aee7e2e1a2fedca99ff5d3ef3f12d50578d047ff9e3c0569fc"
+
+[[files]]
+path = "VC98/Include/COMDEF.H"
+media = "VC98/INCLUDE/COMDEF.H"
+size = 66622
+sha256 = "1434af6ed4909815522407dd206d364fef5774ca5901db80b38ed66792403f15"
+
+[[files]]
+path = "VC98/Include/COMIP.H"
+media = "VC98/INCLUDE/COMIP.H"
+size = 20169
+sha256 = "f32882cab4c858b56b932fd5ac97f7efd882c6894a84949642cb108ad59dccb1"
+
+[[files]]
+path = "VC98/Include/COMLITE.H"
+media = "VC98/INCLUDE/COMLITE.H"
+size = 1336
+sha256 = "7bfff0563e3af4c661420be5b6cc6cc589c7f8fc08df4ab4d1ca17999774f96c"
+
+[[files]]
+path = "VC98/Include/COMMCTRL.H"
+media = "VC98/INCLUDE/COMMCTRL.H"
+size = 189522
+sha256 = "bcb8273df7df70eb0758f7b023218111dba9d12d939aa62580eac7cfc9f100f5"
+
+[[files]]
+path = "VC98/Include/COMMCTRL.RH"
+media = "VC98/INCLUDE/COMMCTRL.RH"
+size = 7329
+sha256 = "e9f8d912b48e7867b0fcd3825c5d97211fb82d7482291b394fff9e44c5da864c"
+
+[[files]]
+path = "VC98/Include/COMMDLG.H"
+media = "VC98/INCLUDE/COMMDLG.H"
+size = 31909
+sha256 = "997b92f83b6deb33f96848ab86e2b7da8a3a4a559e9b360c75bbc9dcc39b53e7"
+
+[[files]]
+path = "VC98/Include/COMMON.VER"
+media = "VC98/INCLUDE/COMMON.VER"
+size = 4797
+sha256 = "f7a958b07fcb75495020e56946fcefa714a52ff0391a8ed9f400c01893accd3e"
+
+[[files]]
+path = "VC98/Include/COMPLEX"
+media = "VC98/INCLUDE/COMPLEX"
+size = 10983
+sha256 = "11e6f923ba88175d003feb623ebc891976c1d3e3f348b3d26ec10368c6207753"
+
+[[files]]
+path = "VC98/Include/COMPOBJ.H"
+media = "VC98/INCLUDE/COMPOBJ.H"
+size = 435
+sha256 = "35dfc08e5a722b1dd14727e192e4ae6fcc7ae1cc4286743c40375ae4c6081a74"
+
+[[files]]
+path = "VC98/Include/COMPUTER.ODL"
+media = "VC98/INCLUDE/COMPUTER.ODL"
+size = 1862
+sha256 = "805ff78cef0d31d613d81a4736388cd000cad90d1cbcff8e09633a61c29f1a1f"
+
+[[files]]
+path = "VC98/Include/COMUTIL.H"
+media = "VC98/INCLUDE/COMUTIL.H"
+size = 43825
+sha256 = "849be43c51297a12640aa92e3004953c540fc3361feafaf3c8333762c3361b5f"
+
+[[files]]
+path = "VC98/Include/CONIO.H"
+media = "VC98/INCLUDE/CONIO.H"
+size = 2619
+sha256 = "7101b5cef9c4946f3d97f1fe733ee10de8c529ef5fb7e8cdeee338e062033960"
+
+[[files]]
+path = "VC98/Include/CONTROL.H"
+media = "VC98/INCLUDE/CONTROL.H"
+size = 25946
+sha256 = "b4a25cff9338853737e0a5682e55ff55f0d7d416584a04702f167a3129915c5a"
+
+[[files]]
+path = "VC98/Include/CONTROL.ODL"
+media = "VC98/INCLUDE/CONTROL.ODL"
+size = 27855
+sha256 = "6e35ad0c161832cd2c999def07f1987299fe0d84b4009f4b982b5b3246e4ac47"
+
+[[files]]
+path = "VC98/Include/CONVCLSS.H"
+media = "VC98/INCLUDE/CONVCLSS.H"
+size = 1358
+sha256 = "aee3ccb67c512c2ab01923f34e2e75d122dbab7ac14c7384b05d715ecd303b65"
+
+[[files]]
+path = "VC98/Include/CONVCWRP.H"
+media = "VC98/INCLUDE/CONVCWRP.H"
+size = 3655
+sha256 = "0823bb4043f90521e08c5e920868f5e9e2ad07181f73f0de2ccfe345cb78dc4a"
+
+[[files]]
+path = "VC98/Include/CONVDLL.H"
+media = "VC98/INCLUDE/CONVDLL.H"
+size = 1347
+sha256 = "3e712721cd05a596de714c8a9cf93b8da23e60c4449bd92ca6901fab79623188"
+
+[[files]]
+path = "VC98/Include/CONVDLLC.H"
+media = "VC98/INCLUDE/CONVDLLC.H"
+size = 1437
+sha256 = "dc070178a1923a140bac649bd033edf1adb3913a365915a68c9fdce52c4c3422"
+
+[[files]]
+path = "VC98/Include/CONVDLLE.H"
+media = "VC98/INCLUDE/CONVDLLE.H"
+size = 1430
+sha256 = "525a5f6abae8523825434c55b2beaaf0411cfc8f46bed34ac6974a2d88985c25"
+
+[[files]]
+path = "VC98/Include/CONVENGN.H"
+media = "VC98/INCLUDE/CONVENGN.H"
+size = 1594
+sha256 = "27e881d5892026df4e02f5647708a8b9da1f48b4f04f78df245acc111556a6fa"
+
+[[files]]
+path = "VC98/Include/CONVINCL.H"
+media = "VC98/INCLUDE/CONVINCL.H"
+size = 585
+sha256 = "fbffa9cf7b7c8a01b7805d55fa68488619aa9e17a3e4d02b1e321bd739c030d8"
+
+[[files]]
+path = "VC98/Include/CONVREG.H"
+media = "VC98/INCLUDE/CONVREG.H"
+size = 2711
+sha256 = "7c668d7ce3c5245c9690808c90744b793110d617d13a9d12e0533eef3cecec93"
+
+[[files]]
+path = "VC98/Include/CONVREGH.H"
+media = "VC98/INCLUDE/CONVREGH.H"
+size = 2121
+sha256 = "2d0d77082134ee77286edd5632f57ae522a6a3dce7f855ec644e6cb125273bf8"
+
+[[files]]
+path = "VC98/Include/CONVSTRC.H"
+media = "VC98/INCLUDE/CONVSTRC.H"
+size = 2965
+sha256 = "9f135ec6e832a0f9a8359a4de4c95c4260f690446a8dcb028c6321757ae02f02"
+
+[[files]]
+path = "VC98/Include/COPYFILE.MAK"
+media = "VC98/INCLUDE/COPYFILE.MAK"
+size = 1102
+sha256 = "c979ec256588c63a3926f519d8eeff3658580372291c4c80065711cdc2f7ca7d"
+
+[[files]]
+path = "VC98/Include/CORE.ODL"
+media = "VC98/INCLUDE/CORE.ODL"
+size = 6827
+sha256 = "28046745e30f91de9fc08c9634d5cb8174c8637995c9006046f986ec544d1047"
+
+[[files]]
+path = "VC98/Include/CPL.H"
+media = "VC98/INCLUDE/CPL.H"
+size = 8280
+sha256 = "f755c0bca9c8a48e02389b6a0c7a2cdd341612911a0af3d3a51e5e8d3e318006"
+
+[[files]]
+path = "VC98/Include/CPLEXT.H"
+media = "VC98/INCLUDE/CPLEXT.H"
+size = 2158
+sha256 = "3444cbd742a3e183f9e682a79ba9c65633e90a5f3f37146cddb6a52991debdf1"
+
+[[files]]
+path = "VC98/Include/CRTDBG.H"
+media = "VC98/INCLUDE/CRTDBG.H"
+size = 14734
+sha256 = "fcc37f1582520cf819b58417dbdc20e3f9a7c8ed014dc78b9facdf863031cfdc"
+
+[[files]]
+path = "VC98/Include/CSETJMP"
+media = "VC98/INCLUDE/CSETJMP"
+size = 415
+sha256 = "4eeb3351f1f06c87b687384c87800d35fc52ac5bc40a9b82138b11b7fe4fbf5b"
+
+[[files]]
+path = "VC98/Include/CSIGNAL"
+media = "VC98/INCLUDE/CSIGNAL"
+size = 416
+sha256 = "6fd3c2058bd5bb7a7d80d9c17b1b52556beaf939362ccacf657ce42d3431c2b0"
+
+[[files]]
+path = "VC98/Include/CSTDARG"
+media = "VC98/INCLUDE/CSTDARG"
+size = 416
+sha256 = "d719620d736b87260e20d0278757bfe6d07b734b3d9c6799a611b05204b0ece6"
+
+[[files]]
+path = "VC98/Include/CSTDDEF"
+media = "VC98/INCLUDE/CSTDDEF"
+size = 416
+sha256 = "b537a816dc936562ea40094ec7791c440679233252d53efc8c403276cb638a81"
+
+[[files]]
+path = "VC98/Include/CSTDIO"
+media = "VC98/INCLUDE/CSTDIO"
+size = 410
+sha256 = "52ccdd703c77a150dfa091b80c6c47008341c06b3008d28ed689f1142b48cf85"
+
+[[files]]
+path = "VC98/Include/CSTDLIB"
+media = "VC98/INCLUDE/CSTDLIB"
+size = 415
+sha256 = "7658f8f7e38c5e6e70caf652a8d8cf3fd0f043d288eb6ca3dccb55357899a03c"
+
+[[files]]
+path = "VC98/Include/CSTRING"
+media = "VC98/INCLUDE/CSTRING"
+size = 416
+sha256 = "96049b66f0b49fd9c6761d652cbbb1a6160e2e55c7feb8170a10396487f6b24b"
+
+[[files]]
+path = "VC98/Include/CTIME"
+media = "VC98/INCLUDE/CTIME"
+size = 378
+sha256 = "e5cb99211c0ba69bd55f6ff56e1170f7f4ba891374e67e028d9a7ad473310561"
+
+[[files]]
+path = "VC98/Include/CTL3D.H"
+media = "VC98/INCLUDE/CTL3D.H"
+size = 2673
+sha256 = "dfae25124e38b73657575c104325f15caa229562b8aae285222ea048fff8ede2"
+
+[[files]]
+path = "VC98/Include/CTYPE.H"
+media = "VC98/INCLUDE/CTYPE.H"
+size = 11298
+sha256 = "0ecd4c3263f85dc8c6292f9916752e55e06363647a3e555fe3510f2cf5c49fb2"
+
+[[files]]
+path = "VC98/Include/CUSTCNTL.H"
+media = "VC98/INCLUDE/CUSTCNTL.H"
+size = 8534
+sha256 = "1bd974857bb3040a8419ef578a3e517a4a163acd1101ac7712a753d00940dee5"
+
+[[files]]
+path = "VC98/Include/CUSTOMAW.H"
+media = "VC98/INCLUDE/CUSTOMAW.H"
+size = 3724
+sha256 = "37fd47496ebbc3b78d91c9ec2932460853eb9f582d82f9d29fdf19adb6899551"
+
+[[files]]
+path = "VC98/Include/CUTLIST.H"
+media = "VC98/INCLUDE/CUTLIST.H"
+size = 5717
+sha256 = "74a83b0ecbbe44fb7b3f554ee0d0491e00b58682dec6d1ae98a3d930cd72047f"
+
+[[files]]
+path = "VC98/Include/CWCHAR"
+media = "VC98/INCLUDE/CWCHAR"
+size = 410
+sha256 = "2fa8ef9729f5da3817efc1268e5227a1835b19129baacf3ef5d5978fb555e32b"
+
+[[files]]
+path = "VC98/Include/CWCTYPE"
+media = "VC98/INCLUDE/CWCTYPE"
+size = 416
+sha256 = "4591d5a1de08850e6be3f5dbe07480836f9deb59b310c43bc6caac9129609561"
+
+[[files]]
+path = "VC98/Include/CWINDOW.H"
+media = "VC98/INCLUDE/CWINDOW.H"
+size = 2340
+sha256 = "0bf6adfcdcf63f902759411c11401daa848df5ebf1351c8d80c15f72748e21ba"
+
+[[files]]
+path = "VC98/Include/CXQ_CUST.H"
+media = "VC98/INCLUDE/CXQ_CUST.H"
+size = 26961
+sha256 = "19e08ae6a6dc08e3c79d8d757e88887c1c13ebc4a48de3d74ee81fdf5080f7b0"
+
+[[files]]
+path = "VC98/Include/D3D.H"
+media = "VC98/INCLUDE/D3D.H"
+size = 47237
+sha256 = "5b0c6a5e06d72885c08a8b21ffca7aa53f7dd7e59009859ce3fa516ba3b33486"
+
+[[files]]
+path = "VC98/Include/D3DCAPS.H"
+media = "VC98/INCLUDE/D3DCAPS.H"
+size = 13897
+sha256 = "2ef94628529be4ded9d40474e1e30b5f2da7d1d7db2515835d6666954d324ee3"
+
+[[files]]
+path = "VC98/Include/D3DRM.H"
+media = "VC98/INCLUDE/D3DRM.H"
+size = 9356
+sha256 = "0c628175a326f1fa31017aa2cf372b01d17a31072675817f726cb2c84b3829db"
+
+[[files]]
+path = "VC98/Include/D3DRMDEF.H"
+media = "VC98/INCLUDE/D3DRMDEF.H"
+size = 14586
+sha256 = "68885979d45f6d21ac22e855fef2e4bc5b4214262dcec203accf5c03e05010f0"
+
+[[files]]
+path = "VC98/Include/D3DRMOBJ.H"
+media = "VC98/INCLUDE/D3DRMOBJ.H"
+size = 50267
+sha256 = "f6a6f0c10ae27451c719efcc960646a9c8a9e2ae6b9bdf8cd46aa2e64081ce9c"
+
+[[files]]
+path = "VC98/Include/D3DRMWIN.H"
+media = "VC98/INCLUDE/D3DRMWIN.H"
+size = 1169
+sha256 = "45bf941281442d9302924667898ce014cc319df665093bc3a1dbe24748807901"
+
+[[files]]
+path = "VC98/Include/D3DTYPES.H"
+media = "VC98/INCLUDE/D3DTYPES.H"
+size = 39881
+sha256 = "c3ebd6b58861a5b9ddafd6631c84275c4c2b197fe00afd1807ecf6841c6f67a5"
+
+[[files]]
+path = "VC98/Include/D3DVEC.INL"
+media = "VC98/INCLUDE/D3DVEC.INL"
+size = 5139
+sha256 = "60bc0d1f5bde0c2c36c47a70ba1cb99ea5940b95622ba007b34d1e42ef82c3d6"
+
+[[files]]
+path = "VC98/Include/DANIM.H"
+media = "VC98/INCLUDE/DANIM.H"
+size = 739458
+sha256 = "13f4741f975317706e4296e3b536c9cedb97383ed0213e1a4302537063255156"
+
+[[files]]
+path = "VC98/Include/DAOGETRW.H"
+media = "VC98/INCLUDE/DAOGETRW.H"
+size = 5143
+sha256 = "7a4d346034b4013fa48029d0fa1e82d325ecaa3645a723dc85bbc71aac1b1c02"
+
+[[files]]
+path = "VC98/Include/DAPI.H"
+media = "VC98/INCLUDE/DAPI.H"
+size = 70900
+sha256 = "2e1434134ad9eee55b91f0c0a522186710b03f46394f534ab984f45895fa28d0"
+
+[[files]]
+path = "VC98/Include/DAPIMSG.H"
+media = "VC98/INCLUDE/DAPIMSG.H"
+size = 76412
+sha256 = "716b353f24512631f5171069008dc6108c4a7077ea03694db33f947ef0195a40"
+
+[[files]]
+path = "VC98/Include/DATA.H"
+media = "VC98/INCLUDE/DATA.H"
+size = 4627
+sha256 = "05a671ce3adc3039a5bfc529ad1a44282f44ae435a78ee1edd500774ba045c51"
+
+[[files]]
+path = "VC98/Include/DATAPATH.H"
+media = "VC98/INCLUDE/DATAPATH.H"
+size = 731
+sha256 = "2ee1d391d6ce0c77cb26114f28e93918b9746560e1a57783110ffe2a03fc5d0a"
+
+[[files]]
+path = "VC98/Include/DBCSSTR.H"
+media = "VC98/INCLUDE/DBCSSTR.H"
+size = 4719
+sha256 = "9d534f829084b9d404c01659979a4e5bbceae84840fcdb6ff81503478dcc4c71"
+
+[[files]]
+path = "VC98/Include/DBDAO.H"
+media = "VC98/INCLUDE/DBDAO.H"
+size = 50606
+sha256 = "2aa8c9bb00d9235a47e840ed97a6dc54e9ecd21eca6f89f0e37d541a07f2e387"
+
+[[files]]
+path = "VC98/Include/DBDAOERR.H"
+media = "VC98/INCLUDE/DBDAOERR.H"
+size = 69776
+sha256 = "64eecde0de7889b0cba8f18fd93cd426041573507af432c49f480bad1a53e6dd"
+
+[[files]]
+path = "VC98/Include/DBDAOID.H"
+media = "VC98/INCLUDE/DBDAOID.H"
+size = 20700
+sha256 = "6327a6bca1d55839cb2313dd352117052095f300305015cbf2f2fe2be8d4e048"
+
+[[files]]
+path = "VC98/Include/DBDAOINT.H"
+media = "VC98/INCLUDE/DBDAOINT.H"
+size = 43043
+sha256 = "e8bd9cf42025a88ae696ead7a6c5caa43ab0f8df1b7d175808778a03628bad28"
+
+[[files]]
+path = "VC98/Include/DBSETS.H"
+media = "VC98/INCLUDE/DBSETS.H"
+size = 7169
+sha256 = "65c963daf792cdccb4048b7534da2c288e86bb1aeff362b6dcc0b0780c67bcfa"
+
+[[files]]
+path = "VC98/Include/DBT.H"
+media = "VC98/INCLUDE/DBT.H"
+size = 14944
+sha256 = "3bcde54f0d2a12dfaa8002d9372c68d9fa54f25c84d87a1db2b9d0de49966185"
+
+[[files]]
+path = "VC98/Include/DDE.H"
+media = "VC98/INCLUDE/DDE.H"
+size = 5405
+sha256 = "69d5ce0ad7a94dbd191b8900399d98326b86a381401be481872258f8f414f846"
+
+[[files]]
+path = "VC98/Include/DDE.RH"
+media = "VC98/INCLUDE/DDE.RH"
+size = 790
+sha256 = "ff437370b3f9bdf59f6a31518af27ca2a5b5294c072c54c87620134524e40994"
+
+[[files]]
+path = "VC98/Include/DDEML.H"
+media = "VC98/INCLUDE/DDEML.H"
+size = 17859
+sha256 = "5caeb6f21dfb051d72fee415a5ab072f84d5b861c02ae9285b77ad675434d8c6"
+
+[[files]]
+path = "VC98/Include/DDKERNEL.H"
+media = "VC98/INCLUDE/DDKERNEL.H"
+size = 7719
+sha256 = "cdbb49e03be82b9fa9b920b1d008a0eec534f16d3eb220a386ff3606f5000048"
+
+[[files]]
+path = "VC98/Include/DDRAW.H"
+media = "VC98/INCLUDE/DDRAW.H"
+size = 140736
+sha256 = "25de800059bc5708f8f99ce8b5b6e7715d4408f1fd57cbbd3be86cc9b1536c94"
+
+[[files]]
+path = "VC98/Include/DDRAWEX.H"
+media = "VC98/INCLUDE/DDRAWEX.H"
+size = 8804
+sha256 = "95e0be57fb21507bad1eac8eca3f2abbf3ff9083bc170fd0691239b4b0c74e11"
+
+[[files]]
+path = "VC98/Include/DDSTREAM.H"
+media = "VC98/INCLUDE/DDSTREAM.H"
+size = 18852
+sha256 = "976a737e6d096ea052b0ee80fe3d6615c566ff4507c5a6b35d047586d1bc1f3f"
+
+[[files]]
+path = "VC98/Include/DDSTREAM.IDL"
+media = "VC98/INCLUDE/DDSTREAM.IDL"
+size = 1917
+sha256 = "b67793180a0bf702e6711c6607a7b3274f7f336765e43f47e01ff1c1dda1bea4"
+
+[[files]]
+path = "VC98/Include/DELAYHLP.CPP"
+media = "VC98/INCLUDE/DELAYHLP.CPP"
+size = 7821
+sha256 = "8de7bcc2517fb0d88e046cfdd40cc2c78485f73578c39bcadc9daf4b76828900"
+
+[[files]]
+path = "VC98/Include/DELAYIMP.H"
+media = "VC98/INCLUDE/DELAYIMP.H"
+size = 4891
+sha256 = "c0e89389a8116fc541f9cc4963bf7c6e270557af83c271861c42fad9b938a4d4"
+
+[[files]]
+path = "VC98/Include/DEQUE"
+media = "VC98/INCLUDE/DEQUE"
+size = 17212
+sha256 = "913d435c4298036d658e07d6373e70f66dccf421fc5433660aa996fd8c08c3b3"
+
+[[files]]
+path = "VC98/Include/DEVENUM.IDL"
+media = "VC98/INCLUDE/DEVENUM.IDL"
+size = 720
+sha256 = "70b7b442caba550fb4742af465715b5bd11475508703c3a99e5ab2cefb22a66f"
+
+[[files]]
+path = "VC98/Include/DEVGUID.H"
+media = "VC98/INCLUDE/DEVGUID.H"
+size = 4874
+sha256 = "e45960281d871be2de529914163571ea1a74d1f982193036878ea281d9190421"
+
+[[files]]
+path = "VC98/Include/DEVTYPE.H"
+media = "VC98/INCLUDE/DEVTYPE.H"
+size = 12491
+sha256 = "962a99f3960fa73d74078d2236ea8a15c6ee9e4d63ad3f9decece5619d4d7bb3"
+
+[[files]]
+path = "VC98/Include/DIGITALV.H"
+media = "VC98/INCLUDE/DIGITALV.H"
+size = 37696
+sha256 = "92dea0556ca6a193ded521310ab63236a70ec801256891d2f8a9fdb879523dee"
+
+[[files]]
+path = "VC98/Include/DINPUT.H"
+media = "VC98/INCLUDE/DINPUT.H"
+size = 74474
+sha256 = "3638b722c0b53bd5060e024f9c1d215fde4edd4ff350afb5167097b91952be47"
+
+[[files]]
+path = "VC98/Include/DIRECT.H"
+media = "VC98/INCLUDE/DIRECT.H"
+size = 3194
+sha256 = "566eaa55a2b033622070b21b77c8bcb7d054d7ec1305c4f6ccb08d1446525b00"
+
+[[files]]
+path = "VC98/Include/DISPATCH.H"
+media = "VC98/INCLUDE/DISPATCH.H"
+size = 437
+sha256 = "c8060da85bc01930b240e821656459cd32ff500f5e58f9ecbd144b218d2dc6f8"
+
+[[files]]
+path = "VC98/Include/DISPDIB.H"
+media = "VC98/INCLUDE/DISPDIB.H"
+size = 11161
+sha256 = "8b9e4a1238df814d60b2abf9e340a677e7f354d030e21a20b9621059d992b681"
+
+[[files]]
+path = "VC98/Include/DISPEX.H"
+media = "VC98/INCLUDE/DISPEX.H"
+size = 31321
+sha256 = "8451b6e8c434991ba866aa38bf7295f9ec79aefe2568ecf4cbabc27abb243b42"
+
+[[files]]
+path = "VC98/Include/DISPEX.IDL"
+media = "VC98/INCLUDE/DISPEX.IDL"
+size = 9649
+sha256 = "27d7dcb09589e4994772e8616ff826d58d88317af39496d8c2a479ca6b9d2652"
+
+[[files]]
+path = "VC98/Include/DLCAPI.H"
+media = "VC98/INCLUDE/DLCAPI.H"
+size = 33970
+sha256 = "c9bdc97f9b595c183d458f654e8b7d4b80698ac3e7c4dc912ab45b265aaafa84"
+
+[[files]]
+path = "VC98/Include/DLGS.H"
+media = "VC98/INCLUDE/DLGS.H"
+size = 5735
+sha256 = "8eb84dbffd4cfff7a94324306656a6205b115bbaa5ae389086563c77d4f0c6db"
+
+[[files]]
+path = "VC98/Include/DOCOBJ.H"
+media = "VC98/INCLUDE/DOCOBJ.H"
+size = 53098
+sha256 = "1c538600615a65af8be64117543b67d1529aa39e495eba8ad8bb078c81aa6659"
+
+[[files]]
+path = "VC98/Include/DOCOBJ.IDL"
+media = "VC98/INCLUDE/DOCOBJ.IDL"
+size = 20060
+sha256 = "3c0d177960121856cfb09783edacdce6978e820a16d68b446b5b8ebabaad6316"
+
+[[files]]
+path = "VC98/Include/DOMAIN.ODL"
+media = "VC98/INCLUDE/DOMAIN.ODL"
+size = 1050
+sha256 = "16b37f613a96f4bf8801ababee7c8d70a1d53f1be0d57a6bc473e202090d2363"
+
+[[files]]
+path = "VC98/Include/DOS.H"
+media = "VC98/INCLUDE/DOS.H"
+size = 2756
+sha256 = "4f970c971cd4cff7f2f1aefbe99cc3f7ebea0281b0b65516ff6d8f5dfebeaa58"
+
+[[files]]
+path = "VC98/Include/DPLAY.H"
+media = "VC98/INCLUDE/DPLAY.H"
+size = 67019
+sha256 = "a08ddd487773c5a078989e713bb59f7f4fd55c8f1822265f15bfa1f0f4a955de"
+
+[[files]]
+path = "VC98/Include/DPLOBBY.H"
+media = "VC98/INCLUDE/DPLOBBY.H"
+size = 22135
+sha256 = "6e8029d35c4d514cad22871c447b4a221b0dbdf3f7b24607b162156388a70bb9"
+
+[[files]]
+path = "VC98/Include/DPRINTF.H"
+media = "VC98/INCLUDE/DPRINTF.H"
+size = 831
+sha256 = "651490e4abc14c0dbdbc5dff4997ff522aad71f1cd6aa60d5f487019394b6ccf"
+
+[[files]]
+path = "VC98/Include/DRIVINIT.H"
+media = "VC98/INCLUDE/DRIVINIT.H"
+size = 34
+sha256 = "0d2c7be7aa884cf5573c122e433e8df33b647447fa6e0b2ec9e0ddbbd7f28b2e"
+
+[[files]]
+path = "VC98/Include/DSETUP.H"
+media = "VC98/INCLUDE/DSETUP.H"
+size = 8846
+sha256 = "1561e76d55b3c212a079476773fb4227623ef909e3ec195dc1dbff7f39edb229"
+
+[[files]]
+path = "VC98/Include/DSKQUOTA.H"
+media = "VC98/INCLUDE/DSKQUOTA.H"
+size = 75821
+sha256 = "b11df7c060c37a8768fe4d18e60f9c92f9743bc079b19b97b619ca0bfe4855ee"
+
+[[files]]
+path = "VC98/Include/DSNAMESP.ODL"
+media = "VC98/INCLUDE/DSNAMESP.ODL"
+size = 655
+sha256 = "2ef10b641305da043d23324aabda1c5bb3405c29712dfc37177b9a11fa9ad8ac"
+
+[[files]]
+path = "VC98/Include/DSOUND.H"
+media = "VC98/INCLUDE/DSOUND.H"
+size = 40957
+sha256 = "9dd8aeea8f6d72f5c8c2d97d7c576ae1b1b14fba61a3fc307df1d77e4eff150a"
+
+[[files]]
+path = "VC98/Include/DSSCLIEN.H"
+media = "VC98/INCLUDE/DSSCLIEN.H"
+size = 7020
+sha256 = "207b1b0dc8b52dff422de67d1b72899fc777b7722935486e4c0f9fe615d4bf86"
+
+[[files]]
+path = "VC98/Include/DSSENUM.H"
+media = "VC98/INCLUDE/DSSENUM.H"
+size = 1589
+sha256 = "91f73a1388a4690ce175b2d3456501c769546b4ad171afc7a2764b0aa39a4c24"
+
+[[files]]
+path = "VC98/Include/DTCHELP.H"
+media = "VC98/INCLUDE/DTCHELP.H"
+size = 1608
+sha256 = "17ec4927d00453f451394c5f6b20cb5fef5276f04f0483904011a58f18124990"
+
+[[files]]
+path = "VC98/Include/DV.H"
+media = "VC98/INCLUDE/DV.H"
+size = 1902
+sha256 = "5f6d28c38b7f6110c139152cc2cc4b6dbf679dcf0d8d0427c28bcdae4792e594"
+
+[[files]]
+path = "VC98/Include/DVDEVCOD.H"
+media = "VC98/INCLUDE/DVDEVCOD.H"
+size = 9095
+sha256 = "88e409dd695f304e134f95bb529c54af58fec929297d3471fe1c5ea158e2836b"
+
+[[files]]
+path = "VC98/Include/DVDIF.IDL"
+media = "VC98/INCLUDE/DVDIF.IDL"
+size = 32027
+sha256 = "1038d17d45283d80ff7429bac83d6c77373171a293730acff4cab6f6eb8acb41"
+
+[[files]]
+path = "VC98/Include/DVDMEDIA.H"
+media = "VC98/INCLUDE/DVDMEDIA.H"
+size = 14383
+sha256 = "2451001f5006ffa15addbc12615e44176b8353339ee7d129133c9105ec4ccf4e"
+
+[[files]]
+path = "VC98/Include/DVOBJ.H"
+media = "VC98/INCLUDE/DVOBJ.H"
+size = 424
+sha256 = "6c90699ceae2c0fb52dc9e6e0fef4736d94ba3b39d3903c4966c7752db523c63"
+
+[[files]]
+path = "VC98/Include/DVP.H"
+media = "VC98/INCLUDE/DVP.H"
+size = 29226
+sha256 = "efad509ba401f545017cc347a91a59ec2e673a9eb80eb244971946738180d30e"
+
+[[files]]
+path = "VC98/Include/DXMRTP.H"
+media = "VC98/INCLUDE/DXMRTP.H"
+size = 470
+sha256 = "4d27f5ebc72e116132d01574bc8944a0688a0dc6424eb379cb7376add1e63fe9"
+
+[[files]]
+path = "VC98/Include/EDBBACK.H"
+media = "VC98/INCLUDE/EDBBACK.H"
+size = 2095
+sha256 = "93f41355611af6d2287491dc70c98a3bbebb85b358308ec31a3fed0e5d83cc90"
+
+[[files]]
+path = "VC98/Include/EDBBCLI.H"
+media = "VC98/INCLUDE/EDBBCLI.H"
+size = 7998
+sha256 = "345f68a247b2eeb05b80d68c01fd0d817a8b56c52d87891b328db2ccb939b31a"
+
+[[files]]
+path = "VC98/Include/EDBMSG.H"
+media = "VC98/INCLUDE/EDBMSG.H"
+size = 34608
+sha256 = "3613a7f876f9664acf81a203a8bf91b86966f418e95d7387aeb9d1de72535017"
+
+[[files]]
+path = "VC98/Include/EDEVDEFS.H"
+media = "VC98/INCLUDE/EDEVDEFS.H"
+size = 20357
+sha256 = "a7349c2f04542569b5bb185ce1f451ebc557d9236cc8c6fcee2096065ff8cfa6"
+
+[[files]]
+path = "VC98/Include/EDK.H"
+media = "VC98/INCLUDE/EDK.H"
+size = 12250
+sha256 = "3f1cc56fbc4d1cbf15c7f396e9e8d9ed1266727b584d6d72b6eaf1e84655e57a"
+
+[[files]]
+path = "VC98/Include/EDKAFX.H"
+media = "VC98/INCLUDE/EDKAFX.H"
+size = 497
+sha256 = "caed3a1e8c6f8004a058d7430433ef61e4a4ffbae8d98344eca8e8fb5fde9a79"
+
+[[files]]
+path = "VC98/Include/EDKCFG.H"
+media = "VC98/INCLUDE/EDKCFG.H"
+size = 9797
+sha256 = "536f5341bd647f3c01d92921625f81779a8fe1836de5805d0847ae9f79235e4b"
+
+[[files]]
+path = "VC98/Include/EDKCODE.H"
+media = "VC98/INCLUDE/EDKCODE.H"
+size = 2182
+sha256 = "149e1a844927f074c68f23aee50d9e10c645d93be997101c4f97e7d919859786"
+
+[[files]]
+path = "VC98/Include/EDKDEBUG.H"
+media = "VC98/INCLUDE/EDKDEBUG.H"
+size = 24736
+sha256 = "ffca90ad31fb5fa668cebe27d964ac426fc5cb5c3cda793481cc25b6410d498c"
+
+[[files]]
+path = "VC98/Include/EDKEVENT.H"
+media = "VC98/INCLUDE/EDKEVENT.H"
+size = 6901
+sha256 = "a7ba7d5fa679c29704a5d40541418d05a35644dd4cbd96c2f5eaafc734df6817"
+
+[[files]]
+path = "VC98/Include/EDKGUID.H"
+media = "VC98/INCLUDE/EDKGUID.H"
+size = 1602
+sha256 = "dae55beb993ede31e533ebf0de5044d18ad3b1ccf83daded810d71603929599b"
+
+[[files]]
+path = "VC98/Include/EDKMAPI.H"
+media = "VC98/INCLUDE/EDKMAPI.H"
+size = 52217
+sha256 = "cc273fe17a066f699334fd41e9cebf78746acd03fd7e2f5dcc3d1073d6a47afb"
+
+[[files]]
+path = "VC98/Include/EDKMDB.H"
+media = "VC98/INCLUDE/EDKMDB.H"
+size = 44226
+sha256 = "7fe7e4d4460aa82cc4b139a5648400ea197410dba6adb7f406e3ea7891b749db"
+
+[[files]]
+path = "VC98/Include/EDKMSG.H"
+media = "VC98/INCLUDE/EDKMSG.H"
+size = 4508
+sha256 = "2061b41fb60c456bc838f99e6833f1c24f0314db7aee13dc023fa3c95308d84f"
+
+[[files]]
+path = "VC98/Include/EDKSETUP.H"
+media = "VC98/INCLUDE/EDKSETUP.H"
+size = 9569
+sha256 = "853010ffb0ba092458b77307a1410fdcd808f82ac7e801c78d6bf5ebb57d6d7e"
+
+[[files]]
+path = "VC98/Include/EDKTRACK.H"
+media = "VC98/INCLUDE/EDKTRACK.H"
+size = 3714
+sha256 = "3bae1aace6287810a672597da7c89252a82cab6a9539d5c130eb3db0e7a41553"
+
+[[files]]
+path = "VC98/Include/EDKUTCPP.H"
+media = "VC98/INCLUDE/EDKUTCPP.H"
+size = 1622
+sha256 = "ebe6febdd126a7b08473f0a02e58f240593485d90b5398df677810c33d0af578"
+
+[[files]]
+path = "VC98/Include/EDKUTILS.H"
+media = "VC98/INCLUDE/EDKUTILS.H"
+size = 21009
+sha256 = "3ba3ab98d3debd43f938fd5665728c00c9c4549e34bdcd938e83d1ad35cae8a7"
+
+[[files]]
+path = "VC98/Include/EFFECT.H"
+media = "VC98/INCLUDE/EFFECT.H"
+size = 1301
+sha256 = "bd7b9169dfeda9dc8cd90b499959bb9eb1159be82fa63cffc037ddab0bfbc0c0"
+
+[[files]]
+path = "VC98/Include/EH.H"
+media = "VC98/INCLUDE/EH.H"
+size = 1926
+sha256 = "2006e091c5af5ee41bf479d2e200f6d3b3adae453156ab9c66db5fcfdd40ff96"
+
+[[files]]
+path = "VC98/Include/EMSABTAG.H"
+media = "VC98/INCLUDE/EMSABTAG.H"
+size = 67961
+sha256 = "951a03e24a9452b50015c4b221bfa7376a3a55f41b160755a1eda9a6d93152d3"
+
+[[files]]
+path = "VC98/Include/EPGDISP.H"
+media = "VC98/INCLUDE/EPGDISP.H"
+size = 27292
+sha256 = "53128cb66edccb2e438b242b054ac33376f67abac27b8e0b45df867eade22793"
+
+[[files]]
+path = "VC98/Include/EPGDSPID.H"
+media = "VC98/INCLUDE/EPGDSPID.H"
+size = 896
+sha256 = "38cbaf1773ddb106d457314caaf5c50d6ed9f1e099bd819ab952d68482e87fc1"
+
+[[files]]
+path = "VC98/Include/EPGLDRX.H"
+media = "VC98/INCLUDE/EPGLDRX.H"
+size = 6304
+sha256 = "3c3e17e7b1455b72448e042f667de1214bc02e76862c8d25db0425939ae76201"
+
+[[files]]
+path = "VC98/Include/EPISODET.H"
+media = "VC98/INCLUDE/EPISODET.H"
+size = 4486
+sha256 = "8503c90e8a5c01293fc8668f971956d28c65b257fba0ca93e5237c845f3bac4c"
+
+[[files]]
+path = "VC98/Include/EPPROP.H"
+media = "VC98/INCLUDE/EPPROP.H"
+size = 2600
+sha256 = "cbe2b5c08e21cee141bc90c4f69d76411ce361c306b7ccdb51f0efe72fd276dd"
+
+[[files]]
+path = "VC98/Include/ERRCPP.H"
+media = "VC98/INCLUDE/ERRCPP.H"
+size = 3635
+sha256 = "dedae9638a07a710c06204115df598466f52faaf01d61422c3adb29bc98dc160"
+
+[[files]]
+path = "VC98/Include/ERRCPPD.H"
+media = "VC98/INCLUDE/ERRCPPD.H"
+size = 4751
+sha256 = "5af075b9b261bfd6f5f8215d2dd16f53af4c21584987cfc5746fb4e174eb1270"
+
+[[files]]
+path = "VC98/Include/ERRNO.H"
+media = "VC98/INCLUDE/ERRNO.H"
+size = 2657
+sha256 = "b39e9f03ee9c08a499df5632d6b460778556e9a12dd925f4f7d340cdde62a959"
+
+[[files]]
+path = "VC98/Include/ERROR.H"
+media = "VC98/INCLUDE/ERROR.H"
+size = 14337
+sha256 = "d2e012762f9dd8c96769d25583580be1f8d41e9fcf3c05f722f222496abc1be5"
+
+[[files]]
+path = "VC98/Include/ERRORS.H"
+media = "VC98/INCLUDE/ERRORS.H"
+size = 1458
+sha256 = "4acd0623cbc5149de882cd4be93c4528f7a5d95592060757332cbe3a8256911e"
+
+[[files]]
+path = "VC98/Include/EVCODE.H"
+media = "VC98/INCLUDE/EVCODE.H"
+size = 11667
+sha256 = "1a31e009cb4166ce57f106599f0beb3c27c978277d782ccaf11f5f4e13ee01f7"
+
+[[files]]
+path = "VC98/Include/EVENTCPTS.H"
+media = "VC98/INCLUDE/EVNTCPTS.H"
+size = 46978
+sha256 = "16c74e16ebf6da07f0e1dd9c0451f96211f971497deb470f82c76ad45d43df28"
+
+[[files]]
+path = "VC98/Include/EVENTCPTS_I.C"
+media = "VC98/INCLUDE/EVNCPTSI.C"
+size = 1749
+sha256 = "281cb193518407c121d51826052cefcdd0ec697ac68fc9d4f52ee205dc6ee271"
+
+[[files]]
+path = "VC98/Include/EXADMIN.H"
+media = "VC98/INCLUDE/EXADMIN.H"
+size = 25737
+sha256 = "cbe82e392e49f86bac7beda5a1d8c4a2fdc0954cd3ae8c7113bb947a43d4f178"
+
+[[files]]
+path = "VC98/Include/exception"
+media = "VC98/INCLUDE/XCEPTION"
+size = 2028
+sha256 = "fd9dd0549d8ad21e4f15b6b7a7cd207c147ad2f530b85aade94c8092923d6075"
+
+[[files]]
+path = "VC98/Include/EXCHCLI.H"
+media = "VC98/INCLUDE/EXCHCLI.H"
+size = 9252
+sha256 = "f36014cf6ee9c49f331390bf2d05d2db52ca42f7c5c3d3cec1289de0339cc48d"
+
+[[files]]
+path = "VC98/Include/EXCHEXT.H"
+media = "VC98/INCLUDE/EXCHEXT.H"
+size = 25556
+sha256 = "c8d06f8e615e266c19f7f79091f57dafe74bd25b92d76a75667b217ce360542b"
+
+[[files]]
+path = "VC98/Include/EXCHFORM.H"
+media = "VC98/INCLUDE/EXCHFORM.H"
+size = 1796
+sha256 = "ffd578bd596996bbaa6ec30439bc4b5e2c328c0839d7fa4ace1cc212392c91b2"
+
+[[files]]
+path = "VC98/Include/EXCHINST.H"
+media = "VC98/INCLUDE/EXCHINST.H"
+size = 27079
+sha256 = "731843f95608f0aa8030c2032c5660a3b80b8f9d08101308fdacf527f870c94b"
+
+[[files]]
+path = "VC98/Include/EXCPT.H"
+media = "VC98/INCLUDE/EXCPT.H"
+size = 3392
+sha256 = "67dbf009b32e5b9a731bd374232c25e2afaab603bd3513e77c2050b931534611"
+
+[[files]]
+path = "VC98/Include/EXDISP.H"
+media = "VC98/INCLUDE/EXDISP.H"
+size = 246634
+sha256 = "c306e322395e74bb23bbde006cef614e7e156a4d407c4e2c7fa7c701a1aa7cf3"
+
+[[files]]
+path = "VC98/Include/EXDISP.IDL"
+media = "VC98/INCLUDE/EXDISP.IDL"
+size = 46694
+sha256 = "9185c60b4b740b29a6246ff37d0fbece7a96a5f0b80cc8bb3adf2a883ee83273"
+
+[[files]]
+path = "VC98/Include/EXDISP.ODL"
+media = "VC98/INCLUDE/EXDISP.ODL"
+size = 15586
+sha256 = "78675f86ccf35b33878e0188f77f8a3111c22931d2370b40896cfe16be23088f"
+
+[[files]]
+path = "VC98/Include/EXDISPID.H"
+media = "VC98/INCLUDE/EXDISPID.H"
+size = 3098
+sha256 = "e88636c05980e680ba7299e6e9d21a8567ff6c07d7c9b4b87be5159955526a23"
+
+[[files]]
+path = "VC98/Include/FASTFILE.H"
+media = "VC98/INCLUDE/FASTFILE.H"
+size = 1066
+sha256 = "076207d243c6ef196d52864467e90b2b7839ab9984caf9e4c42d353929f0b179"
+
+[[files]]
+path = "VC98/Include/FCNTL.H"
+media = "VC98/INCLUDE/FCNTL.H"
+size = 2512
+sha256 = "15006d1080b453c7aea1f8b647723dc52a4d0553d323b6245bff69f7324b52c5"
+
+[[files]]
+path = "VC98/Include/FILEOPEN.DLG"
+media = "VC98/INCLUDE/FILEOPEN.DLG"
+size = 6370
+sha256 = "9834808a4457db98178a40187a41b89ac8f9f96337b24e1294b1a8324e8f3cfa"
+
+[[files]]
+path = "VC98/Include/FILTER.H"
+media = "VC98/INCLUDE/FILTER.H"
+size = 9977
+sha256 = "cfb0dd790662315cb0966214c24e1468cac9704fe9741b14198a37ad8cb60e4d"
+
+[[files]]
+path = "VC98/Include/FILTERR.H"
+media = "VC98/INCLUDE/FILTERR.H"
+size = 3889
+sha256 = "5650c034ec5d12f3c41e1e22d141834a6fb5aad91c7de72c76d4b3701d898703"
+
+[[files]]
+path = "VC98/Include/FINDTEXT.DLG"
+media = "VC98/INCLUDE/FINDTEXT.DLG"
+size = 2108
+sha256 = "d2e637901fe73b61c92d3787c2cbefbb928ac308a67b874b309e24ca460d6336"
+
+[[files]]
+path = "VC98/Include/FLOAT.H"
+media = "VC98/INCLUDE/FLOAT.H"
+size = 13020
+sha256 = "2104be1e44769f0ce3271b90b12773e1593e137c03706861cec81650045eafa2"
+
+[[files]]
+path = "VC98/Include/FMI.H"
+media = "VC98/INCLUDE/FMI.H"
+size = 34268
+sha256 = "35dc53e5f4b2652c2372b7ca37528b242363949d7b8694f287f00244fb95cb3c"
+
+[[files]]
+path = "VC98/Include/FONT.DLG"
+media = "VC98/INCLUDE/FONT.DLG"
+size = 2361
+sha256 = "c25cc620e9ac540c74e6c89e90a4ba90f9263e2584818d6f85e19d484dd6873a"
+
+[[files]]
+path = "VC98/Include/FPIEEE.H"
+media = "VC98/INCLUDE/FPIEEE.H"
+size = 5170
+sha256 = "5e0fb5fcee74d16577ce1daa4e951b6719121e0bd96311ce58044afed59eab3c"
+
+[[files]]
+path = "VC98/Include/FRAME.H"
+media = "VC98/INCLUDE/FRAME.H"
+size = 4474
+sha256 = "884d968dc36ff35f7f9ef58b7ac5f164e4dbb5ae8f17fb4d93f764aef695d92c"
+
+[[files]]
+path = "VC98/Include/FSERV.ODL"
+media = "VC98/INCLUDE/FSERV.ODL"
+size = 971
+sha256 = "2f1daaead42ae396c36e4fbedfc715e0542b836683a1e57a16bb6ae24b79d393"
+
+[[files]]
+path = "VC98/Include/FSHARE.ODL"
+media = "VC98/INCLUDE/FSHARE.ODL"
+size = 718
+sha256 = "40cd5d89126caddab111fa5242c27f13597856c41ba170182abdd3365f2531c5"
+
+[[files]]
+path = "VC98/Include/FSTREAM"
+media = "VC98/INCLUDE/FSTREAM"
+size = 11568
+sha256 = "0442cd8eb68f8033df6373fc53f445b6aeb7a0853e71617c9e10b88558b324d3"
+
+[[files]]
+path = "VC98/Include/FSTREAM.H"
+media = "VC98/INCLUDE/FSTREAM.H"
+size = 5147
+sha256 = "757d48365e895217b39af80d9113102ac2111a075421a0521b4d733061b2daf1"
+
+[[files]]
+path = "VC98/Include/FTSIFACE.H"
+media = "VC98/INCLUDE/FTSIFACE.H"
+size = 6804
+sha256 = "ad2661dc2cd79865207f12dae4d026bf8500bc2b9c477be66fdc7fd5a693ab38"
+
+[[files]]
+path = "VC98/Include/functional"
+media = "VC98/INCLUDE/FCTIONAL"
+size = 9447
+sha256 = "b67b9cbe1af808ddeb46c4756d4c231ef66d6bb8af6bc318d1297c1a8d773b5a"
+
+[[files]]
+path = "VC98/Include/G711UIDS.H"
+media = "VC98/INCLUDE/G711UIDS.H"
+size = 1347
+sha256 = "9a3b5691336b928aa2680f4430d5df7b38c14a282950bda1658c478c66d85623"
+
+[[files]]
+path = "VC98/Include/GENRE.H"
+media = "VC98/INCLUDE/GENRE.H"
+size = 2503
+sha256 = "2f74893f4aa12749f55c41c5c465089fe1f52c5d680ec22f382b8622fd2872bb"
+
+[[files]]
+path = "VC98/Include/GIZMOBAR.H"
+media = "VC98/INCLUDE/GIZMOBAR.H"
+size = 7364
+sha256 = "c77a174180aea38ddd2e56366608259513a0866100b2199308ad69db6e21e364"
+
+[[files]]
+path = "VC98/Include/GL/GL.H"
+media = "VC98/INCLUDE/GL/GL.H"
+size = 69083
+sha256 = "e9f837193cbd807a60cb3022cb8f5d4329d2ac23eefbe8acd10bf330f751044a"
+
+[[files]]
+path = "VC98/Include/GL/GLAUX.H"
+media = "VC98/INCLUDE/GL/GLAUX.H"
+size = 12024
+sha256 = "83b4f23cc2674ed2b25b1fe3d4ead8745ea17ce144186e358680470b6bc8c25f"
+
+[[files]]
+path = "VC98/Include/GL/GLU.H"
+media = "VC98/INCLUDE/GL/GLU.H"
+size = 18282
+sha256 = "af02601e8df6c95eb96099793a33e600dd316b0f411127291ae1fc3a1136fe90"
+
+[[files]]
+path = "VC98/Include/GLOBLMAK.MAK"
+media = "VC98/INCLUDE/GLOBLMAK.MAK"
+size = 415
+sha256 = "3e25992c0163691e7fb8f431921b213e9e445951fa33bb09e7f5294bb14abee5"
+
+[[files]]
+path = "VC98/Include/GROUP.ODL"
+media = "VC98/INCLUDE/GROUP.ODL"
+size = 965
+sha256 = "614dc415e37030490eadee5bdfff83495420b1ca80da4768e8491318345dc5da"
+
+[[files]]
+path = "VC98/Include/GWMAIN.H"
+media = "VC98/INCLUDE/GWMAIN.H"
+size = 8626
+sha256 = "db6ce4abd867d4e76c224279cd066b8afb2f9ef6906f9dd2fc22ae5c3a27d892"
+
+[[files]]
+path = "VC98/Include/GWREPORT.H"
+media = "VC98/INCLUDE/GWREPORT.H"
+size = 6221
+sha256 = "0cc6a226899e90a38b25751560ffdd8fb08d7411d8a4c9fe111484f82a83469a"
+
+[[files]]
+path = "VC98/Include/HEADER.H"
+media = "VC98/INCLUDE/HEADER.H"
+size = 8605
+sha256 = "027b4557ff747f4f6cc0f57b7eb71f4995980f8724844172be2ad7509348c0ad"
+
+[[files]]
+path = "VC98/Include/HLGUIDS.H"
+media = "VC98/INCLUDE/HLGUIDS.H"
+size = 3394
+sha256 = "f69c9c3eae6b24bab0874264c0bbbd06c00e17a4904eb6b0990afc0712e3deac"
+
+[[files]]
+path = "VC98/Include/HLIFACE.H"
+media = "VC98/INCLUDE/HLIFACE.H"
+size = 2078
+sha256 = "f5005f70250a9116d0666350e648181241bc7b0c2a4449eb782a8ad925be7fcc"
+
+[[files]]
+path = "VC98/Include/HLIFACE.IDL"
+media = "VC98/INCLUDE/HLIFACE.IDL"
+size = 1365
+sha256 = "09e28a52675d141d37bdf1dd8f787bf5a0935759ccedb55a64eb8cfcc1c9fc60"
+
+[[files]]
+path = "VC98/Include/HLINK.H"
+media = "VC98/INCLUDE/HLINK.H"
+size = 86853
+sha256 = "b8a0626b976979ce5d412ad40be01909ef114606c9be16be92aa4f7399a7916d"
+
+[[files]]
+path = "VC98/Include/HLINK.IDL"
+media = "VC98/INCLUDE/HLINK.IDL"
+size = 40118
+sha256 = "413852e31511068414d5fff4994a387eae97ed8e851148c8a919c2e4451ea71f"
+
+[[files]]
+path = "VC98/Include/HTMLGUID.H"
+media = "VC98/INCLUDE/HTMLGUID.H"
+size = 1754
+sha256 = "60a31b20d4ad42c9c9691827ada26946e4b134e91d424ec01c168a28815a685a"
+
+[[files]]
+path = "VC98/Include/HTTPEXT.H"
+media = "VC98/INCLUDE/HTTPEXT.H"
+size = 11240
+sha256 = "0a97caaa95fcbfcc3970d942a53d2ffcb288770c572472f3bd0fe82d0a645403"
+
+[[files]]
+path = "VC98/Include/HTTPFILT.H"
+media = "VC98/INCLUDE/HTTPFILT.H"
+size = 14295
+sha256 = "03c52fd8d5018443d513b9705965d5610dc72b110f29bcc922823732c1e6ccb2"
+
+[[files]]
+path = "VC98/Include/IACCESS.H"
+media = "VC98/INCLUDE/IACCESS.H"
+size = 8052
+sha256 = "819c73da4276cfbe9019edabd54ece9dee3d41f6640155334c5e2f30486ed085"
+
+[[files]]
+path = "VC98/Include/IACCESS.IDL"
+media = "VC98/INCLUDE/IACCESS.IDL"
+size = 3258
+sha256 = "554dd4491bf1fdc023ecca0d70503373111241c7b05fc080bf4d370171a485a3"
+
+[[files]]
+path = "VC98/Include/IADMW.H"
+media = "VC98/INCLUDE/IADMW.H"
+size = 52210
+sha256 = "6ad3b0ab1b07104d7a1c8b4ebd25227fcc587a061c3e048994de7ea376f0010b"
+
+[[files]]
+path = "VC98/Include/IADS.H"
+media = "VC98/INCLUDE/IADS.H"
+size = 691365
+sha256 = "316e1b3f272c9031d0880f1a726795dbe1f896acdac8727f2f17ec9182e2a08d"
+
+[[files]]
+path = "VC98/Include/IAMOVIE.IDL"
+media = "VC98/INCLUDE/IAMOVIE.IDL"
+size = 5551
+sha256 = "7b40327b96bfa06ff002c6d36dc597f86e6d56879cb6772d25232a9d25edbc43"
+
+[[files]]
+path = "VC98/Include/ICM.H"
+media = "VC98/INCLUDE/ICM.H"
+size = 22943
+sha256 = "3363105c4c1ddffddab7890bf3c2cfaa0d22d9ca2c421f24619d650fc1b75d78"
+
+[[files]]
+path = "VC98/Include/ICMUI.DLG"
+media = "VC98/INCLUDE/ICMUI.DLG"
+size = 2661
+sha256 = "950b92133143ab7f2d8eb68f2c33ce077f426f9e1a3dd38c3f7ad5f2e2bae7c5"
+
+[[files]]
+path = "VC98/Include/ICRSINT.H"
+media = "VC98/INCLUDE/ICRSINT.H"
+size = 4458
+sha256 = "ad23cbe3d3c478f822f4b5b323c824f95c380490cf7e8ab396a12de4e4d7436c"
+
+[[files]]
+path = "VC98/Include/IDF.H"
+media = "VC98/INCLUDE/IDF.H"
+size = 12538
+sha256 = "db60ad385ca576966be3d8f722523477163d348d54ce906f9751aa90194e6934"
+
+[[files]]
+path = "VC98/Include/IDISPIDS.H"
+media = "VC98/INCLUDE/IDISPIDS.H"
+size = 772
+sha256 = "e333ad8de127756e3b004446af8385d0b088e902ce6c80cdf895041fa91169f5"
+
+[[files]]
+path = "VC98/Include/IH26XCD.H"
+media = "VC98/INCLUDE/IH26XCD.H"
+size = 26958
+sha256 = "026862024d291effed72b9ceeaa43731ea2c697f375e936dd526c405ae83844a"
+
+[[files]]
+path = "VC98/Include/IIIS.H"
+media = "VC98/INCLUDE/IIIS.H"
+size = 73092
+sha256 = "b890ee2c4faaae3474449a468566b21cbc68a70714c34cd8ca0b62c8e870ba40"
+
+[[files]]
+path = "VC98/Include/IIMGCTX.H"
+media = "VC98/INCLUDE/IIMGCTX.H"
+size = 4904
+sha256 = "3f0e0b27a2dcce65ac510fa5f2c06d1029c88837372ed26790044ca543462a1e"
+
+[[files]]
+path = "VC98/Include/IISCNFG.H"
+media = "VC98/INCLUDE/IISCNFG.H"
+size = 28630
+sha256 = "6c9393ff51f00b9ea4f7405f9853c9e6536c97ea426ae2496dfb2d8f18a38001"
+
+[[files]]
+path = "VC98/Include/IL21DEC.H"
+media = "VC98/INCLUDE/IL21DEC.H"
+size = 4262
+sha256 = "626f0a8271224e60d1d03b53b5b45d2c7c37ed80f251e510088df9007d00e0cd"
+
+[[files]]
+path = "VC98/Include/ILOGOBJ.HXX"
+media = "VC98/INCLUDE/ILOGOBJ.HXX"
+size = 6395
+sha256 = "dae4a1a6ac56f655a3222fb2186f0bcb7108949b6b23708a88011cc576408438"
+
+[[files]]
+path = "VC98/Include/ILS.IDL"
+media = "VC98/INCLUDE/ILS.IDL"
+size = 23169
+sha256 = "fda7efc360b6af350e5a5be248994773e5f34e3051345b8017bf357e1c804437"
+
+[[files]]
+path = "VC98/Include/ILSGUID.H"
+media = "VC98/INCLUDE/ILSGUID.H"
+size = 504
+sha256 = "5f698b6cf4813c2ecc483de70c5b4c0c0759f67ff7b54ab48056da5e707b9f1f"
+
+[[files]]
+path = "VC98/Include/IMAGEHLP.H"
+media = "VC98/INCLUDE/IMAGEHLP.H"
+size = 25874
+sha256 = "61653f4a1c6cfb29de795fcacfa0fe72dae1aae898187e08140b8e2b79a72773"
+
+[[files]]
+path = "VC98/Include/IME.H"
+media = "VC98/INCLUDE/IME.H"
+size = 6935
+sha256 = "a5d6f16455ce6bda42fbe41fbaf0d3dfd99ef62cc5d030582994e8f1d1b2145d"
+
+[[files]]
+path = "VC98/Include/IMESSAGE.H"
+media = "VC98/INCLUDE/IMESSAGE.H"
+size = 8229
+sha256 = "3f25d1f243b4e7143e14e81100c39a5071187e91c5d425fd53c0d0c615e22e05"
+
+[[files]]
+path = "VC98/Include/IMM.H"
+media = "VC98/INCLUDE/IMM.H"
+size = 25183
+sha256 = "5a008f7c94dfe13fb6bf22f53796eea4ac25659d90246324082ad610d33f2a1e"
+
+[[files]]
+path = "VC98/Include/IMSCONF2.IDL"
+media = "VC98/INCLUDE/IMSCONF2.IDL"
+size = 29624
+sha256 = "aae3e9749a2a315cb3750cd3b44930468a3b5ac91f9b5164157ea7bdd97c8d49"
+
+[[files]]
+path = "VC98/Include/INETREG.H"
+media = "VC98/INCLUDE/INETREG.H"
+size = 19099
+sha256 = "6770a7a7accaf0938776b4c12231ac7d63657d9072a6d0e54ac1065202b85771"
+
+[[files]]
+path = "VC98/Include/INETSDK.H"
+media = "VC98/INCLUDE/INETSDK.H"
+size = 2090
+sha256 = "a71376c1e760d8ec0c0b3caa8469243c5363795dad92199a4eb7faeb45bbaa58"
+
+[[files]]
+path = "VC98/Include/INETSDK.IDL"
+media = "VC98/INCLUDE/INETSDK.IDL"
+size = 1315
+sha256 = "452490080973032fc7b3370904a9e7785ebddd6f998a9cad96037c634c36952d"
+
+[[files]]
+path = "VC98/Include/INETSDK.MAK"
+media = "VC98/INCLUDE/INETSDK.MAK"
+size = 20546
+sha256 = "f1e12b4e665c25de9b9d948b86dcc7874ec70bbea25363fb871b648fdbe63ad2"
+
+[[files]]
+path = "VC98/Include/INILIB.H"
+media = "VC98/INCLUDE/INILIB.H"
+size = 3163
+sha256 = "0e6d0c5305a2bac10961ce4a78f62d2f30e93c85cb997978e31a96c841fa63d4"
+
+[[files]]
+path = "VC98/Include/INITGUID.H"
+media = "VC98/INCLUDE/INITGUID.H"
+size = 1651
+sha256 = "5d95c03bba038c354e273297a70497384405d6b05714739e897d5a0e586d6b6d"
+
+[[files]]
+path = "VC98/Include/INITOID.H"
+media = "VC98/INCLUDE/INITOID.H"
+size = 1467
+sha256 = "18cfaa4737a88d7a4395c6e88dc700280cdae96f5f1312d0ba84c09d0520f62e"
+
+[[files]]
+path = "VC98/Include/INTSHCUT.H"
+media = "VC98/INCLUDE/INTSHCUT.H"
+size = 17886
+sha256 = "1026c8b473dfc9acd73c60df26fff8f188f96af77c3e4cc8b72e21dbb45ec06b"
+
+[[files]]
+path = "VC98/Include/IO.H"
+media = "VC98/INCLUDE/IO.H"
+size = 7215
+sha256 = "ebe5cfe847bcc235b5b8550ac61a43f57fd89d693441b17e252a19d73dac0b05"
+
+[[files]]
+path = "VC98/Include/IOMANIP"
+media = "VC98/INCLUDE/IOMANIP"
+size = 2004
+sha256 = "85dc2fc6d0bcdaeaddced72d9125e100fec3e01976ed305790ffe74fabde61fd"
+
+[[files]]
+path = "VC98/Include/IOMANIP.H"
+media = "VC98/INCLUDE/IOMANIP.H"
+size = 4816
+sha256 = "def110d07e50985efd06c9588751b6688edfb6b6c49546144e93659b1880db63"
+
+[[files]]
+path = "VC98/Include/IOS"
+media = "VC98/INCLUDE/IOS"
+size = 5174
+sha256 = "bcc30723c2f8c6988f84ecc7f6430f3cc866d5fcd79542467ab984122ba6bed1"
+
+[[files]]
+path = "VC98/Include/IOS.H"
+media = "VC98/INCLUDE/IOS.H"
+size = 9468
+sha256 = "735a2a1c321e7302a96f5179133d0697571d66441500be12b0fef8f998b03b49"
+
+[[files]]
+path = "VC98/Include/IOSFWD"
+media = "VC98/INCLUDE/IOSFWD"
+size = 13261
+sha256 = "f1090f795e242adc9ae9d7c531a167754759dcb763680e0850c5e2e5dd660c63"
+
+[[files]]
+path = "VC98/Include/IOSTREAM"
+media = "VC98/INCLUDE/IOSTREAM"
+size = 837
+sha256 = "f6a5343a108aca78dbde678f60be524f6d51ea77aed45d76394d9749b63bc91e"
+
+[[files]]
+path = "VC98/Include/IOSTREAM.H"
+media = "VC98/INCLUDE/IOSTREAM.H"
+size = 2397
+sha256 = "3c626051677df42d15fa941350703410beb908b6b8dd7aabfb497e35f2d7dc6e"
+
+[[files]]
+path = "VC98/Include/IPIFCONS.H"
+media = "VC98/INCLUDE/IPIFCONS.H"
+size = 3168
+sha256 = "e464ca7546b314c7d8b4efe27b3dda4f48d533a468defccc14b4aa30776d72ff"
+
+[[files]]
+path = "VC98/Include/IPINFOID.H"
+media = "VC98/INCLUDE/IPINFOID.H"
+size = 3497
+sha256 = "2d84c523554c6955dbb6869cd6a7d7acd9f4a828db4632e3d6b418f229a25ffa"
+
+[[files]]
+path = "VC98/Include/IPMCDEFS.H"
+media = "VC98/INCLUDE/IPMCDEFS.H"
+size = 634
+sha256 = "a381989b8a438a75ebf757520c706dcb84447a835fa785ae105c587bbc8ab280"
+
+[[files]]
+path = "VC98/Include/IPMCONV.H"
+media = "VC98/INCLUDE/IPMCONV.H"
+size = 2177
+sha256 = "844d0df80a89df136b0f6c2869e97dfc80c61e4a6508be0e4406b1865215f9b7"
+
+[[files]]
+path = "VC98/Include/IPRTRMIB.H"
+media = "VC98/INCLUDE/IPRTRMIB.H"
+size = 15530
+sha256 = "cf8f2e625cc510d3b624a551c04578adb8fa7f53c895ec8461bfbfde6a9f77b9"
+
+[[files]]
+path = "VC98/Include/IPXCONST.H"
+media = "VC98/INCLUDE/IPXCONST.H"
+size = 2950
+sha256 = "e0d660fa7127206c969ecbd4e550af740fcfd31be5ae9e39dede202999031a97"
+
+[[files]]
+path = "VC98/Include/IPXRIP.H"
+media = "VC98/INCLUDE/IPXRIP.H"
+size = 5422
+sha256 = "315d7207540b0219f7acbcec74321c6b68c319924d8c890f92d5654783d6fb53"
+
+[[files]]
+path = "VC98/Include/IPXRTDEF.H"
+media = "VC98/INCLUDE/IPXRTDEF.H"
+size = 10932
+sha256 = "bdc53040a9ca78c990bf124dddca9532fce08f160dc8c9e5be33b1d4eee179a9"
+
+[[files]]
+path = "VC98/Include/IPXSAP.H"
+media = "VC98/INCLUDE/IPXSAP.H"
+size = 5611
+sha256 = "1b4ee7ff6c3bba75f20fdc8891e53ac5b047f75ab3356b4ff4e6b2b53877ab75"
+
+[[files]]
+path = "VC98/Include/IPXTFFLT.H"
+media = "VC98/INCLUDE/IPXTFFLT.H"
+size = 2357
+sha256 = "0a91127e30fea1103d741f4fa4a585ef88089b72c08a31ce3f2c373997bed5bd"
+
+[[files]]
+path = "VC98/Include/IRTPRPH.H"
+media = "VC98/INCLUDE/IRTPRPH.H"
+size = 14349
+sha256 = "1d1eac0155ff4a3c87ef5fc295d02082847feeb9840e69e8edef1ca06c327036"
+
+[[files]]
+path = "VC98/Include/IRTPSPH.H"
+media = "VC98/INCLUDE/IRTPSPH.H"
+size = 10467
+sha256 = "4ff81aa967991967c6533c87ba0ff08074e8cbbe16b630b21147eaf1c6287716"
+
+[[files]]
+path = "VC98/Include/ISGUIDS.H"
+media = "VC98/INCLUDE/ISGUIDS.H"
+size = 746
+sha256 = "70160190214ed52dfd27a47f4b0db1e50a344f76558243858335d2047de8253d"
+
+[[files]]
+path = "VC98/Include/ISO646.H"
+media = "VC98/INCLUDE/ISO646.H"
+size = 419
+sha256 = "e1b90de971d1449dc458500c5e18c0928eb43c64454270897717b8130aa0a7e6"
+
+[[files]]
+path = "VC98/Include/ISSPER16.H"
+media = "VC98/INCLUDE/ISSPER16.H"
+size = 7761
+sha256 = "a95e2866cf16b3478c7f2d6e9fda0117f37154858dd91e8307e2162d38bd73c8"
+
+[[files]]
+path = "VC98/Include/ISSPERR.H"
+media = "VC98/INCLUDE/ISSPERR.H"
+size = 8312
+sha256 = "7627984546296f43f1e444d975c62ebe9169eea4c9a370427e36034ef9b1974d"
+
+[[files]]
+path = "VC98/Include/ISTREAM"
+media = "VC98/INCLUDE/ISTREAM"
+size = 17894
+sha256 = "09a0299cb214dd8ecc6d3bab98e8834e2d08ebaf4c7300eded8e4653e4927376"
+
+[[files]]
+path = "VC98/Include/ISTREAM.H"
+media = "VC98/INCLUDE/ISTREAM.H"
+size = 6487
+sha256 = "004ebb0611ae94a2f5eb5157462bd752e472a7a4b7f5769792d2797c83059653"
+
+[[files]]
+path = "VC98/Include/ITERATOR"
+media = "VC98/INCLUDE/ITERATOR"
+size = 8145
+sha256 = "53bf59fc207648f1451a9c65b55b29d58f80cf95118a0b053a54f6ac8fa84c60"
+
+[[files]]
+path = "VC98/Include/ITVX.H"
+media = "VC98/INCLUDE/ITVX.H"
+size = 4977
+sha256 = "408793635a830ee2da15f21a3aa8a9fcc7d1e85829ed41cf956301f13d98dd94"
+
+[[files]]
+path = "VC98/Include/JAVAATTR.H"
+media = "VC98/INCLUDE/JAVAATTR.H"
+size = 1200
+sha256 = "05ca8e5458be290a392ac2eee4c676672d30ea4d9923a545e4e7b4a92fbc8cc1"
+
+[[files]]
+path = "VC98/Include/JAVADBG.H"
+media = "VC98/INCLUDE/JAVADBG.H"
+size = 285100
+sha256 = "8577e51a99a77a10e6611366fadbdc0152fc81321d23ffc6fd28a4789a81e537"
+
+[[files]]
+path = "VC98/Include/JAVAEXEC.H"
+media = "VC98/INCLUDE/JAVAEXEC.H"
+size = 4953
+sha256 = "8dafa3c8a9d4229fb83c08395d57ff1175a0fc3d146187db2761266a93efb34e"
+
+[[files]]
+path = "VC98/Include/JDBGGUID.H"
+media = "VC98/INCLUDE/JDBGGUID.H"
+size = 300
+sha256 = "f9e0024501551bbea8c292bca51730eb11504f1be922a1d8e7ef799bf18f5c6e"
+
+[[files]]
+path = "VC98/Include/KERBCON.H"
+media = "VC98/INCLUDE/KERBCON.H"
+size = 3312
+sha256 = "08e9e894b770d3aec676bbe5d253cbebf00a4da9187e04ce9a1e1de7dc7c5ec2"
+
+[[files]]
+path = "VC98/Include/KERBEROS.H"
+media = "VC98/INCLUDE/KERBEROS.H"
+size = 4372
+sha256 = "73338c7daf2ad81f2afe651b46c4960d85d4e80cd106c94e52609648efbd2699"
+
+[[files]]
+path = "VC98/Include/KS.H"
+media = "VC98/INCLUDE/KS.H"
+size = 82560
+sha256 = "29a9ca8d70dbbf6c07211264b1a4bc2dc9e6ad6c29be74910a14912efe91d710"
+
+[[files]]
+path = "VC98/Include/KSUUIDS.H"
+media = "VC98/INCLUDE/KSUUIDS.H"
+size = 6571
+sha256 = "6a935344701e82e714487775ae158a87e59f24f34ea59c9239412243adc6d3dd"
+
+[[files]]
+path = "VC98/Include/LARGEINT.H"
+media = "VC98/INCLUDE/LARGEINT.H"
+size = 5279
+sha256 = "3972d7ba09d2da646864367ddd2876e478515c9bf126b0dc10025130e54891bb"
+
+[[files]]
+path = "VC98/Include/LIMITS"
+media = "VC98/INCLUDE/LIMITS"
+size = 14168
+sha256 = "3b18d31dbcf8433a45eac27f7729aa6e7816c66ff69de83200d3bd244f8ce679"
+
+[[files]]
+path = "VC98/Include/LIMITS.H"
+media = "VC98/INCLUDE/LIMITS.H"
+size = 4143
+sha256 = "c9bb71496ca92c06f1058371a62ba822ecbe8e6eede7c631dbeab8c4c83e47f4"
+
+[[files]]
+path = "VC98/Include/LIST"
+media = "VC98/INCLUDE/LIST"
+size = 13431
+sha256 = "1e1e462efc125b7cf073a3fd453c532b3298fe18e1eff7931c88d8ae12c9164e"
+
+[[files]]
+path = "VC98/Include/LIST.H"
+media = "VC98/INCLUDE/LIST.H"
+size = 10246
+sha256 = "34d1690e19d560a8f752e5795c48a60cdd612debfb16d84fb3350589c62b8365"
+
+[[files]]
+path = "VC98/Include/LISTING.INC"
+media = "VC98/INCLUDE/LISTING.INC"
+size = 1034
+sha256 = "418ac5c56584f355256bbe754626d0f3568ba7ba82131c47bb11194ca669b15f"
+
+[[files]]
+path = "VC98/Include/LM.H"
+media = "VC98/INCLUDE/LM.H"
+size = 1279
+sha256 = "a2f3e6c7d24839a60d0ab071ec8cec863cb61ccaee5acb9aef0af515a81f762b"
+
+[[files]]
+path = "VC98/Include/LMACCESS.H"
+media = "VC98/INCLUDE/LMACCESS.H"
+size = 40805
+sha256 = "346b01369728bda11c917beefd2d310fbca2f7c0d4639f8c1c8d12daca63d394"
+
+[[files]]
+path = "VC98/Include/LMALERT.H"
+media = "VC98/INCLUDE/LMALERT.H"
+size = 3733
+sha256 = "ae8de85251c9084d7d4647809013c3a3ac160b1396c381cafa1415f7acd8a57a"
+
+[[files]]
+path = "VC98/Include/LMAPIBUF.H"
+media = "VC98/INCLUDE/LMAPIBUF.H"
+size = 1316
+sha256 = "7a14166919a4f4ccb6ef2fc0e6ff626e69508072aec27e0d65d533bc09038fd1"
+
+[[files]]
+path = "VC98/Include/LMAT.H"
+media = "VC98/INCLUDE/LMAT.H"
+size = 3573
+sha256 = "a5fa8d2aecf7c4cba4348f72b5d2a799577df19bec517150fb5e1ab150638e13"
+
+[[files]]
+path = "VC98/Include/LMAUDIT.H"
+media = "VC98/INCLUDE/LMAUDIT.H"
+size = 10897
+sha256 = "83a52bd890e0c05741d3970c2f3ec023543a4e67417f448b7475ab459fbe3ddf"
+
+[[files]]
+path = "VC98/Include/LMBROWSR.H"
+media = "VC98/INCLUDE/LMBROWSR.H"
+size = 5964
+sha256 = "742e2e4bf035e0e3317494fbbf01f6f7e5b04067ce9256ad56b5689e1b9ca9b2"
+
+[[files]]
+path = "VC98/Include/LMCHDEV.H"
+media = "VC98/INCLUDE/LMCHDEV.H"
+size = 5434
+sha256 = "523d50a167e3a586596e141a7c5a529f5788e214a409f028f2aa49d2572772dd"
+
+[[files]]
+path = "VC98/Include/LMCONFIG.H"
+media = "VC98/INCLUDE/LMCONFIG.H"
+size = 1693
+sha256 = "c1c1624b9ca8981c44f9c9ff5f5dd667ea58feb1a8769a2e853be4c23a49a158"
+
+[[files]]
+path = "VC98/Include/LMCONS.H"
+media = "VC98/INCLUDE/LMCONS.H"
+size = 7236
+sha256 = "d1e41f91b5fb33c8dfc36a2153fe8da4c52737d0ba6d65de8af2f6ab8f52fb2c"
+
+[[files]]
+path = "VC98/Include/LMDFS.H"
+media = "VC98/INCLUDE/LMDFS.H"
+size = 6637
+sha256 = "c7c276048678ff22ea61c7a8626fe1e12c39b1978310bcb7743ee4f7df3d3bc3"
+
+[[files]]
+path = "VC98/Include/LMERR.H"
+media = "VC98/INCLUDE/LMERR.H"
+size = 36873
+sha256 = "9e3aa187552f1b69e29d48aaf96628d389ade35142403501cd9065c438b7e64a"
+
+[[files]]
+path = "VC98/Include/LMERRLOG.H"
+media = "VC98/INCLUDE/LMERRLOG.H"
+size = 40796
+sha256 = "e43e1a7951c3af57fdd2e16c09c07f31d301cddf8f3d60d0fab11ebdbad9f46f"
+
+[[files]]
+path = "VC98/Include/LMMSG.H"
+media = "VC98/INCLUDE/LMMSG.H"
+size = 2120
+sha256 = "ba77d129a39c2dba0cd0db0aa3e1d6a76a92732c6e193ad5943212f88b2ef317"
+
+[[files]]
+path = "VC98/Include/LMREMUTL.H"
+media = "VC98/INCLUDE/LMREMUTL.H"
+size = 2916
+sha256 = "3345f2bd7c07b5c3b22bcdc5d27087ce1258b7f7c889a18deaed529ad9387728"
+
+[[files]]
+path = "VC98/Include/LMREPL.H"
+media = "VC98/INCLUDE/LMREPL.H"
+size = 6721
+sha256 = "c7b1db06e4ceccc06599e272097da7f1f5a0e160b944f7490786384f5e9f5a98"
+
+[[files]]
+path = "VC98/Include/LMSERVER.H"
+media = "VC98/INCLUDE/LMSERVER.H"
+size = 50459
+sha256 = "eec09023105db51157861d866e1169e2560c64210ea105a66730b283ae2686b9"
+
+[[files]]
+path = "VC98/Include/LMSHARE.H"
+media = "VC98/INCLUDE/LMSHARE.H"
+size = 11853
+sha256 = "58ba4bb70cfd92a59fb5c0d7133d5026d51884133c2be61680386a4f0bf6a4c8"
+
+[[files]]
+path = "VC98/Include/LMSNAME.H"
+media = "VC98/INCLUDE/LMSNAME.H"
+size = 3629
+sha256 = "ebb3090b513edcc79c8788fd01d45ddaa97b7cc9d392511ba9ac3e86ae3cd77d"
+
+[[files]]
+path = "VC98/Include/LMSTATS.H"
+media = "VC98/INCLUDE/LMSTATS.H"
+size = 5129
+sha256 = "1f141b5252016d94cc386ffd0513f7a5ed8236c0bfab938625c4cc4a23a9b159"
+
+[[files]]
+path = "VC98/Include/LMSVC.H"
+media = "VC98/INCLUDE/LMSVC.H"
+size = 13329
+sha256 = "85d9f455d5e20c23ea34b291f22c5aeb293ab945c71e1e54c46741024885ce67"
+
+[[files]]
+path = "VC98/Include/LMUSE.H"
+media = "VC98/INCLUDE/LMUSE.H"
+size = 3636
+sha256 = "025ddb0096a6e47732dacd45ab29f141b049f652f6b8fe5af4490d3953637c71"
+
+[[files]]
+path = "VC98/Include/LMUSEFLG.H"
+media = "VC98/INCLUDE/LMUSEFLG.H"
+size = 671
+sha256 = "61e80c0bf6ab5bace0e3c503b17367a652609720538fbbfc57ce4b5eeda2d0b8"
+
+[[files]]
+path = "VC98/Include/LMWKSTA.H"
+media = "VC98/INCLUDE/LMWKSTA.H"
+size = 16737
+sha256 = "e0f52a0f16b0f2def91bf2b2210fd58a9fb0ce06d64ea98e04f39933979fd556"
+
+[[files]]
+path = "VC98/Include/LOADPERF.H"
+media = "VC98/INCLUDE/LOADPERF.H"
+size = 1405
+sha256 = "9bf03bd30c17b835ce071c19f7fea0e92c6a4079ec02aa694b4cc2f952d9a284"
+
+[[files]]
+path = "VC98/Include/LOCALE"
+media = "VC98/INCLUDE/LOCALE"
+size = 6837
+sha256 = "bed043f51b17ffadc11d527a0b1de4f71852942cd9cef9805f955a880e0c0f29"
+
+[[files]]
+path = "VC98/Include/LOCALE.H"
+media = "VC98/INCLUDE/LOCALE.H"
+size = 3211
+sha256 = "85fcede8141fd1688b3438f497a19133437764eba05c7ab6fd3021fb97c7f23d"
+
+[[files]]
+path = "VC98/Include/LOCALITY.ODL"
+media = "VC98/INCLUDE/LOCALITY.ODL"
+size = 1804
+sha256 = "4adb2db17209e2ee7aea5445f0ab892bfe94485cc661cf852f98928ed969dbf3"
+
+[[files]]
+path = "VC98/Include/LSAPI.H"
+media = "VC98/INCLUDE/LSAPI.H"
+size = 11774
+sha256 = "fe25cd15619096ee2691be90827a0a6a7e782b07fedc1dfb031fcf412376d1a5"
+
+[[files]]
+path = "VC98/Include/LUA_C.H"
+media = "VC98/INCLUDE/LUA_C.H"
+size = 269
+sha256 = "1ec09bb039a4ff727b2b1db282e6c98ebe1345aa286c891bd916e9520cac0b34"
+
+[[files]]
+path = "VC98/Include/LZEXPAND.H"
+media = "VC98/INCLUDE/LZEXPAND.H"
+size = 1679
+sha256 = "a425be116f26a76708161a4ce687ab3cd3d4aa60efae9cb818f5498a60b9c452"
+
+[[files]]
+path = "VC98/Include/MAKE.INC"
+media = "VC98/INCLUDE/MAKE.INC"
+size = 10905
+sha256 = "260674ca9b16e4731326ccbb05f0fee9dabad476f96a59d65108a895be44982c"
+
+[[files]]
+path = "VC98/Include/MALLOC.H"
+media = "VC98/INCLUDE/MALLOC.H"
+size = 3741
+sha256 = "9222afdb1e2db5138489cf7aa8450104d93cef0aaf0e60dc6e662a1344fc6716"
+
+[[files]]
+path = "VC98/Include/MAP"
+media = "VC98/INCLUDE/MAP"
+size = 11488
+sha256 = "f2b4988ba3aaf9fdefcb328a4a56a24110d8e3c9a01e18da9774ae4a618e5dd7"
+
+[[files]]
+path = "VC98/Include/MAPI.H"
+media = "VC98/INCLUDE/MAPI.H"
+size = 11857
+sha256 = "d6f33a2165294f2c107f927aefc13aa6f513efef35d94f76088e96f77e314df5"
+
+[[files]]
+path = "VC98/Include/MAPICODE.H"
+media = "VC98/INCLUDE/MAPICODE.H"
+size = 10528
+sha256 = "25ae02ef56360267bda70779e86695879919b16655b969fd4adae9e00fd818ab"
+
+[[files]]
+path = "VC98/Include/MAPIDBG.H"
+media = "VC98/INCLUDE/MAPIDBG.H"
+size = 24876
+sha256 = "dce70699a3a4741190a0ef59a5f085b690ccb244f054eab0a16e0aafe07b6bb6"
+
+[[files]]
+path = "VC98/Include/MAPIDEFS.H"
+media = "VC98/INCLUDE/MAPIDEFS.H"
+size = 103616
+sha256 = "bb2832fd8eff1f1d709e5cd051307c4e8bf5069547e738cd825d7ab7edd04b7a"
+
+[[files]]
+path = "VC98/Include/MAPIFORM.H"
+media = "VC98/INCLUDE/MAPIFORM.H"
+size = 28081
+sha256 = "b1f7f2748a2bfc952dcf8473cd91e46f97892e23e7eccb2ece41b18d26cb4ea7"
+
+[[files]]
+path = "VC98/Include/MAPIGUID.H"
+media = "VC98/INCLUDE/MAPIGUID.H"
+size = 11650
+sha256 = "d7f37c13e868e2c723cdd3e21d8dac3969372a808794760e71b072e36f6b1049"
+
+[[files]]
+path = "VC98/Include/MAPIHOOK.H"
+media = "VC98/INCLUDE/MAPIHOOK.H"
+size = 2649
+sha256 = "546cb7d65852bf337cba9e7f2ea03d080d7487f3e0b02f86ba8e16b6e48e1cb7"
+
+[[files]]
+path = "VC98/Include/MAPINLS.H"
+media = "VC98/INCLUDE/MAPINLS.H"
+size = 6893
+sha256 = "3f2213b6085b92722b931915485e5eb13186e8237c56e18a0f1bad5a96219272"
+
+[[files]]
+path = "VC98/Include/MAPIOID.H"
+media = "VC98/INCLUDE/MAPIOID.H"
+size = 2759
+sha256 = "012bb89218b775bb98ed529717cbd5d22e03641428aee4eb72f38f20fe468452"
+
+[[files]]
+path = "VC98/Include/MAPISPI.H"
+media = "VC98/INCLUDE/MAPISPI.H"
+size = 47359
+sha256 = "9d51047132eedfa622e2380a23685f8e7ae3c84106233a55c9781e87a8521064"
+
+[[files]]
+path = "VC98/Include/MAPITAGS.H"
+media = "VC98/INCLUDE/MAPITAGS.H"
+size = 68440
+sha256 = "f32d56a993062bd4d0e757ddcef912a130d2256b0375cab6fe243bc3640d1527"
+
+[[files]]
+path = "VC98/Include/MAPIUTIL.H"
+media = "VC98/INCLUDE/MAPIUTIL.H"
+size = 30573
+sha256 = "2d4eb2432bd8ce11b6633c293d85e72287acb966ffedeb9f8286cd0f0b49ecf7"
+
+[[files]]
+path = "VC98/Include/MAPIVAL.H"
+media = "VC98/INCLUDE/MAPIVAL.H"
+size = 90055
+sha256 = "268af0f1a3eabd58aff0c708a1c027f4b190e4659be3c3411cbc78e6ae0857ae"
+
+[[files]]
+path = "VC98/Include/MAPIVB.BAS"
+media = "VC98/INCLUDE/MAPIVB.BAS"
+size = 10479
+sha256 = "11150c20c572af7fdf8aa937bc7a1fc73a01a1067ac6e86d70fce7eaea27d22f"
+
+[[files]]
+path = "VC98/Include/MAPIWIN.H"
+media = "VC98/INCLUDE/MAPIWIN.H"
+size = 15665
+sha256 = "5d057090d3e2aebe27e3ba05d8088bc277ac2411e9e1f1c38375a4f7ff203968"
+
+[[files]]
+path = "VC98/Include/MAPIWZ.H"
+media = "VC98/INCLUDE/MAPIWZ.H"
+size = 1977
+sha256 = "d60bf962f725a8ccf3405bbd2c67789791530d0c7957a85a878f0cde04963c46"
+
+[[files]]
+path = "VC98/Include/MAPIX.H"
+media = "VC98/INCLUDE/MAPIX.H"
+size = 28494
+sha256 = "52c41c8310f920b17665fc38aa907440a82b48d232e0028b9125facb60c44b19"
+
+[[files]]
+path = "VC98/Include/MATH.H"
+media = "VC98/INCLUDE/MATH.H"
+size = 21570
+sha256 = "0b65bf8d09c443d32b33cfb662896fd2d48bdcd6436725a691102637bb9116a7"
+
+[[files]]
+path = "VC98/Include/MBCTYPE.H"
+media = "VC98/INCLUDE/MBCTYPE.H"
+size = 4115
+sha256 = "5e832d8a2c183519cf91d2ed07438c28a899bce108239badace7f110c914e0b9"
+
+[[files]]
+path = "VC98/Include/MBLOGON.H"
+media = "VC98/INCLUDE/MBLOGON.H"
+size = 1355
+sha256 = "dfb029b401327314a98ccb9523f9c0bd32f1a61558b8587f359de27496029547"
+
+[[files]]
+path = "VC98/Include/MBSTRING.H"
+media = "VC98/INCLUDE/MBSTRING.H"
+size = 7371
+sha256 = "bb6f6c2c37dc76bdc82c7adce7f1b2d110bfb27482589d57453871c12c11aa92"
+
+[[files]]
+path = "VC98/Include/MBXDATA.H"
+media = "VC98/INCLUDE/MBXDATA.H"
+size = 1268
+sha256 = "ca1165d8ef8e56f0fd0686fbe1d87f36d046e872fced8bfba76910884087da29"
+
+[[files]]
+path = "VC98/Include/MCIAVI.H"
+media = "VC98/INCLUDE/MCIAVI.H"
+size = 2989
+sha256 = "d8a88860b199bcac47a3354c5e01e4e0fcc77aee26edcaeeede6d289e61cd6c3"
+
+[[files]]
+path = "VC98/Include/MCX.H"
+media = "VC98/INCLUDE/MCX.H"
+size = 3912
+sha256 = "5281aae5285093885e33502f3f42092208d5c9c8b32146f1e193cdbfc46b0866"
+
+[[files]]
+path = "VC98/Include/MDCOMMSG.H"
+media = "VC98/INCLUDE/MDCOMMSG.H"
+size = 1414
+sha256 = "84a32ca22daee2f7e4f459b0a2b614f558ca1436ad2923223426dd5e34035250"
+
+[[files]]
+path = "VC98/Include/MDDEFW.H"
+media = "VC98/INCLUDE/MDDEFW.H"
+size = 25657
+sha256 = "31dd1185814b1f524f1fbda9881fb3233abf9896124fa4c82a2384f4c5e52544"
+
+[[files]]
+path = "VC98/Include/MDMSG.H"
+media = "VC98/INCLUDE/MDMSG.H"
+size = 3994
+sha256 = "e1dd61418d7ecbc1d6edcfc6d25002cdcab59469a0533ee695689e0ed06abc9c"
+
+[[files]]
+path = "VC98/Include/MDSI.H"
+media = "VC98/INCLUDE/MDSI.H"
+size = 10968
+sha256 = "40af0a33bf0730e64b58047789e2fd55b6a66aa0ed6a759f012488b3b1d9d15e"
+
+[[files]]
+path = "VC98/Include/MDSIMSGS.H"
+media = "VC98/INCLUDE/MDSIMSGS.H"
+size = 7060
+sha256 = "b149745d8b48780d4bb3baec293355de466b94f2950c918760f288baaa7f2803"
+
+[[files]]
+path = "VC98/Include/MEMORY"
+media = "VC98/INCLUDE/MEMORY"
+size = 5469
+sha256 = "4c7cf0bdb2f5892032314c683ade72ae5359c7f0ec82268250bbc7692976bcda"
+
+[[files]]
+path = "VC98/Include/MEMORY.H"
+media = "VC98/INCLUDE/MEMORY.H"
+size = 2132
+sha256 = "fe6236401c0612e9a03ae23d4d7749a29a24bf7b29f1cbff21e4ca21a3db842f"
+
+[[files]]
+path = "VC98/Include/MGMTAPI.H"
+media = "VC98/INCLUDE/MGMTAPI.H"
+size = 4833
+sha256 = "621f074dee606bc6e2e446d1a1feee247c78eb9f8b6409093401c9e085cf4770"
+
+[[files]]
+path = "VC98/Include/MIDLES.H"
+media = "VC98/INCLUDE/MIDLES.H"
+size = 5958
+sha256 = "85fc757fc9b33f0468b5cb13a2bdaaab74703f7563d01e4718f3ee9f5c2874ed"
+
+[[files]]
+path = "VC98/Include/MIMEINFO.H"
+media = "VC98/INCLUDE/MIMEINFO.H"
+size = 5675
+sha256 = "d75f7755c3973a1ba9624cf6a83761725fdaea03104d61cf6b1bd1e802b24c1a"
+
+[[files]]
+path = "VC98/Include/MIMEINFO.IDL"
+media = "VC98/INCLUDE/MIMEINFO.IDL"
+size = 1668
+sha256 = "0da64a5328017f15e5c06353bb86000bd4b61d997ae333e969bde772813ff006"
+
+[[files]]
+path = "VC98/Include/MINMAX.H"
+media = "VC98/INCLUDE/MINMAX.H"
+size = 467
+sha256 = "812d478fce8f4a8af16cdf2323e4890e0c0c3bce80a53d14f4b346d97fb1cc67"
+
+[[files]]
+path = "VC98/Include/MLANG.H"
+media = "VC98/INCLUDE/MLANG.H"
+size = 118745
+sha256 = "fcf34f87d363c9763a27876c4b92470f115e6ebfc372ef0cd7fb2ee6fe2d6166"
+
+[[files]]
+path = "VC98/Include/MLANG.IDL"
+media = "VC98/INCLUDE/MLANG.IDL"
+size = 21423
+sha256 = "a46ec8f296ed3f59b7aab81ce693b2c0e556f2a7cc9e2a35b7304a32b2d81dac"
+
+[[files]]
+path = "VC98/Include/MMC.H"
+media = "VC98/INCLUDE/MMC.H"
+size = 148128
+sha256 = "672c2f1a2b3e72b06c410868976c8f9f1649cfb7d90ab6cc527199c6ca2e1c5f"
+
+[[files]]
+path = "VC98/Include/MMC.IDL"
+media = "VC98/INCLUDE/MMC.IDL"
+size = 53101
+sha256 = "96f9595ba155a8e88cc7e7546814fc522691ac715bf0958752447675249c3ef3"
+
+[[files]]
+path = "VC98/Include/MMREG.H"
+media = "VC98/INCLUDE/MMREG.H"
+size = 107857
+sha256 = "d8369f302b4cec51e45e427f0170079f3f54626d90dcf4bdb365733e0e34231c"
+
+[[files]]
+path = "VC98/Include/MMSTREAM.H"
+media = "VC98/INCLUDE/MMSTREAM.H"
+size = 27493
+sha256 = "c5adf2bfce40542b834de6631b26ddbb80d41ac337ea784534619c558eb8e396"
+
+[[files]]
+path = "VC98/Include/MMSTREAM.IDL"
+media = "VC98/INCLUDE/MMSTREAM.IDL"
+size = 5009
+sha256 = "6f6c1855005a891715044fe64797d4f1afd65b91b4b05b79083f5df38928853b"
+
+[[files]]
+path = "VC98/Include/MMSYSTEM.H"
+media = "VC98/INCLUDE/MMSYSTEM.H"
+size = 154494
+sha256 = "79489afb9f16e48cae81b3e1073b8c26b263dffbf5e98604d001bfdb51cbd26e"
+
+[[files]]
+path = "VC98/Include/MONIKER.H"
+media = "VC98/INCLUDE/MONIKER.H"
+size = 435
+sha256 = "e6022e23e379a3ffd392b9d577a7d8e94129904eee36a4b710571788bce2f233"
+
+[[files]]
+path = "VC98/Include/MONITOR.H"
+media = "VC98/INCLUDE/MONITOR.H"
+size = 8571
+sha256 = "24017e349bc909317037b5afb800a03150157244389025828f68b20cc23f9ea6"
+
+[[files]]
+path = "VC98/Include/MONSHARE.H"
+media = "VC98/INCLUDE/MONSHARE.H"
+size = 3438
+sha256 = "b02177e8ad25dd980704bc71c8c1091f2b47d6708c3bbb4d3f8472666f3783fa"
+
+[[files]]
+path = "VC98/Include/MPCONFIG.H"
+media = "VC98/INCLUDE/MPCONFIG.H"
+size = 5288
+sha256 = "ec4e18ce231a8a03e62625abd699f81ba9e81f1ee55eeffd6c9268c58dc0bbff"
+
+[[files]]
+path = "VC98/Include/MPEGTYPE.H"
+media = "VC98/INCLUDE/MPEGTYPE.H"
+size = 4070
+sha256 = "fa5e5236d6951982120b82fb8eb5569cf9ebced8102b54b7c1324b782d8c2422"
+
+[[files]]
+path = "VC98/Include/MPRAPI.H"
+media = "VC98/INCLUDE/MPRAPI.H"
+size = 34911
+sha256 = "48e562c60f1afe03afa0284778ea1b9f96a2c718b515c57c741ebce7b94676aa"
+
+[[files]]
+path = "VC98/Include/MPRERROR.H"
+media = "VC98/INCLUDE/MPRERROR.H"
+size = 6539
+sha256 = "18155c75e9e33a445d4e6d6ef15fb06691628f22a204cced22c7490bc7f836a5"
+
+[[files]]
+path = "VC98/Include/MPRUI.H"
+media = "VC98/INCLUDE/MPRUI.H"
+size = 5197
+sha256 = "d832095ea99133b30bd029d332039477b45f502540d2d78e7d4597cd2a7620b7"
+
+[[files]]
+path = "VC98/Include/MQ.H"
+media = "VC98/INCLUDE/MQ.H"
+size = 44255
+sha256 = "49f95ab26c437d60cd07007540ac576a5cb712f16fd377b93523edf2a55b6d85"
+
+[[files]]
+path = "VC98/Include/MQOAI.H"
+media = "VC98/INCLUDE/MQOAI.H"
+size = 32500
+sha256 = "f73c78a51181c56387f62815e894d649d5fe98d05a2ae207228ce52f0f93d4fa"
+
+[[files]]
+path = "VC98/Include/MSACM.H"
+media = "VC98/INCLUDE/MSACM.H"
+size = 58508
+sha256 = "618f3739acb35392f685c8f3da0861999753310dde118d2b5b0f5f5e5c0e7077"
+
+[[files]]
+path = "VC98/Include/MSACMDLG.DLG"
+media = "VC98/INCLUDE/MSACMDLG.DLG"
+size = 2902
+sha256 = "b66b5820f57e8c2ce9dd9d80e9aaf31bedd56f816b4adccc5c8bc3bd3b342ffd"
+
+[[files]]
+path = "VC98/Include/MSACMDLG.H"
+media = "VC98/INCLUDE/MSACMDLG.H"
+size = 1029
+sha256 = "043ce4d92924e21f0975a0ee4b08230b6017a80a8cca1cbca20b41b50a46c1b7"
+
+[[files]]
+path = "VC98/Include/MSADO15.IDL"
+media = "VC98/INCLUDE/MSADO15.IDL"
+size = 52461
+sha256 = "bb5b0f8c32f67d533c5c895cdaa860dd1541f1f758f0bf62f59e9c6334df3ad0"
+
+[[files]]
+path = "VC98/Include/MSCLUS.H"
+media = "VC98/INCLUDE/MSCLUS.H"
+size = 268474
+sha256 = "c73a3e5d80a4c1d37dcc478d1833be3b2ac463e3e129465bf20777604f26e3df"
+
+[[files]]
+path = "VC98/Include/MSCLUS.IDL"
+media = "VC98/INCLUDE/MSCLUS.IDL"
+size = 28373
+sha256 = "9a0020cfe64850f432a51068bed1068239d0029d5e6ff1c3fe62cb053664a213"
+
+[[files]]
+path = "VC98/Include/MSCLUS.TLB"
+media = "VC98/INCLUDE/MSCLUS.TLB"
+size = 21092
+sha256 = "81cc314121894b7c1a941ff188a82e23f871538a21652d3efdb9936ab50c77bf"
+
+[[files]]
+path = "VC98/Include/MSCONF.H"
+media = "VC98/INCLUDE/MSCONF.H"
+size = 13545
+sha256 = "5c0169b871392a5a612527dbc66cbcc866a030b822a07d55f009614fc92ef8ae"
+
+[[files]]
+path = "VC98/Include/MSCPYDIS.H"
+media = "VC98/INCLUDE/MSCPYDIS.H"
+size = 1068
+sha256 = "e1634fb7deb36e8f05c291224739cb0efd20aaa932a5abf83594c32c617ff9aa"
+
+[[files]]
+path = "VC98/Include/MSDADC.H"
+media = "VC98/INCLUDE/MSDADC.H"
+size = 11711
+sha256 = "178936e606baf4251b4e89357e55c83dd93d2ba8b2f291867a0c8c7eaea58c90"
+
+[[files]]
+path = "VC98/Include/MSDAGUID.H"
+media = "VC98/INCLUDE/MSDAGUID.H"
+size = 1451
+sha256 = "1adb44a2c6eeade5678d7b1ad89a854a9141b52489b1a2c70f8fbc9f71f36724"
+
+[[files]]
+path = "VC98/Include/MSDAORA.H"
+media = "VC98/INCLUDE/MSDAORA.H"
+size = 1280
+sha256 = "ff9b364331ac10760c0776e35800c3d15fe3fb5a933deacfdc8227cc14616631"
+
+[[files]]
+path = "VC98/Include/MSDAOSP.H"
+media = "VC98/INCLUDE/MSDAOSP.H"
+size = 5797
+sha256 = "e9c88acc2cb6d92f81f16d77b49fdfb57684345431a3eddd4884b9be534607ea"
+
+[[files]]
+path = "VC98/Include/MSDASC.H"
+media = "VC98/INCLUDE/MSDASC.H"
+size = 30052
+sha256 = "4f8ab4330fe50b1691b12e0dbaade797fd1757fc2297e7ed547bf57c661fe1fb"
+
+[[files]]
+path = "VC98/Include/MSDASQL.H"
+media = "VC98/INCLUDE/MSDASQL.H"
+size = 17975
+sha256 = "37a715da3e48def0650ed6ba13b1ef66e7ec001c625e13c8736685c748b67a73"
+
+[[files]]
+path = "VC98/Include/MSDATSRC.H"
+media = "VC98/INCLUDE/MSDATSRC.H"
+size = 12676
+sha256 = "a9c503d4658c3bbc78ea10a33a15f68f59cceaaf6aa2557c72e62c317b1a21c1"
+
+[[files]]
+path = "VC98/Include/MSDETECT.H"
+media = "VC98/INCLUDE/MSDETECT.H"
+size = 5323
+sha256 = "95b66d67cb1ad5d42fb1858c63d7352a7e1a57d59a0cb964b3a8f94c318d71b4"
+
+[[files]]
+path = "VC98/Include/MSFS.H"
+media = "VC98/INCLUDE/MSFS.H"
+size = 16930
+sha256 = "f436928ca9a56ec6c1ecc442de19f3c8ecbb34a0e3cab3934104c1b262d324f7"
+
+[[files]]
+path = "VC98/Include/MSGEMIT.H"
+media = "VC98/INCLUDE/MSGEMIT.H"
+size = 17860
+sha256 = "39e13c9a3318273d7d1af0ebf8854cc1c28da5a58d9012d1b4cd85f0a1f90cd4"
+
+[[files]]
+path = "VC98/Include/MSGFILTR.H"
+media = "VC98/INCLUDE/MSGFILTR.H"
+size = 2059
+sha256 = "9857ea6af993c7ee48f8fba2c7e82a32d6f9a94ab74b4e1176b8507571824644"
+
+[[files]]
+path = "VC98/Include/MSHTMCID.H"
+media = "VC98/INCLUDE/MSHTMCID.H"
+size = 12586
+sha256 = "86b0e43f4f4430155fb3a36cb68404350d2fa8a6ceda7ea65b4b421e671a44ed"
+
+[[files]]
+path = "VC98/Include/MSHTMDID.H"
+media = "VC98/INCLUDE/MSHTMDID.H"
+size = 131448
+sha256 = "e89114e35dc8f51835c680d54231b71a453ecedb8b76aa50ce10435677df395d"
+
+[[files]]
+path = "VC98/Include/MSHTMHST.H"
+media = "VC98/INCLUDE/MSHTMHST.H"
+size = 34024
+sha256 = "d0184a5b09b87f799b74edb817ac9e61b82bcba0581bd0c1e75f7b7e0f63e200"
+
+[[files]]
+path = "VC98/Include/MSHTMHST.IDL"
+media = "VC98/INCLUDE/MSHTMHST.IDL"
+size = 8234
+sha256 = "1d78eef2671b0f4910fe19ce3ad20efa24ad909afd4071f16ae1bb822276bbac"
+
+[[files]]
+path = "VC98/Include/MSHTML.H"
+media = "VC98/INCLUDE/MSHTML.H"
+size = 2169843
+sha256 = "91bc11b023da94d866fe6e2dbf0257f1bc2410d5df4aa2174faf6dcb08c87540"
+
+[[files]]
+path = "VC98/Include/MSHTML.IDL"
+media = "VC98/INCLUDE/MSHTML.IDL"
+size = 886630
+sha256 = "286b7ea6a7ed8769ebe81a326b530504a6b952db781e6bc93b2aa5a74ebf8824"
+
+[[files]]
+path = "VC98/Include/MSI.H"
+media = "VC98/INCLUDE/MSI.H"
+size = 36718
+sha256 = "c6e066662fc4dc68a2aaf254988c76074479c8ed539fa1f32e78ae9d3dccd45b"
+
+[[files]]
+path = "VC98/Include/MSIQUERY.H"
+media = "VC98/INCLUDE/MSIQUERY.H"
+size = 42014
+sha256 = "b24ade37379b8a744056aebf652fe957076f24cf94050d0aed36ca12231a1cd7"
+
+[[files]]
+path = "VC98/Include/MSITOOL.MAK"
+media = "VC98/INCLUDE/MSITOOL.MAK"
+size = 11984
+sha256 = "16ad29da70a8f6677b82be733549db50313d21da1c9470c2940b78d403a8b4be"
+
+[[files]]
+path = "VC98/Include/MSPAB.H"
+media = "VC98/INCLUDE/MSPAB.H"
+size = 2143
+sha256 = "2b92cfdd4354ef2061673d477c5f591653ddb70afd55b14b513b5d202fc78805"
+
+[[files]]
+path = "VC98/Include/MSPST.H"
+media = "VC98/INCLUDE/MSPST.H"
+size = 4977
+sha256 = "1a91b0e4d95acb4dbabadb21b84806606c8d83ea668b84378da2e74bad57e6f0"
+
+[[files]]
+path = "VC98/Include/MSREGDB.H"
+media = "VC98/INCLUDE/MSREGDB.H"
+size = 1928
+sha256 = "6d60e429f607b6fef599a3fa2571cc07c9f17ad498b895fb04c9f2cbe1a65332"
+
+[[files]]
+path = "VC98/Include/MSSHARED.H"
+media = "VC98/INCLUDE/MSSHARED.H"
+size = 727
+sha256 = "e31152ceb130e196b97f65ec361deac4fb38d720e45381de10072bccb560a7a2"
+
+[[files]]
+path = "VC98/Include/MSSIP.H"
+media = "VC98/INCLUDE/MSSIP.H"
+size = 19853
+sha256 = "7349b04bddea08b1585bd8a2a06fd00a0c666eaa65d24b0d6e1643c52a7a5553"
+
+[[files]]
+path = "VC98/Include/MSSTKPPG.H"
+media = "VC98/INCLUDE/MSSTKPPG.H"
+size = 1191
+sha256 = "bfb1b7fdcd3c5164e843a1c43aba19f3004f8b1bd5a73a4aeff5376397dbc4dc"
+
+[[files]]
+path = "VC98/Include/MSTASK.H"
+media = "VC98/INCLUDE/MSTASK.H"
+size = 74531
+sha256 = "4c24b428ed819510377009ece1c714c329974dcc9c8eb47fabc8d960db0242a5"
+
+[[files]]
+path = "VC98/Include/MSTASK.IDL"
+media = "VC98/INCLUDE/MSTASK.IDL"
+size = 16662
+sha256 = "d64a1e21437c0bae15a065e081b3eae2566640aadea92c4f41dba32cdc182f63"
+
+[[files]]
+path = "VC98/Include/MSTERR.H"
+media = "VC98/INCLUDE/MSTERR.H"
+size = 5543
+sha256 = "76cadfb5a55e701e9685571dc1d987cbf12b8d7be1bfc6c970aed0dd7a4f13c1"
+
+[[files]]
+path = "VC98/Include/MSTV.H"
+media = "VC98/INCLUDE/MSTV.H"
+size = 3618
+sha256 = "763f5e4655bc1d005aae090c0eac5ef3cfe00b632c4b5c80003f2d466b05e27e"
+
+[[files]]
+path = "VC98/Include/MSWSOCK.H"
+media = "VC98/INCLUDE/MSWSOCK.H"
+size = 4189
+sha256 = "77ef87f3221f3f15c11273fe40c2da73f4aa48f9c8f9f661c6cb84c0b9cef828"
+
+[[files]]
+path = "VC98/Include/MSXML.H"
+media = "VC98/INCLUDE/MSXML.H"
+size = 46575
+sha256 = "96fc665d21b1cea29657bf79e35455890a6a6c65135e0c0812f310953603c592"
+
+[[files]]
+path = "VC98/Include/MSXML.IDL"
+media = "VC98/INCLUDE/MSXML.IDL"
+size = 5851
+sha256 = "6a48b8ddfb9e1e0f731c584a260f7218d15aab8e9ecbb96962790c4656994e48"
+
+[[files]]
+path = "VC98/Include/MSXMLDID.H"
+media = "VC98/INCLUDE/MSXMLDID.H"
+size = 2726
+sha256 = "f5df22b70177a100ae2e95d4f363b919508d1e948e8762e48c8dddd60a5206e7"
+
+[[files]]
+path = "VC98/Include/MTSEVENTS.H"
+media = "VC98/INCLUDE/MTSEVNTS.H"
+size = 30082
+sha256 = "88abd309665c4db00a8d23a97d451ae0b1f329959045d0737df8dad2bbdd2d9f"
+
+[[files]]
+path = "VC98/Include/MTSEVENTS_I.C"
+media = "VC98/INCLUDE/MTSEVT_I.C"
+size = 1612
+sha256 = "dafcf6866059ff1ad00b0a629cf505319d7b5211ebc755ce48d98b85a5acf590"
+
+[[files]]
+path = "VC98/Include/MTSGRP.H"
+media = "VC98/INCLUDE/MTSGRP.H"
+size = 7622
+sha256 = "b41b86c191034a2f02c835866d75702e3a30aa8d126d8b37d83de9a43e2ebedb"
+
+[[files]]
+path = "VC98/Include/MTSGRP_I.C"
+media = "VC98/INCLUDE/MTSGRP_I.C"
+size = 1069
+sha256 = "4c00ff19ff5f112191e9c2383c4540a4b4c5aff81be5bd0c59a260a3431bfe91"
+
+[[files]]
+path = "VC98/Include/MTX.H"
+media = "VC98/INCLUDE/MTX.H"
+size = 32092
+sha256 = "3e612fc82c3c1dfb0c386320514eebed220f69771766eb4ed3c6abf2c5d47e97"
+
+[[files]]
+path = "VC98/Include/MTXADMIN.H"
+media = "VC98/INCLUDE/MTXADMIN.H"
+size = 74685
+sha256 = "16cebda183f0e4419fc75721be4d8676e340c5185c8bd06f7ae1ce5a0633ef99"
+
+[[files]]
+path = "VC98/Include/MTXADMIN_I.C"
+media = "VC98/INCLUDE/MTXADM_I.C"
+size = 2390
+sha256 = "6116ecda20bb612b1391f789cdb45f86d882e45e2482970b9e73f4110600fa0d"
+
+[[files]]
+path = "VC98/Include/MTXATTR.H"
+media = "VC98/INCLUDE/MTXATTR.H"
+size = 1527
+sha256 = "37193414c62658591d3b2769fb67f89db881f64cc1f15fc68c8b9a56c88e4e82"
+
+[[files]]
+path = "VC98/Include/MTXDM.H"
+media = "VC98/INCLUDE/MTXDM.H"
+size = 23559
+sha256 = "a8f553c67c845109a66f4ef4091ae5ab0f2e58d7e24ed77b78d17e7c8dece82a"
+
+[[files]]
+path = "VC98/Include/MTXDM_I.C"
+media = "VC98/INCLUDE/MTXDM_I.C"
+size = 1080
+sha256 = "7d0fe01a912668dea8db010c9fd7cbb9524fbf15c0598ba0b463db0bc56016f5"
+
+[[files]]
+path = "VC98/Include/MTXSPM.H"
+media = "VC98/INCLUDE/MTXSPM.H"
+size = 27546
+sha256 = "36b42b12b59210a5a3c2f450a379f9ba2b98dd12ab1d68f1b8a85295113e4965"
+
+[[files]]
+path = "VC98/Include/MULTIMON.H"
+media = "VC98/INCLUDE/MULTIMON.H"
+size = 10600
+sha256 = "85f0c8a3db4a74c6b99ba516d17b940911974df7ac103398127b77875d939fc0"
+
+[[files]]
+path = "VC98/Include/MULTINFO.H"
+media = "VC98/INCLUDE/MULTINFO.H"
+size = 7255
+sha256 = "9c5d632184dac390e5e1b8daecbd20759717fd7609062cdd0b7ddbc9ebfc9473"
+
+[[files]]
+path = "VC98/Include/NAL.H"
+media = "VC98/INCLUDE/NAL.H"
+size = 4365
+sha256 = "ae65c8519bc914ff4bb8528829e75ace9b2bdd9d6c578ac945c3b40c0f7e743e"
+
+[[files]]
+path = "VC98/Include/NALTYPES.H"
+media = "VC98/INCLUDE/NALTYPES.H"
+size = 37886
+sha256 = "7635c564d68de54fca0dbdecced644367714683f40431209533d8f3c0f8dfb30"
+
+[[files]]
+path = "VC98/Include/NAMESPS.ODL"
+media = "VC98/INCLUDE/NAMESPS.ODL"
+size = 451
+sha256 = "b6944bc6a680e771a3181acbd349ecf75243955c880b69034ebbdcabb0424208"
+
+[[files]]
+path = "VC98/Include/NATIVCOM.H"
+media = "VC98/INCLUDE/NATIVCOM.H"
+size = 4048
+sha256 = "20c939f21f29eaac77e3ee88c6a53bbe6d8680ed19c498f772ec85f7d1a57205"
+
+[[files]]
+path = "VC98/Include/NATIVE.H"
+media = "VC98/INCLUDE/NATIVE.H"
+size = 23815
+sha256 = "3882dfb8df2689b9286e5c65d0cfce3c5a879bc4ed0e3bf75ca4a0ce1f354b86"
+
+[[files]]
+path = "VC98/Include/NB30.H"
+media = "VC98/INCLUDE/NB30.H"
+size = 12688
+sha256 = "ea47c65efdd9a6900b853870845b291143bf1d00bd790ed6ef639b4640a82d42"
+
+[[files]]
+path = "VC98/Include/NDDEAPI.H"
+media = "VC98/INCLUDE/NDDEAPI.H"
+size = 14642
+sha256 = "398d1ae4c51624569440ff8271946b0fdb2e2d568687c7c59699e8c2a201935c"
+
+[[files]]
+path = "VC98/Include/NDDESEC.H"
+media = "VC98/INCLUDE/NDDESEC.H"
+size = 3143
+sha256 = "4d12f6f51b7018ff8531f00c45e3bc99396af28b12b9a1e63254c95a7250b984"
+
+[[files]]
+path = "VC98/Include/NETERR.H"
+media = "VC98/INCLUDE/NETERR.H"
+size = 1981
+sha256 = "564bff7008aa16cfbda0d7bb3202b1e211249f95d35d11a3dec91bf1e26050f3"
+
+[[files]]
+path = "VC98/Include/NETWORK.H"
+media = "VC98/INCLUDE/NETWORK.H"
+size = 2359
+sha256 = "072bfb6121575bce81f08b8fcd7600050d77e016066a7c0059d98ccfe0f66b38"
+
+[[files]]
+path = "VC98/Include/NEW"
+media = "VC98/INCLUDE/NEW"
+size = 1389
+sha256 = "5fd5c661747e827d5559a5edcae561bf49fdc23da59e42f715dbccda8e473c64"
+
+[[files]]
+path = "VC98/Include/NEW.H"
+media = "VC98/INCLUDE/NEW.H"
+size = 2276
+sha256 = "1ab4392d48a943059dad0cc9e7af6d90a07c05c24aaa34701a4373b3de65bb15"
+
+[[files]]
+path = "VC98/Include/NEWPST.H"
+media = "VC98/INCLUDE/NEWPST.H"
+size = 3016
+sha256 = "eb445d7b2443a378da7c963c3cc9f0ef7e1fc304df4c09aba352395da827e4aa"
+
+[[files]]
+path = "VC98/Include/NSPAPI.H"
+media = "VC98/INCLUDE/NSPAPI.H"
+size = 18995
+sha256 = "78c786907a1829b8b9d12472a2c00d764c44f788d55e564f291f7051994cff97"
+
+[[files]]
+path = "VC98/Include/NTLMSP.H"
+media = "VC98/INCLUDE/NTLMSP.H"
+size = 9562
+sha256 = "722050fbe27b9bad2712cbd7cdb4ec1f470b02f62e6c0554c8d2ade4aef29d98"
+
+[[files]]
+path = "VC98/Include/NTMSAPI.H"
+media = "VC98/INCLUDE/NTMSAPI.H"
+size = 34313
+sha256 = "1e672964f73d58338d5ed427ebd47f45038cd18aa045fe750d899dca7bf05f2b"
+
+[[files]]
+path = "VC98/Include/NTMSMLI.H"
+media = "VC98/INCLUDE/NTMSMLI.H"
+size = 852
+sha256 = "7c5ada26397b2d02e879aebe203f4e68d3929319956f8b38802a1aceaa1ef87c"
+
+[[files]]
+path = "VC98/Include/NTQUERY.H"
+media = "VC98/INCLUDE/NTQUERY.H"
+size = 8940
+sha256 = "58ae229814ce2fb4911977825936b60419f0e64b5ef88953f09af638934aa7db"
+
+[[files]]
+path = "VC98/Include/NTSDEXTS.H"
+media = "VC98/INCLUDE/NTSDEXTS.H"
+size = 1499
+sha256 = "e7234ef45a5ee5b32ef93c6011a1ad7a20f384d7f8ac71662283b2c143f120f4"
+
+[[files]]
+path = "VC98/Include/NTSECAPI.H"
+media = "VC98/INCLUDE/NTSECAPI.H"
+size = 44999
+sha256 = "2a2aebd6d1721273c07f0ef510ca7bb05c9be9c30a0995f663737c25f816271f"
+
+[[files]]
+path = "VC98/Include/NTVERP.H"
+media = "VC98/INCLUDE/NTVERP.H"
+size = 3727
+sha256 = "48f020e9cd275d5b451d0df3277960b010fe8303af34deade7391b3eecfe4f46"
+
+[[files]]
+path = "VC98/Include/NTWIN32.MAK"
+media = "VC98/INCLUDE/NTWIN32.MAK"
+size = 26
+sha256 = "755a060653d2ba2775384bad070ab25840517555132a76b4fa838fc1ffa6a518"
+
+[[files]]
+path = "VC98/Include/NUMERIC"
+media = "VC98/INCLUDE/NUMERIC"
+size = 3782
+sha256 = "45661fb0be90eb9a989c9c28021788b9c865525c27dc8feb65687ba30ce14d44"
+
+[[files]]
+path = "VC98/Include/OAIDL.H"
+media = "VC98/INCLUDE/OAIDL.H"
+size = 224051
+sha256 = "a5b633e4a043e66ad55b971fccfa37a82d33f1056391f4c46a01fbb7f3f49114"
+
+[[files]]
+path = "VC98/Include/OAIDL.IDL"
+media = "VC98/INCLUDE/OAIDL.IDL"
+size = 57909
+sha256 = "00356d64a34491a5c5b14053fb5e3e5c9745dce5258f82aca21e94bb4708e8f1"
+
+[[files]]
+path = "VC98/Include/OBJBASE.H"
+media = "VC98/INCLUDE/OBJBASE.H"
+size = 32184
+sha256 = "a6dd2c73efbeacd21c3f4e5f5fac5bb40f56ded3c41e63dd1eb32b621eb388ba"
+
+[[files]]
+path = "VC98/Include/OBJECTTY.H"
+media = "VC98/INCLUDE/OBJECTTY.H"
+size = 12692
+sha256 = "c57e3c561d6eaf3d06d54e20c6ca224688a1f2e8bd8d04ee3295090b206cee34"
+
+[[files]]
+path = "VC98/Include/OBJERROR.H"
+media = "VC98/INCLUDE/OBJERROR.H"
+size = 301
+sha256 = "5c0b8928919edf6bb0c4ba954286b51a76501adeef3bd488fc3cd64892a59fbf"
+
+[[files]]
+path = "VC98/Include/OBJIDL.H"
+media = "VC98/INCLUDE/OBJIDL.H"
+size = 434757
+sha256 = "b052c6faa20b3c999da75ac3a0685a50fc417c8e5d55b71e29ccf8adc78db9c9"
+
+[[files]]
+path = "VC98/Include/OBJIDL.IDL"
+media = "VC98/INCLUDE/OBJIDL.IDL"
+size = 92598
+sha256 = "76b552d582a42860d63a647891b8d2b560cbc0a2db44ec0f809b43def6455804"
+
+[[files]]
+path = "VC98/Include/ObjModel/ADDAUTO.H"
+media = "VC98/INCLUDE/OBJMODEL/ADDAUTO.H"
+size = 1133
+sha256 = "0dce30042b7823b987c92f3e2ccc271f85bf46e05ea8ce3d019082961cfbacd5"
+
+[[files]]
+path = "VC98/Include/ObjModel/ADDGUID.H"
+media = "VC98/INCLUDE/OBJMODEL/ADDGUID.H"
+size = 1042
+sha256 = "79dd25a7f8ef7d12b6fe503d3c5bf07182d7080bef307fa0228b6234393815fc"
+
+[[files]]
+path = "VC98/Include/ObjModel/APPAUTO.H"
+media = "VC98/INCLUDE/OBJMODEL/APPAUTO.H"
+size = 20157
+sha256 = "0f03c5ae1ad0cde9bba6f90e5c4d12f8e8297a6d6c6e455015dfb3a35431445d"
+
+[[files]]
+path = "VC98/Include/ObjModel/APPDEFS.H"
+media = "VC98/INCLUDE/OBJMODEL/APPDEFS.H"
+size = 4517
+sha256 = "c6643628e4992012f0b198f911a97dde1768e8af941b641a53d73e256188e38e"
+
+[[files]]
+path = "VC98/Include/ObjModel/APPGUID.H"
+media = "VC98/INCLUDE/OBJMODEL/APPGUID.H"
+size = 3625
+sha256 = "d1c595e2c21152cf4300f063d0e1a5eb3c60da760059e75a8c221c9e093484ce"
+
+[[files]]
+path = "VC98/Include/ObjModel/BLDAUTO.H"
+media = "VC98/INCLUDE/OBJMODEL/BLDAUTO.H"
+size = 6641
+sha256 = "8e896ccb7d07dfeec9e2e3a7e2ea8625ff1c9e2db15f982b8f9552f029380298"
+
+[[files]]
+path = "VC98/Include/ObjModel/BLDDEFS.H"
+media = "VC98/INCLUDE/OBJMODEL/BLDDEFS.H"
+size = 2166
+sha256 = "a0107086dab21dc5a19d9e35bf280fa4ef855257729dca2cfdebcb4d41a71002"
+
+[[files]]
+path = "VC98/Include/ObjModel/BLDGUID.H"
+media = "VC98/INCLUDE/OBJMODEL/BLDGUID.H"
+size = 1891
+sha256 = "0f01ab99d296fa299c7056e7ee931a1061b6e61328b80e967e99cec473bc26ef"
+
+[[files]]
+path = "VC98/Include/ObjModel/DBGAUTO.H"
+media = "VC98/INCLUDE/OBJMODEL/DBGAUTO.H"
+size = 8063
+sha256 = "9e88d52cc6d7dcd1d85f0347af2bcc3bde1e499be9c1eddf1d3f30bbc320a138"
+
+[[files]]
+path = "VC98/Include/ObjModel/DBGDEFS.H"
+media = "VC98/INCLUDE/OBJMODEL/DBGDEFS.H"
+size = 1356
+sha256 = "0f85a2ee8ee27734cbc603e2a8edb819624778046bdf3c9831475e80bbf32559"
+
+[[files]]
+path = "VC98/Include/ObjModel/DBGGUID.H"
+media = "VC98/INCLUDE/OBJMODEL/DBGGUID.H"
+size = 2090
+sha256 = "2189511bc13b2b41b813879f9c4ee0526ed9a55ba931010c5399aababef4fede"
+
+[[files]]
+path = "VC98/Include/ObjModel/TEXTAUTO.H"
+media = "VC98/INCLUDE/OBJMODEL/TEXTAUTO.H"
+size = 12853
+sha256 = "702efcc4054899adacee5928671717b82fa167167d997563ff7048731996e319"
+
+[[files]]
+path = "VC98/Include/ObjModel/TEXTDEFS.H"
+media = "VC98/INCLUDE/OBJMODEL/TEXTDEFS.H"
+size = 2151
+sha256 = "268d814c2e43567e616f7571ce857d1c691a0f3fa697fc4ecb27e2d0834e2312"
+
+[[files]]
+path = "VC98/Include/ObjModel/TEXTGUID.H"
+media = "VC98/INCLUDE/OBJMODEL/TEXTGUID.H"
+size = 2199
+sha256 = "052384e0c3fc2749e0518fc81d84c073e72c164219e48ae3ef8842c8070257f4"
+
+[[files]]
+path = "VC98/Include/OBJSAFE.H"
+media = "VC98/INCLUDE/OBJSAFE.H"
+size = 8402
+sha256 = "f454a903dea0858acc63a371533c7ea93780c2178f6139ea226d45078952cf7e"
+
+[[files]]
+path = "VC98/Include/OBJSAFE.IDL"
+media = "VC98/INCLUDE/OBJSAFE.IDL"
+size = 3902
+sha256 = "3dc6fb3000d34e6184327660d3e443a675510bcfcf51c9946f4e8301e14880f5"
+
+[[files]]
+path = "VC98/Include/OCIDL.H"
+media = "VC98/INCLUDE/OCIDL.H"
+size = 271369
+sha256 = "333f8f45b0529555cf9043f92eeb59094149ef533272fbab9898bbdc75e5469b"
+
+[[files]]
+path = "VC98/Include/OCIDL.IDL"
+media = "VC98/INCLUDE/OCIDL.IDL"
+size = 42482
+sha256 = "67830eaca9411ddca8efe11334d6be48d2d3b76f0c243d43bb73ddd5cda881ce"
+
+[[files]]
+path = "VC98/Include/OCMM.IDL"
+media = "VC98/INCLUDE/OCMM.IDL"
+size = 7433
+sha256 = "869f7a7589ce37fa29162e1d245dc421b1e0c8bae85dae744239b896e28f7080"
+
+[[files]]
+path = "VC98/Include/ODBCINST.H"
+media = "VC98/INCLUDE/ODBCINST.H"
+size = 15315
+sha256 = "86d4bdf20b289d34b23b0575ecb0f45cc6b80dd6bd642f9a9a514ad90ffeda02"
+
+[[files]]
+path = "VC98/Include/ODBCSS.H"
+media = "VC98/INCLUDE/ODBCSS.H"
+size = 18037
+sha256 = "12805ba208b81f112c55e5b6292a87edf5ab328e449ed1444f22c4a9c40ccbd9"
+
+[[files]]
+path = "VC98/Include/ODBCVER.H"
+media = "VC98/INCLUDE/ODBCVER.H"
+size = 1068
+sha256 = "7e2c926a3f05b0d7eccec800fcc88a646f70e811b44ce1c6e0760faa1fa64288"
+
+[[files]]
+path = "VC98/Include/OEMNSVBH.INF"
+media = "VC98/INCLUDE/OEMNSVBH.INF"
+size = 20748
+sha256 = "64c2d3a1e73221065b3dfd04c3e1064d13f0494d3c83556903c6ecad06159af0"
+
+[[files]]
+path = "VC98/Include/OID.H"
+media = "VC98/INCLUDE/OID.H"
+size = 3910
+sha256 = "2426ec5e25aaad5e92b3d557b865d88751301c898cdf1407776d946a79f1cdc7"
+
+[[files]]
+path = "VC98/Include/OLDPLIB.H"
+media = "VC98/INCLUDE/OLDPLIB.H"
+size = 2339
+sha256 = "6667468a585ba522cffe3ef975e643c8b08598436b1a1098a5c78382abda07c4"
+
+[[files]]
+path = "VC98/Include/OLE.H"
+media = "VC98/INCLUDE/OLE.H"
+size = 25650
+sha256 = "a3a8c2c7fe2913fa103b09c6ede7b31dec9443c15e4662ddd2db617c75986071"
+
+[[files]]
+path = "VC98/Include/OLE2.H"
+media = "VC98/INCLUDE/OLE2.H"
+size = 15040
+sha256 = "1f853280bd6ab241088327cf969371529d62503048adb3ca6345abd9adb885d3"
+
+[[files]]
+path = "VC98/Include/OLE2VER.H"
+media = "VC98/INCLUDE/OLE2VER.H"
+size = 2502
+sha256 = "665465b60aa9902fabcfee1074bcb771c84645111dc147481181135e2c83b76e"
+
+[[files]]
+path = "VC98/Include/OLEACC.H"
+media = "VC98/INCLUDE/OLEACC.H"
+size = 13415
+sha256 = "53842138817d5a55a959feb9c4ff7cb5b3ed8da7552b4ebfbbb9a1aa3339eeec"
+
+[[files]]
+path = "VC98/Include/OLEAUTO.H"
+media = "VC98/INCLUDE/OLEAUTO.H"
+size = 40727
+sha256 = "d4f145d9bb8dcdb5d92559c46cf3dd8151983ce754dea667598fbef0393168a8"
+
+[[files]]
+path = "VC98/Include/OLECTL.H"
+media = "VC98/INCLUDE/OLECTL.H"
+size = 22280
+sha256 = "4b0b7a3ef822779ea07e24222e14d048ec894abd9d4e727b7e6efed49b71ae98"
+
+[[files]]
+path = "VC98/Include/OLECTLID.H"
+media = "VC98/INCLUDE/OLECTLID.H"
+size = 821
+sha256 = "52ac969430b4c3846472cb843ae101bdf1d225f3dd3349756903529e07e638cb"
+
+[[files]]
+path = "VC98/Include/OLEDB.H"
+media = "VC98/INCLUDE/OLEDB.H"
+size = 600526
+sha256 = "40026bbdffab3420ea4e2b2bc38f3a4c56155c34743a8fcfe04db80b2a668db1"
+
+[[files]]
+path = "VC98/Include/OLEDB11SPEC.HH"
+media = "VC98/INCLUDE/OLEDBSPC.HH"
+size = 7165
+sha256 = "ba57618e3ed2c18d139ec9508685368fa219f3add5d258df34b2843380f1dccb"
+
+[[files]]
+path = "VC98/Include/OLEDBERR.H"
+media = "VC98/INCLUDE/OLEDBERR.H"
+size = 32141
+sha256 = "7040a1342f6959dc8de591dc39cf0acf5537df0d59e14d74a2c1819348825e79"
+
+[[files]]
+path = "VC98/Include/OLEDBERR.MC"
+media = "VC98/INCLUDE/OLEDBERR.MC"
+size = 23737
+sha256 = "c9383ab864354ee66ec7417ec86a1c4f40e33b53fd5aa571ac0256fea1e6df54"
+
+[[files]]
+path = "VC98/Include/OLEDBJVS.INC"
+media = "VC98/INCLUDE/OLEDBJVS.INC"
+size = 5960
+sha256 = "572a55d8253e9ff8901b15ea88c8caafebff9c97d4d45d26cea2de81604720b5"
+
+[[files]]
+path = "VC98/Include/OLEDBVBS.INC"
+media = "VC98/INCLUDE/OLEDBVBS.INC"
+size = 6098
+sha256 = "dd29078cf49005fcdf62c44bd0273ae7decb004bcfdc03a4bb544fa9c3f22c44"
+
+[[files]]
+path = "VC98/Include/OLEDLG.DLG"
+media = "VC98/INCLUDE/OLEDLG.DLG"
+size = 27507
+sha256 = "3e55b6f185f91381c67ff9e637e7df3a95f76dd6e99592b07441988706cebd40"
+
+[[files]]
+path = "VC98/Include/OLEDLG.H"
+media = "VC98/INCLUDE/OLEDLG.H"
+size = 74486
+sha256 = "028d6614b03761c130148ee5860c8939a0c77d26dc8826528076079e985602b0"
+
+[[files]]
+path = "VC98/Include/OLEIDL.H"
+media = "VC98/INCLUDE/OLEIDL.H"
+size = 160354
+sha256 = "31853e74722315817bb58278d245ae52fdd375dd8fa8a69c03af7da04a1f14aa"
+
+[[files]]
+path = "VC98/Include/OLEIDL.IDL"
+media = "VC98/INCLUDE/OLEIDL.IDL"
+size = 27834
+sha256 = "f25fe8ea30725ab56056acc6e12220f3329b854e4760ca0441d07941925d9119"
+
+[[files]]
+path = "VC98/Include/OLENLS.H"
+media = "VC98/INCLUDE/OLENLS.H"
+size = 22637
+sha256 = "b7bd56a2f34fba2ebdc263d9610c0d43738c6a8e28eb3aa201a0b6dcb2b2f792"
+
+[[files]]
+path = "VC98/Include/OLESAMPL.MAK"
+media = "VC98/INCLUDE/OLESAMPL.MAK"
+size = 917
+sha256 = "41d2dc2c8a4ddcd8ef6654994d5c2ebff1648fddbf26471dc274bd24a225e76e"
+
+[[files]]
+path = "VC98/Include/OLESCRPT.H"
+media = "VC98/INCLUDE/OLESCRPT.H"
+size = 9335
+sha256 = "78132720d29ee3a5810191940286291532e767e5386e7d924b35ae0cb7d0a169"
+
+[[files]]
+path = "VC98/Include/OLESTD.H"
+media = "VC98/INCLUDE/OLESTD.H"
+size = 38222
+sha256 = "e91c80e42e4846d12a3bea02e003711e3342861979f91442999bd94745dcee12"
+
+[[files]]
+path = "VC98/Include/OLETX2XA.H"
+media = "VC98/INCLUDE/OLETX2XA.H"
+size = 17035
+sha256 = "c88cd23ea09cf32f43421a2bd2883b10826524927756a29623b10bc9323d0092"
+
+[[files]]
+path = "VC98/Include/OSTREAM"
+media = "VC98/INCLUDE/OSTREAM"
+size = 13535
+sha256 = "f8c024543d9898e5ee57c7742e965f338153c88718b95412afb1be19b3dd5320"
+
+[[files]]
+path = "VC98/Include/OSTREAM.H"
+media = "VC98/INCLUDE/OSTREAM.H"
+size = 5163
+sha256 = "7ce99873c778eba8ec3051b53baf8fdc7ec18e35fec2b32dfe0c0de991cdd4fc"
+
+[[files]]
+path = "VC98/Include/PACKET.H"
+media = "VC98/INCLUDE/PACKET.H"
+size = 2225
+sha256 = "f2bfcd75d59baf5e85d5cc56621f826ef60639aceec966df6b74d70fced748e9"
+
+[[files]]
+path = "VC98/Include/PARSER.H"
+media = "VC98/INCLUDE/PARSER.H"
+size = 10613
+sha256 = "1cc505988995d1d6d8f4bbfc9fb9bb536cc1ec734c207a9d9a7afa72d06b9c41"
+
+[[files]]
+path = "VC98/Include/PBT.H"
+media = "VC98/INCLUDE/PBT.H"
+size = 1416
+sha256 = "ff99e0d59331c7cd4e4b9fe23ef301771e94b22e1f38b52b9ee8f3410b466dce"
+
+[[files]]
+path = "VC98/Include/PCRT32.H"
+media = "VC98/INCLUDE/PCRT32.H"
+size = 1534
+sha256 = "5b349b69ce488ac7ba6d208e992602bfe7c1e7021fad16146a95cb8a48d39b00"
+
+[[files]]
+path = "VC98/Include/PDH.H"
+media = "VC98/INCLUDE/PDH.H"
+size = 32332
+sha256 = "2406e417c6d762645144591b1b651da8a045785c9fce2f79edb7ff99433f2681"
+
+[[files]]
+path = "VC98/Include/PDHMSG.H"
+media = "VC98/INCLUDE/PDHMSG.H"
+size = 11989
+sha256 = "adba0e993ff211f7e29ba4063aa08ee9edc064af85dd493a33bc15ccc51f3c55"
+
+[[files]]
+path = "VC98/Include/PENWIN.H"
+media = "VC98/INCLUDE/PENWIN.H"
+size = 106402
+sha256 = "f71288eb01d5c4a57dee46584ba920458a5f48eb0a852382450bf22b82f6afe1"
+
+[[files]]
+path = "VC98/Include/PERF.H"
+media = "VC98/INCLUDE/PERF.H"
+size = 11306
+sha256 = "1e29d302573fc2a1fb1f13b736814e8a0ddf85a7796f89a70c5aff706136eac6"
+
+[[files]]
+path = "VC98/Include/PERF.INC"
+media = "VC98/INCLUDE/PERF.INC"
+size = 2692
+sha256 = "29662d74b391be1e038da4069137a177ef1de6178e76a8ecf2ff5804e2fe090f"
+
+[[files]]
+path = "VC98/Include/PERFSYM.H"
+media = "VC98/INCLUDE/PERFSYM.H"
+size = 1906
+sha256 = "9d86522b351d91c80b95a73b1fff642077e355db4770c141359c28dafb5f4178"
+
+[[files]]
+path = "VC98/Include/PERHIST.H"
+media = "VC98/INCLUDE/PERHIST.H"
+size = 8222
+sha256 = "4fdfd204196140ce7a149ac15e3686a0252df09d2d92d81cc80992e0584fca04"
+
+[[files]]
+path = "VC98/Include/PERHIST.IDL"
+media = "VC98/INCLUDE/PERHIST.IDL"
+size = 2314
+sha256 = "3f1690555f8c5b8ee7ed45e814974b12acb6f7a5e122a8b8396fbb66e28ed5da"
+
+[[files]]
+path = "VC98/Include/PLAN32.H"
+media = "VC98/INCLUDE/PLAN32.H"
+size = 915
+sha256 = "57bd6aac86d4c777a356e881188f6b7bcf3d43059495f28bfa6b062cc90f321f"
+
+[[files]]
+path = "VC98/Include/PLAYLIST.H"
+media = "VC98/INCLUDE/PLAYLIST.H"
+size = 18779
+sha256 = "c61d125b9170fda11c29b8d7115d5e2eb958901274b9fe1e53406b750610aca5"
+
+[[files]]
+path = "VC98/Include/POPPACK.H"
+media = "VC98/INCLUDE/POPPACK.H"
+size = 1020
+sha256 = "8dd2a5666c7add374695a488549aefd180c5210147425926b24636e62bf3213d"
+
+[[files]]
+path = "VC98/Include/POSTMAKE.INC"
+media = "VC98/INCLUDE/POSTMAKE.INC"
+size = 2910
+sha256 = "30205f469ea04bb69ae962c0e45a7960024f4685e35e24fd0dc54f75561d67b3"
+
+[[files]]
+path = "VC98/Include/PRINTER.ODL"
+media = "VC98/INCLUDE/PRINTER.ODL"
+size = 1758
+sha256 = "4fa886387f107af64bb88c3563ef604333072526b4642df6012d2367b236db32"
+
+[[files]]
+path = "VC98/Include/PRINTJOB.ODL"
+media = "VC98/INCLUDE/PRINTJOB.ODL"
+size = 1651
+sha256 = "2d70bb79d0586ff56955692f2e03117dfb71abdd038e107cd1ede607713598d0"
+
+[[files]]
+path = "VC98/Include/PRNSETUP.DLG"
+media = "VC98/INCLUDE/PRNSETUP.DLG"
+size = 5851
+sha256 = "96eeb1af055196c15dfdfe6243788af5061d3d38b25f1cc08645954ce1459ce5"
+
+[[files]]
+path = "VC98/Include/PROCESS.H"
+media = "VC98/INCLUDE/PROCESS.H"
+size = 9010
+sha256 = "cdea495256691601965b60c7f41ffde657bfa3503b0ba80f6afbe6acf0996764"
+
+[[files]]
+path = "VC98/Include/PROPBAG2.H"
+media = "VC98/INCLUDE/PROPBAG2.H"
+size = 16504
+sha256 = "4e0e8a12a01601bab7dbfae487bb6ea1b9aed71073ca45fa3e7c8f99a02f0f67"
+
+[[files]]
+path = "VC98/Include/PROPBAG2.IDL"
+media = "VC98/INCLUDE/PROPBAG2.IDL"
+size = 2840
+sha256 = "f44edcc83bdaa3e2be084b35c5f96a7030ba83317b50c5d1ad7461e6bc7ec93d"
+
+[[files]]
+path = "VC98/Include/PROPTAG.H"
+media = "VC98/INCLUDE/PROPTAG.H"
+size = 2628
+sha256 = "cd050084c23359758eb2b5078da501442690a067e70b21504ed31089c723e248"
+
+[[files]]
+path = "VC98/Include/PROTOCOL.H"
+media = "VC98/INCLUDE/PROTOCOL.H"
+size = 835
+sha256 = "540cbcd1058e23b158dc5f968f572d0f8122ab258c58a4a4830a5aae43d247eb"
+
+[[files]]
+path = "VC98/Include/PROXYGEN.H"
+media = "VC98/INCLUDE/PROXYGEN.H"
+size = 10648
+sha256 = "7d97839f5eaf919be0444adafacb54a3e2a4f558e3de7226c617e958281ccf07"
+
+[[files]]
+path = "VC98/Include/PROXYINF.H"
+media = "VC98/INCLUDE/PROXYINF.H"
+size = 2011
+sha256 = "5b0b9bb639660608055147fff82bce2d8622ce7a72e260fc8745ff1d62320e7b"
+
+[[files]]
+path = "VC98/Include/PRSHT.H"
+media = "VC98/INCLUDE/PRSHT.H"
+size = 15999
+sha256 = "1cd979fdd19a5de844f6d1608627040ce562ab003163695c6e9bac593e79caa4"
+
+[[files]]
+path = "VC98/Include/PSHPACK1.H"
+media = "VC98/INCLUDE/PSHPACK1.H"
+size = 908
+sha256 = "dea6af562854da31d3f51d28dd2ac95284f32cf254bbd7ccee57065878634cad"
+
+[[files]]
+path = "VC98/Include/PSHPACK2.H"
+media = "VC98/INCLUDE/PSHPACK2.H"
+size = 908
+sha256 = "15bd96f0ade66e5e00f30379bf0324f56fb0adba240a3bc775cb86dfe396ce3f"
+
+[[files]]
+path = "VC98/Include/PSHPACK4.H"
+media = "VC98/INCLUDE/PSHPACK4.H"
+size = 908
+sha256 = "00ea0cf03ffe29385e66c72102d4d268da8ee982a5bfec618f075424fcee7b88"
+
+[[files]]
+path = "VC98/Include/PSHPACK8.H"
+media = "VC98/INCLUDE/PSHPACK8.H"
+size = 908
+sha256 = "b520b4acbf57318b0418bf155bcefb02ef69fcf662d6efa6a72a0982dba4628b"
+
+[[files]]
+path = "VC98/Include/QNETWORK.H"
+media = "VC98/INCLUDE/QNETWORK.H"
+size = 13738
+sha256 = "9547fedd8acd6d42ede37d55cc75b415a64f18393219877744072f6415945c91"
+
+[[files]]
+path = "VC98/Include/QOS.H"
+media = "VC98/INCLUDE/QOS.H"
+size = 16705
+sha256 = "7b5184a1317f67b04bc68706b41ec005e7bc01f5a840272a955d92557481a1d6"
+
+[[files]]
+path = "VC98/Include/QOSNAME.H"
+media = "VC98/INCLUDE/QOSNAME.H"
+size = 931
+sha256 = "2113e3fd89766dffe5fc6e13af029652db57f4c60bc01780c450c3c3896cb8a8"
+
+[[files]]
+path = "VC98/Include/QRYCODES.H"
+media = "VC98/INCLUDE/QRYCODES.H"
+size = 9970
+sha256 = "d46493461fa33243f969c9365aa848673e067317a20a5d9e11cc13955ae7fc0a"
+
+[[files]]
+path = "VC98/Include/QUEUE"
+media = "VC98/INCLUDE/QUEUE"
+size = 3481
+sha256 = "d6231b0f580e44106e621bddd776b743e0447d0e8ce6fb414b49846a353245f2"
+
+[[files]]
+path = "VC98/Include/QUEUE.H"
+media = "VC98/INCLUDE/QUEUE.H"
+size = 1821
+sha256 = "fe17a1be255d45a382bc5c0153c9d5c064ad792d1801224cf015edf5cc6585ea"
+
+[[files]]
+path = "VC98/Include/RAS.H"
+media = "VC98/INCLUDE/RAS.H"
+size = 33204
+sha256 = "597ae5d434d58e9370d5f0e7a97fa8a8b195464a9f0a57ba28140614c25f4d0c"
+
+[[files]]
+path = "VC98/Include/RASAUTH.H"
+media = "VC98/INCLUDE/RASAUTH.H"
+size = 7642
+sha256 = "01a617fa74b0b6fd24b2e3977740a86c5508311e60b85ec903f522ac0258cf11"
+
+[[files]]
+path = "VC98/Include/RASDLG.H"
+media = "VC98/INCLUDE/RASDLG.H"
+size = 6487
+sha256 = "1f9afb50d99122c9c1c13ebc23b111dc5501dbbb4c023855810ac4114955b3f0"
+
+[[files]]
+path = "VC98/Include/RASEAPIF.H"
+media = "VC98/INCLUDE/RASEAPIF.H"
+size = 13595
+sha256 = "3c7bbc7d23db5768783faffd3e5bf6165e945122589384da6e9bcc0afb514da2"
+
+[[files]]
+path = "VC98/Include/RASERROR.H"
+media = "VC98/INCLUDE/RASERROR.H"
+size = 18535
+sha256 = "18549c6ca4343838cf65652b993b8ba4ae1fe0100cbab09ab1735de4963dbf9f"
+
+[[files]]
+path = "VC98/Include/RASSAPI.H"
+media = "VC98/INCLUDE/RASSAPI.H"
+size = 10650
+sha256 = "082a882e62c3239063809eff2a1aff44ea27b41ecfa22c969de29fb7dc316aa9"
+
+[[files]]
+path = "VC98/Include/RASSHOST.H"
+media = "VC98/INCLUDE/RASSHOST.H"
+size = 4620
+sha256 = "bf1063d87a0da0ac52e7af43099d3e0aa4de267e64d630a5e63a727abb94c888"
+
+[[files]]
+path = "VC98/Include/RATING.H"
+media = "VC98/INCLUDE/RATING.H"
+size = 3387
+sha256 = "a0bc3d414d45e14f2f5098870a219d58499f7edfe18e935e2627743bc845b9b0"
+
+[[files]]
+path = "VC98/Include/RATINGS.H"
+media = "VC98/INCLUDE/RATINGS.H"
+size = 3177
+sha256 = "327589c156f2fe9f24a00ac5c3d7bd279ed14d8bd6f145bc32b16c28eed1fe67"
+
+[[files]]
+path = "VC98/Include/RATINGSY.H"
+media = "VC98/INCLUDE/RATINGSY.H"
+size = 3016
+sha256 = "2d697936a7359c53e6a63ca3df0b0f97de501c654d2a09bfa3e9b1bdad714278"
+
+[[files]]
+path = "VC98/Include/RCLSID.H"
+media = "VC98/INCLUDE/RCLSID.H"
+size = 724
+sha256 = "1040f8b9f5137e25144387cf771b06c1219ee0bbe49009a6bcdaf0f322cc5b24"
+
+[[files]]
+path = "VC98/Include/RECGUIDS.H"
+media = "VC98/INCLUDE/RECGUIDS.H"
+size = 567
+sha256 = "f70f555481edb76dc04dc1325d9a41dbbfa4ecaae7e27fd91d15643ce3a75697"
+
+[[files]]
+path = "VC98/Include/RECONCIL.H"
+media = "VC98/INCLUDE/RECONCIL.H"
+size = 5560
+sha256 = "c29a546aa23dfcf31c2ed5d49b7630cab2df12c692233c8bfb23cc00f95df6d9"
+
+[[files]]
+path = "VC98/Include/REGSTR.H"
+media = "VC98/INCLUDE/REGSTR.H"
+size = 67943
+sha256 = "8b770dc5919457c08076d4257620e0868c5e20b2fdda40c2d63b1c84adc8c4ce"
+
+[[files]]
+path = "VC98/Include/REND.H"
+media = "VC98/INCLUDE/REND.H"
+size = 41720
+sha256 = "089a803f30cc26978cdd17b103e0b97d51120feb0dd90bd02da8a7a4489e99cd"
+
+[[files]]
+path = "VC98/Include/RESAPI.H"
+media = "VC98/INCLUDE/RESAPI.H"
+size = 17012
+sha256 = "19ce5024682d7c619e4c217d270fda877698b4a0a798eeadff451b16e10ea15a"
+
+[[files]]
+path = "VC98/Include/RESOURCE.ODL"
+media = "VC98/INCLUDE/RESOURCE.ODL"
+size = 655
+sha256 = "46fbbc5b25cbb759367e8a47f19f293166ff803ff253cceb9e6822aeb0bb3ef0"
+
+[[files]]
+path = "VC98/Include/RETCODE.H"
+media = "VC98/INCLUDE/RETCODE.H"
+size = 2098
+sha256 = "ad89af520dcc9fea31b7112b8416e0f3edbc43d9180994b2457634a3d2490fe7"
+
+[[files]]
+path = "VC98/Include/RICHEDIT.H"
+media = "VC98/INCLUDE/RICHEDIT.H"
+size = 31611
+sha256 = "fe9c550c4a9f2a556bde8a055439394a9dbb217ed2d62b1cdedc79de6ed7c161"
+
+[[files]]
+path = "VC98/Include/RICHOLE.H"
+media = "VC98/INCLUDE/RICHOLE.H"
+size = 6473
+sha256 = "4030d28f4d6bac14fa92fc9ddc34dd9066dafc68994a1552549c3ed1276ea21f"
+
+[[files]]
+path = "VC98/Include/RMFACADE.H"
+media = "VC98/INCLUDE/RMFACADE.H"
+size = 4926
+sha256 = "8b2e75d0d3b09c77596e37cd7a6c295b891c4b4539772ebcb10b5994b78df7bb"
+
+[[files]]
+path = "VC98/Include/RNDERR.H"
+media = "VC98/INCLUDE/RNDERR.H"
+size = 275
+sha256 = "07e44dc7798e596e52e17a1a0b77b3ad58390a1432136436382cd0882ba48ae1"
+
+[[files]]
+path = "VC98/Include/RNDNOT.H"
+media = "VC98/INCLUDE/RNDNOT.H"
+size = 7368
+sha256 = "fac7e094e83c74a295b39225fecaa845ad50fa7049555d9c1e0c09f79d85e254"
+
+[[files]]
+path = "VC98/Include/ROUTPROT.H"
+media = "VC98/INCLUDE/ROUTPROT.H"
+size = 13784
+sha256 = "28a24d97c8e28b30b362134a0197b90fcd7455186dfe602bf743cd05c3a51e7a"
+
+[[files]]
+path = "VC98/Include/RPC.H"
+media = "VC98/INCLUDE/RPC.H"
+size = 3817
+sha256 = "ab39fe5c7b5516b897148dbae0da93a88e52e91b1f1ad3e3be9173b3bbfaa2bf"
+
+[[files]]
+path = "VC98/Include/RPCASYNC.H"
+media = "VC98/INCLUDE/RPCASYNC.H"
+size = 3590
+sha256 = "908cf82a23b476514f705fff8edeb07a7af4465d61f155970474d2d0f3451d54"
+
+[[files]]
+path = "VC98/Include/RPCBAK.H"
+media = "VC98/INCLUDE/RPCBAK.H"
+size = 6116
+sha256 = "79874c219ae3306531fc0c9c86b0a4e1edde1bf28920881612ff2f09a102e5a7"
+
+[[files]]
+path = "VC98/Include/RPCDCE.H"
+media = "VC98/INCLUDE/RPCDCE.H"
+size = 45607
+sha256 = "f5bd574a4215847c72515947818976097819a86fd2edd738ad2dc6e4b6f667c5"
+
+[[files]]
+path = "VC98/Include/RPCDCEP.H"
+media = "VC98/INCLUDE/RPCDCEP.H"
+size = 12573
+sha256 = "27130f593551c1476b3cb0beb6e3a942820a9993e4580aea3d50513d8725c0e7"
+
+[[files]]
+path = "VC98/Include/RPCNDR.H"
+media = "VC98/INCLUDE/RPCNDR.H"
+size = 79107
+sha256 = "9614aa97933239e216088ae6a4b285d0b137afcd82e51d2bd167b295ab087dc2"
+
+[[files]]
+path = "VC98/Include/RPCNSI.H"
+media = "VC98/INCLUDE/RPCNSI.H"
+size = 15175
+sha256 = "147da37e601073094659170fed0d7fe55bd10ce87cbd09f119902ea6f1fa35c6"
+
+[[files]]
+path = "VC98/Include/RPCNSIP.H"
+media = "VC98/INCLUDE/RPCNSIP.H"
+size = 1176
+sha256 = "389e9ab616c887452ad891a7efea363a9f15c4bfe37b56c7ffa791bc83455972"
+
+[[files]]
+path = "VC98/Include/RPCNTERR.H"
+media = "VC98/INCLUDE/RPCNTERR.H"
+size = 1756
+sha256 = "aef2b9822eb77051dfa13271df74d5015ae7e8fd8a036b37f0612a07b27960c6"
+
+[[files]]
+path = "VC98/Include/RPCPRI.H"
+media = "VC98/INCLUDE/RPCPRI.H"
+size = 8155
+sha256 = "e23318a7335960ca15a279be686504a0b985ecc0daa65f246df124e2c2cc6a92"
+
+[[files]]
+path = "VC98/Include/RPCPROXY.H"
+media = "VC98/INCLUDE/RPCPROXY.H"
+size = 19006
+sha256 = "8e7cf72a8e4a80a6942da01ee4ccd0f2a35bc4dc6f0e6b2dd56a56a6597558e0"
+
+[[files]]
+path = "VC98/Include/RPCPUB.H"
+media = "VC98/INCLUDE/RPCPUB.H"
+size = 11067
+sha256 = "b56853f0330e29d9bef9d1f4ab1e6d867b7c668990ceea9fa22c73177a801168"
+
+[[files]]
+path = "VC98/Include/RTFLIB.H"
+media = "VC98/INCLUDE/RTFLIB.H"
+size = 9109
+sha256 = "b3b7e7f7801504b726cf693d68b03dad799b01494287ffcbef8fca8ee44e7211"
+
+[[files]]
+path = "VC98/Include/RTINFO.H"
+media = "VC98/INCLUDE/RTINFO.H"
+size = 7313
+sha256 = "4a34a8fed1e2d73a2ccb550629c7a9e1501fb5d0404394f41c176d50ea9e652e"
+
+[[files]]
+path = "VC98/Include/RTM.H"
+media = "VC98/INCLUDE/RTM.H"
+size = 28631
+sha256 = "26042d7aa3d88dd72f6bd5321817d4fe71130d112d4e10e05a4501e4cf28223c"
+
+[[files]]
+path = "VC98/Include/RTP.H"
+media = "VC98/INCLUDE/RTP.H"
+size = 1919
+sha256 = "07e52cda473a337ccdde847c839eaf52b1619e55236ec99b86919ae946818a38"
+
+[[files]]
+path = "VC98/Include/RTUTILS.H"
+media = "VC98/INCLUDE/RTUTILS.H"
+size = 28462
+sha256 = "cf91bbe52cfd894706dd5761015f331493e5a2a687531b962b208c762393e6bc"
+
+[[files]]
+path = "VC98/Include/RULECLS.H"
+media = "VC98/INCLUDE/RULECLS.H"
+size = 13924
+sha256 = "4a7580220e2f239d7191676597898d1b4496df41bab5dd24fc983986a669c5a1"
+
+[[files]]
+path = "VC98/Include/SADAPI.H"
+media = "VC98/INCLUDE/SADAPI.H"
+size = 5793
+sha256 = "35598fd1c7cf63365eaec8cd089393b6bc841d7d31ce29df16df59e0140b2e54"
+
+[[files]]
+path = "VC98/Include/SCARDDAT.H"
+media = "VC98/INCLUDE/SCARDDAT.H"
+size = 1366
+sha256 = "0de6cd5e0f67ff40f240bf0bedcbbaea5e5f77d2a73843c940e711ab4de6eb6c"
+
+[[files]]
+path = "VC98/Include/SCARDDAT.IDL"
+media = "VC98/INCLUDE/SCARDDAT.IDL"
+size = 20103
+sha256 = "f6977e08aaaeed003e6339a55baca8a7e448465ad48270dcf2b7ab99b69eae4e"
+
+[[files]]
+path = "VC98/Include/scarddat_i.c"
+media = "VC98/INCLUDE/SCRDDT_I.C"
+size = 1502
+sha256 = "a21c533919ebe08f53034b0d5757e46385ca5403268234bcb7ee2fb65aaf4b80"
+
+[[files]]
+path = "VC98/Include/SCARDERR.H"
+media = "VC98/INCLUDE/SCARDERR.H"
+size = 8350
+sha256 = "ed4d0efa3769f810a3e606aa6b1c993685dd533e78cb4a3531684a206c61aad8"
+
+[[files]]
+path = "VC98/Include/SCARDMGR.H"
+media = "VC98/INCLUDE/SCARDMGR.H"
+size = 1366
+sha256 = "0de6cd5e0f67ff40f240bf0bedcbbaea5e5f77d2a73843c940e711ab4de6eb6c"
+
+[[files]]
+path = "VC98/Include/SCARDMGR.IDL"
+media = "VC98/INCLUDE/SCARDMGR.IDL"
+size = 14751
+sha256 = "5a04a573a4807f83768bac9c16d809ef44aae9fcac7843058fd80757ea27d446"
+
+[[files]]
+path = "VC98/Include/scardmgr_i.c"
+media = "VC98/INCLUDE/SCRMGR_I.C"
+size = 1499
+sha256 = "0477e1f290dbe8b521492f65dae3ac48307758aac296fb396a042f0479d478ab"
+
+[[files]]
+path = "VC98/Include/SCARDSRV.H"
+media = "VC98/INCLUDE/SCARDSRV.H"
+size = 1366
+sha256 = "0de6cd5e0f67ff40f240bf0bedcbbaea5e5f77d2a73843c940e711ab4de6eb6c"
+
+[[files]]
+path = "VC98/Include/SCARDSRV.IDL"
+media = "VC98/INCLUDE/SCARDSRV.IDL"
+size = 11113
+sha256 = "e60bea29fb0e964b829ac05dbcd0bda162081f54506f0febd300de7311207d3e"
+
+[[files]]
+path = "VC98/Include/scardsrv_i.c"
+media = "VC98/INCLUDE/SCRSRV_I.C"
+size = 1085
+sha256 = "905db8d72cf4974b548e73359917d30534c6cac7eb4603d9d822056c7cfe67b6"
+
+[[files]]
+path = "VC98/Include/SCHEMA.ODL"
+media = "VC98/INCLUDE/SCHEMA.ODL"
+size = 2308
+sha256 = "6499e8e078e010c758d66a3c05794745de23159b5a58c35eefd0d847b7b5ff95"
+
+[[files]]
+path = "VC98/Include/SCHNLSP.H"
+media = "VC98/INCLUDE/SCHNLSP.H"
+size = 16085
+sha256 = "a39eddb25161bc8ea1da9675890ad00ed8fb14089d2e94f28cb584312f23645a"
+
+[[files]]
+path = "VC98/Include/SCODE.H"
+media = "VC98/INCLUDE/SCODE.H"
+size = 212
+sha256 = "3d0e59c26960acf7ec5dfb92573eff9451647ef2780fe2cab466e4005b0680da"
+
+[[files]]
+path = "VC98/Include/SCRNSAVE.H"
+media = "VC98/INCLUDE/SCRNSAVE.H"
+size = 8619
+sha256 = "5c8fe132f6ec035c305ea89abb4f686eb4c88876af0a76c22a3243502671136e"
+
+[[files]]
+path = "VC98/Include/SCRPTIDS.H"
+media = "VC98/INCLUDE/SCRPTIDS.H"
+size = 664
+sha256 = "3c645542ef764f7ccd79c87a8fe643abefa01a0466c41785444488a73a465a88"
+
+[[files]]
+path = "VC98/Include/SDKBLD.MAK"
+media = "VC98/INCLUDE/SDKBLD.MAK"
+size = 971
+sha256 = "fcf5814b6e98cdcbc05b1c5c951d4ec40092493a945db16492b01b640dab8d5c"
+
+[[files]]
+path = "VC98/Include/sdkpropbld.mak"
+media = "VC98/INCLUDE/SDKPRBLD.MAK"
+size = 306
+sha256 = "ad805d5ff55edfbbf1608848024d28cb26a5e448ed71077bd586baef1b7d2f51"
+
+[[files]]
+path = "VC98/Include/SDPBLB.H"
+media = "VC98/INCLUDE/SDPBLB.H"
+size = 99491
+sha256 = "e0029e135808db81591216f28dd639213d197983e4d0d9c4440c8b794e346b27"
+
+[[files]]
+path = "VC98/Include/SDPERR.H"
+media = "VC98/INCLUDE/SDPERR.H"
+size = 2276
+sha256 = "fe85b6f61d25b1a5ec4bf42d08f537067bd088bc75653eb442736dce9454fd35"
+
+[[files]]
+path = "VC98/Include/SEARCH.H"
+media = "VC98/INCLUDE/SEARCH.H"
+size = 2137
+sha256 = "3f160b5e679f2e93522ca3a6cc2b5144e356209ecde21e979b0182e49bbd7ddf"
+
+[[files]]
+path = "VC98/Include/SECEXT.H"
+media = "VC98/INCLUDE/SECEXT.H"
+size = 3537
+sha256 = "dcaa80f7a7423b5e7214ec968551950fdc774fe186d8d2549272969b10644ae5"
+
+[[files]]
+path = "VC98/Include/SECLINK.H"
+media = "VC98/INCLUDE/SECLINK.H"
+size = 14970
+sha256 = "4b057d28c4bc85b281ef4269c6a1b9444c03722e828b2d3b63a00e5bddb55a96"
+
+[[files]]
+path = "VC98/Include/SECPKG.H"
+media = "VC98/INCLUDE/SECPKG.H"
+size = 28259
+sha256 = "5f13d1189444606070ef9d20f1f9e51a2110cb518a506540a3809b6e27bd2b01"
+
+[[files]]
+path = "VC98/Include/SECURITY.H"
+media = "VC98/INCLUDE/SECURITY.H"
+size = 1966
+sha256 = "eb7fcfc343a56317c045d34594427cebb962cfc4941504c4fe07c28df411835e"
+
+[[files]]
+path = "VC98/Include/SEHMAP.H"
+media = "VC98/INCLUDE/SEHMAP.H"
+size = 557
+sha256 = "24f90e904d7343c1fc97a23273c9fcf43fea7ad9d836dc93d866e7ac1e9b446f"
+
+[[files]]
+path = "VC98/Include/SEMFPERF.H"
+media = "VC98/INCLUDE/SEMFPERF.H"
+size = 1288
+sha256 = "cb0b754b6bcad9d474660b07dd3f568041863bc6b89e51cb07a8bc7c3f893032"
+
+[[files]]
+path = "VC98/Include/SERV.ODL"
+media = "VC98/INCLUDE/SERV.ODL"
+size = 1798
+sha256 = "00ff0b1407d6b05ffe6cb8fbb378ab825d2d514677452fddad4af3c17930e08f"
+
+[[files]]
+path = "VC98/Include/SERVPROV.H"
+media = "VC98/INCLUDE/SERVPROV.H"
+size = 6713
+sha256 = "9816909687e4a2fa92e1b4ee914cb09aaae3ca57912704e5a6b61f989632fb22"
+
+[[files]]
+path = "VC98/Include/SERVPROV.IDL"
+media = "VC98/INCLUDE/SERVPROV.IDL"
+size = 2370
+sha256 = "e51abbbc406a8d8b50dc118bca422b23e09693520eb41919442c22b1e2db289c"
+
+[[files]]
+path = "VC98/Include/SESSION.H"
+media = "VC98/INCLUDE/SESSION.H"
+size = 3312
+sha256 = "a6fa349996bb664439ea602405bd794298a72c9dbbecdeebe96a3f7a129c2e7a"
+
+[[files]]
+path = "VC98/Include/SESSION.ODL"
+media = "VC98/INCLUDE/SESSION.ODL"
+size = 769
+sha256 = "c830aca646dc202ed5aa6a43f69e5dd616354dfd2af27878e8f5a37ce30e8179"
+
+[[files]]
+path = "VC98/Include/SET"
+media = "VC98/INCLUDE/SET"
+size = 10308
+sha256 = "1ce5d9446d15a3cefaa81389681ce940692440e74709683884f28971607819a2"
+
+[[files]]
+path = "VC98/Include/SETJMP.H"
+media = "VC98/INCLUDE/SETJMP.H"
+size = 7869
+sha256 = "c704c2c2a6e2883540d821519b744cbbf51b0363db472033306c8695fb9f8a5a"
+
+[[files]]
+path = "VC98/Include/SETJMPEX.H"
+media = "VC98/INCLUDE/SETJMPEX.H"
+size = 974
+sha256 = "56a90a4d39b8e57dbc7c3c24fbd67385f773171898539f7be162b055f1556709"
+
+[[files]]
+path = "VC98/Include/SETUPAPI.H"
+media = "VC98/INCLUDE/SETUPAPI.H"
+size = 140860
+sha256 = "b50833381124ee6058b48bb319e75251a25c9ea31057a8fb470f2a0a52e2758d"
+
+[[files]]
+path = "VC98/Include/SETUPDD.H"
+media = "VC98/INCLUDE/SETUPDD.H"
+size = 1019
+sha256 = "10707aae4f9574c936e55f7868bfc0626e41d510c3209a6db7a3a0e8a574f095"
+
+[[files]]
+path = "VC98/Include/SGWDATA.H"
+media = "VC98/INCLUDE/SGWDATA.H"
+size = 1716
+sha256 = "0b8da093fbe4261a1018e075a481a8cd33b5ad041bff26d53112bc9794a7e25a"
+
+[[files]]
+path = "VC98/Include/SHARE.H"
+media = "VC98/INCLUDE/SHARE.H"
+size = 885
+sha256 = "4f0a27194715cb721fd65a68d4ed660f3b31c86fd9706bba575f333e06425e6e"
+
+[[files]]
+path = "VC98/Include/SHELLAPI.H"
+media = "VC98/INCLUDE/SHELLAPI.H"
+size = 22729
+sha256 = "59726e7f77be6aa3a56b184c3baebe4dd69ad9eea4bbed051ef1c3cc971f4fc3"
+
+[[files]]
+path = "VC98/Include/SHLGUID.H"
+media = "VC98/INCLUDE/SHLGUID.H"
+size = 8976
+sha256 = "616cc86fd75e9d4cb0ad5be284b7c859a1ab4331ac8725b6cc9a1b5fd85d6312"
+
+[[files]]
+path = "VC98/Include/SHLOBJ.H"
+media = "VC98/INCLUDE/SHLOBJ.H"
+size = 131880
+sha256 = "d06e58a802861f006e886462d2a3c276c1017e274d86451b74a9b1cef9c09ede"
+
+[[files]]
+path = "VC98/Include/SHLWAPI.H"
+media = "VC98/INCLUDE/SHLWAPI.H"
+size = 31723
+sha256 = "b0234f615919e2ef7d4d5158c2b8f83f23de8efaf57fa411de4d66f84adb984a"
+
+[[files]]
+path = "VC98/Include/SIGNAL.H"
+media = "VC98/INCLUDE/SIGNAL.H"
+size = 2663
+sha256 = "1cf7fcc760ea67f54b12705a155c0d12cfa103babaa1025ac661c62b2feb0605"
+
+[[files]]
+path = "VC98/Include/SIMPDATA.H"
+media = "VC98/INCLUDE/SIMPDATA.H"
+size = 27941
+sha256 = "4656f6b60136cbc4944669cd5df3e1504eeab1433cf14d88bd627142649f2c7f"
+
+[[files]]
+path = "VC98/Include/SIMPDATA.IDL"
+media = "VC98/INCLUDE/SIMPDATA.IDL"
+size = 8090
+sha256 = "04b0be2ae1ed4d521d80aed26143803dee6873da2581dd5b464562479009acb6"
+
+[[files]]
+path = "VC98/Include/SIPBASE.H"
+media = "VC98/INCLUDE/SIPBASE.H"
+size = 493
+sha256 = "48d25edd820abc07a83058063e8d7c15931aef707f3be579341536fa8dcba19f"
+
+[[files]]
+path = "VC98/Include/SMBDATA.H"
+media = "VC98/INCLUDE/SMBDATA.H"
+size = 1442
+sha256 = "bcfa708a3a93e4b6649deef1fbf5568839873517ff7cc9fc6766ccb2d88c1d06"
+
+[[files]]
+path = "VC98/Include/SMPAB.H"
+media = "VC98/INCLUDE/SMPAB.H"
+size = 1233
+sha256 = "aa95286cde12c59ddc15af841876ec8efb310d66cc8f4931d2306182ac5ff02c"
+
+[[files]]
+path = "VC98/Include/SMPMS.H"
+media = "VC98/INCLUDE/SMPMS.H"
+size = 1892
+sha256 = "e3429d3f16b1491e2b2a2e87fde6708bf258a38b6e99f1e98d4a05e7269cc400"
+
+[[files]]
+path = "VC98/Include/SMPXP.H"
+media = "VC98/INCLUDE/SMPXP.H"
+size = 3778
+sha256 = "44099dd65ee514335c72974757e5c17b97adac82f2ff282d78d91885afdfcc8a"
+
+[[files]]
+path = "VC98/Include/SMSAPI.H"
+media = "VC98/INCLUDE/SMSAPI.H"
+size = 74737
+sha256 = "0abd479025db66223001d643feacbed987784794465261b5478ccf5a5d6ead7a"
+
+[[files]]
+path = "VC98/Include/SMSINFO.H"
+media = "VC98/INCLUDE/SMSINFO.H"
+size = 9993
+sha256 = "0aeaecfbc9fbce2e057252ec2ce10194f2149828663991d7a0f88bb50d5a3742"
+
+[[files]]
+path = "VC98/Include/SNA_CNST.H"
+media = "VC98/INCLUDE/SNA_CNST.H"
+size = 5362
+sha256 = "405c0dd14fe0b7f0d3f5db76337037004d94a40952aeb5e6f3564e7827928624"
+
+[[files]]
+path = "VC98/Include/SNA_DLC.H"
+media = "VC98/INCLUDE/SNA_DLC.H"
+size = 15502
+sha256 = "b3a0e2440d52f1e201b71b70933ad713a185703f738e3c9bc1381aed98d28dff"
+
+[[files]]
+path = "VC98/Include/SNADOS.H"
+media = "VC98/INCLUDE/SNADOS.H"
+size = 4589
+sha256 = "0ee348a1c729e6faceee7c59a4988aa3032a17dfab06644c4101f041fbe80e15"
+
+[[files]]
+path = "VC98/Include/SNANLS.H"
+media = "VC98/INCLUDE/SNANLS.H"
+size = 4741
+sha256 = "d838782954babad01e63b39fbd0e3df856b1ff3a8ab091d8027740cf9fe94540"
+
+[[files]]
+path = "VC98/Include/SNAPMON.H"
+media = "VC98/INCLUDE/SNAPMON.H"
+size = 1424
+sha256 = "07c76fe4be14065e12f34894469286b98fe7b7a74cfd0a99bc4ef43fefda2a24"
+
+[[files]]
+path = "VC98/Include/SNMP.H"
+media = "VC98/INCLUDE/SNMP.H"
+size = 24085
+sha256 = "c31b584a64db4ba0dbf7558b53f3dba81d0da570ddcd05126b7f222d13c22367"
+
+[[files]]
+path = "VC98/Include/SPORDER.H"
+media = "VC98/INCLUDE/SPORDER.H"
+size = 2017
+sha256 = "111e21dd9c88d2fa91e4ca2f0b487557c7400489da256ab15c4e394ef3a16732"
+
+[[files]]
+path = "VC98/Include/SQL.H"
+media = "VC98/INCLUDE/SQL.H"
+size = 30383
+sha256 = "0d7c6cc701c10ee992c3bf8217cfde0901878d2a3e1c825cde4ee5cc5ef32b13"
+
+[[files]]
+path = "VC98/Include/SQLDB.H"
+media = "VC98/INCLUDE/SQLDB.H"
+size = 13112
+sha256 = "14f1ddc2cbca00d3c5927a934d9b1a8c2a14e8eb6ab94b3b966768a27497bb04"
+
+[[files]]
+path = "VC98/Include/SQLEXT.H"
+media = "VC98/INCLUDE/SQLEXT.H"
+size = 79574
+sha256 = "d1ee7da149d1cc360f12b59d6a1db4f24d5b417222e874a58aa4f7caea1eaaee"
+
+[[files]]
+path = "VC98/Include/SQLFRONT.H"
+media = "VC98/INCLUDE/SQLFRONT.H"
+size = 24287
+sha256 = "546cc8d530ea2bdfedfbe6cb95f7897252355edb878b909bfbbf2bff2d7dfca9"
+
+[[files]]
+path = "VC98/Include/SQLOLE.H"
+media = "VC98/INCLUDE/SQLOLE.H"
+size = 278757
+sha256 = "ffe403d0ec54d5992c29d9c80572ee9caaf6232384d7adfac863abfc51b23849"
+
+[[files]]
+path = "VC98/Include/SQLOLEID.H"
+media = "VC98/INCLUDE/SQLOLEID.H"
+size = 23492
+sha256 = "33b43782bd8fc53d6ebd37e77d40154390ea2ea3e2bacf12f149a43691de432e"
+
+[[files]]
+path = "VC98/Include/SQLTYPES.H"
+media = "VC98/INCLUDE/SQLTYPES.H"
+size = 6947
+sha256 = "3592189b5f09e52e7078a9d47d79707a711b29b90f89de72afcfb3a850c8d55e"
+
+[[files]]
+path = "VC98/Include/SQLUCODE.H"
+media = "VC98/INCLUDE/SQLUCODE.H"
+size = 22825
+sha256 = "c9035e53f9df778c22b30bd2eaf9657a6fc22cebfb8ed659bd529228451d8cee"
+
+[[files]]
+path = "VC98/Include/SRV.H"
+media = "VC98/INCLUDE/SRV.H"
+size = 1013
+sha256 = "6aed6b9af9e50372b42b1a61840b63056f7548d93a5d8d25e827f91b581470cc"
+
+[[files]]
+path = "VC98/Include/SRVAPI.H"
+media = "VC98/INCLUDE/SRVAPI.H"
+size = 7323
+sha256 = "272454820d10e09a34a403d31b3bba95780e4fce60156cdce69ee81b0f3e484e"
+
+[[files]]
+path = "VC98/Include/SRVCONST.H"
+media = "VC98/INCLUDE/SRVCONST.H"
+size = 6152
+sha256 = "564bfe246ef61352444e93a38a52f6dbb1d1ae3cb42708db556eb422915e7249"
+
+[[files]]
+path = "VC98/Include/SRVDBTYP.H"
+media = "VC98/INCLUDE/SRVDBTYP.H"
+size = 2321
+sha256 = "90e7ca51117b6e28a179c753f31f8d2d72869f64ec9160e3bb6a791c9489a622"
+
+[[files]]
+path = "VC98/Include/SRVMISC.H"
+media = "VC98/INCLUDE/SRVMISC.H"
+size = 3431
+sha256 = "766ce8ae6cdae34e8bcbd9460e94df795537d16cd8aaa7a81bb162cca2499a91"
+
+[[files]]
+path = "VC98/Include/SRVSTRUC.H"
+media = "VC98/INCLUDE/SRVSTRUC.H"
+size = 27550
+sha256 = "80c7d1a994708b4e1eca4807660372a1aa341ec7a4febcd44a149d68eeb25db8"
+
+[[files]]
+path = "VC98/Include/SRVTOK.H"
+media = "VC98/INCLUDE/SRVTOK.H"
+size = 2163
+sha256 = "5f51950070d23b063a492744ef9e571f091b93e339a04162916f92ab3b2e220f"
+
+[[files]]
+path = "VC98/Include/SRVTYPES.H"
+media = "VC98/INCLUDE/SRVTYPES.H"
+size = 1800
+sha256 = "4ae465e2d8ce21b96f9ddea5c3647c14ed794996d6da321d60d32d8fc5709d79"
+
+[[files]]
+path = "VC98/Include/SSPGUID.H"
+media = "VC98/INCLUDE/SSPGUID.H"
+size = 783
+sha256 = "391de7ec154ac8281c88546fe91c2777249b190db117271e2ee5e649dd3ea184"
+
+[[files]]
+path = "VC98/Include/SSPI.H"
+media = "VC98/INCLUDE/SSPI.H"
+size = 50183
+sha256 = "8c1b1f0b647dccca9ceead30e3983dd68a001f2670db6d7ebf8277e1246de726"
+
+[[files]]
+path = "VC98/Include/SSPSERR.H"
+media = "VC98/INCLUDE/SSPSERR.H"
+size = 672
+sha256 = "669859d10667f44e7a2804ff916f852a9eb12da7d7cb18f863257b72199850ef"
+
+[[files]]
+path = "VC98/Include/SSPSIDL.H"
+media = "VC98/INCLUDE/SSPSIDL.H"
+size = 1366
+sha256 = "0de6cd5e0f67ff40f240bf0bedcbbaea5e5f77d2a73843c940e711ab4de6eb6c"
+
+[[files]]
+path = "VC98/Include/SSPSIDL.IDL"
+media = "VC98/INCLUDE/SSPSIDL.IDL"
+size = 18696
+sha256 = "25f2d7c68aca2a35a701f4697f1b3732ea9ec83b550f35b93b020752cb8f1279"
+
+[[files]]
+path = "VC98/Include/sspsidl_i.c"
+media = "VC98/INCLUDE/SSPSDL_I.C"
+size = 1075
+sha256 = "fb94d5a65d5a8a01b25b98c56a38dbd3b39ac45d63d9314b095118ef49690ea1"
+
+[[files]]
+path = "VC98/Include/SSTREAM"
+media = "VC98/INCLUDE/SSTREAM"
+size = 9192
+sha256 = "5f768db44d7cf3d695c6c22430a6e56bbc40479384fc6e534dee2361290c4234"
+
+[[files]]
+path = "VC98/Include/STABLIZE.H"
+media = "VC98/INCLUDE/STABLIZE.H"
+size = 2723
+sha256 = "2440ba62463d519bf9fa9a8caac51a86f65f83bcc10ed53c053dc7602cd8b2e8"
+
+[[files]]
+path = "VC98/Include/STACK"
+media = "VC98/INCLUDE/STACK"
+size = 2230
+sha256 = "059d6a112fb429922f6b99d41d1fddcc1269e61f79b25d1657f47016c922284b"
+
+[[files]]
+path = "VC98/Include/STATION.H"
+media = "VC98/INCLUDE/STATION.H"
+size = 3092
+sha256 = "7fd83b8e1d461108dfac0964b579710f31600833fa10c502dfc90b812236ce53"
+
+[[files]]
+path = "VC98/Include/STATS.H"
+media = "VC98/INCLUDE/STATS.H"
+size = 1854
+sha256 = "809c5126f7cae483da2b97985e134c111cb40539d5a12cb840f3f2813c576d65"
+
+[[files]]
+path = "VC98/Include/STATTYPE.H"
+media = "VC98/INCLUDE/STATTYPE.H"
+size = 918
+sha256 = "86ce88b2f2f569e96cde214bbbc6ffc53d2e017525ecbd2ee5c67e9c00b8c4f8"
+
+[[files]]
+path = "VC98/Include/STDARG.H"
+media = "VC98/INCLUDE/STDARG.H"
+size = 4858
+sha256 = "4ce271a2606bd1e1e2d5cb647469ca10ff1238d16f67d7057edbb6af23673a56"
+
+[[files]]
+path = "VC98/Include/STDDEF.H"
+media = "VC98/INCLUDE/STDDEF.H"
+size = 2165
+sha256 = "85b7ea3023209d72394dff4d9f82899986a42db7be7574bd0f898f2271d23474"
+
+[[files]]
+path = "VC98/Include/stdexcept"
+media = "VC98/INCLUDE/STDXCEPT"
+size = 2984
+sha256 = "7aa17c5c6d903bd20238f424f73b88c79738c672a938a61cecd8be56e1efb03a"
+
+[[files]]
+path = "VC98/Include/STDEXCPT.H"
+media = "VC98/INCLUDE/STDEXCPT.H"
+size = 1807
+sha256 = "92d0526718066c77a94cf6239fbde9950360e3121aba9bc2a626cb8e1f2fb7ab"
+
+[[files]]
+path = "VC98/Include/STDIO.H"
+media = "VC98/INCLUDE/STDIO.H"
+size = 11997
+sha256 = "c4ad8b47e7d4b1c83af3d4f8a2bbc1dfba928e2315b790883c124bc5850ec6ad"
+
+[[files]]
+path = "VC98/Include/STDIOSTR.H"
+media = "VC98/INCLUDE/STDIOSTR.H"
+size = 2083
+sha256 = "4f7b6c6b5c426ad8857117f8efc7fc8b6ab59dd1c88ccf72ebb72f86a670ef73"
+
+[[files]]
+path = "VC98/Include/STDLIB.H"
+media = "VC98/INCLUDE/STDLIB.H"
+size = 13809
+sha256 = "867b599a8ab87aa281842e61c61694fc76fcecd26d04f0ea525a0a97eb9a799f"
+
+[[files]]
+path = "VC98/Include/STM.H"
+media = "VC98/INCLUDE/STM.H"
+size = 8816
+sha256 = "4a8977fb4324d4d77dcc0f4e458cd036bee47c3794b6d57b03f006d0930bda7e"
+
+[[files]]
+path = "VC98/Include/STORAGE.H"
+media = "VC98/INCLUDE/STORAGE.H"
+size = 435
+sha256 = "7089af94840a42c4251337175d1a823ecdbb26b18889b7d449052e6ca4f41860"
+
+[[files]]
+path = "VC98/Include/STREAMB.H"
+media = "VC98/INCLUDE/STREAMB.H"
+size = 5378
+sha256 = "e20f166572c11adb5ee3e5d75c8e137bcc32cf40b0f0ffe87dc9a7a5467c0e3c"
+
+[[files]]
+path = "VC98/Include/streambuf"
+media = "VC98/INCLUDE/STREAMBF"
+size = 6224
+sha256 = "bda0617fd167fa208145f28ee13ce70d1eec5c97c0a08ec3c823158ef49e3365"
+
+[[files]]
+path = "VC98/Include/STREAMTY.H"
+media = "VC98/INCLUDE/STREAMTY.H"
+size = 3502
+sha256 = "5196f8cc91de0985f27d3161f711cf733dd090d266c9daef653e05875769a762"
+
+[[files]]
+path = "VC98/Include/STRING"
+media = "VC98/INCLUDE/STRING"
+size = 17649
+sha256 = "734a355ebcfa0797064a9bf36e1ace796db8b4db4cd6073a810ed0a19c8b7fda"
+
+[[files]]
+path = "VC98/Include/STRING.H"
+media = "VC98/INCLUDE/STRING.H"
+size = 8019
+sha256 = "b55d01ac097650cb59c478443d0ad71cf065a33db38fd42651ac505b3095022f"
+
+[[files]]
+path = "VC98/Include/STRMHELP.H"
+media = "VC98/INCLUDE/STRMHELP.H"
+size = 878
+sha256 = "348ac052c9e60a252be3b58f8984d40fc74509725bf40e38e0254f049ec9e43e"
+
+[[files]]
+path = "VC98/Include/STRMIF.H"
+media = "VC98/INCLUDE/STRMIF.H"
+size = 607271
+sha256 = "82d57ba1b0dfb4c67e6f89298d64731022af87f70a89dd2d1e8f6c8313f44289"
+
+[[files]]
+path = "VC98/Include/STRMIF.IDL"
+media = "VC98/INCLUDE/STRMIF.IDL"
+size = 888
+sha256 = "8bc09258eed53c13d66c7ef8252a585a18c0447afbb2feb9e7b8bbb40d1d0781"
+
+[[files]]
+path = "VC98/Include/STRSTREA.H"
+media = "VC98/INCLUDE/STRSTREA.H"
+size = 3331
+sha256 = "c361d808d11bbce976b721a5eb9733c2deb741654ff5f67aaebc09defc44d945"
+
+[[files]]
+path = "VC98/Include/strstream"
+media = "VC98/INCLUDE/STRSTREM"
+size = 3747
+sha256 = "9be64c4536f1f2173ba14e729629a430670828965d27b6e59034139e866d04de"
+
+[[files]]
+path = "VC98/Include/SUBGENRE.H"
+media = "VC98/INCLUDE/SUBGENRE.H"
+size = 2291
+sha256 = "cb68c91ab7ed8b7d2064cd9ad2a7b5b29f9180114ff6cac4574e55b461f0f093"
+
+[[files]]
+path = "VC98/Include/SUBSMGR.H"
+media = "VC98/INCLUDE/SUBSMGR.H"
+size = 15930
+sha256 = "690f9c4fb1e9e5acd30613625e5eeb422f2ef6841051e9d11de2b90bf1f7ff0e"
+
+[[files]]
+path = "VC98/Include/SUBSMGR.IDL"
+media = "VC98/INCLUDE/SUBSMGR.IDL"
+size = 8027
+sha256 = "172d689ee95f4efe7c764bb7c140a11ac8938608f056773df759b0b2fecdffd4"
+
+[[files]]
+path = "VC98/Include/SVCGUID.H"
+media = "VC98/INCLUDE/SVCGUID.H"
+size = 16092
+sha256 = "a553584c9643ff703219a0555169b84c698a82aee76f9e0788cb3215ccc8a9bd"
+
+[[files]]
+path = "VC98/Include/SVRAPI.H"
+media = "VC98/INCLUDE/SVRAPI.H"
+size = 47014
+sha256 = "232293d8001ff76477b3351deab92ca75fba5d2e9a4b289927aa75737678dc72"
+
+[[files]]
+path = "VC98/Include/SYNCDTCT.H"
+media = "VC98/INCLUDE/SYNCDTCT.H"
+size = 6618
+sha256 = "2af62c51e7c4b5ea46ec73c522955a751ee10ed92e6f32500e88ef9e347c7675"
+
+[[files]]
+path = "VC98/Include/SYS/LOCKING.H"
+media = "VC98/INCLUDE/SYS/LOCKING.H"
+size = 1012
+sha256 = "55d316c6b228a335ac6e4a8e549c1fb053f4b6f91436393786ab19440c876437"
+
+[[files]]
+path = "VC98/Include/SYS/STAT.H"
+media = "VC98/INCLUDE/SYS/STAT.H"
+size = 4205
+sha256 = "f9c2c3eef024193f6c8412fc5cb8c4b7e9b005572ff3af539f39ed3068401ec2"
+
+[[files]]
+path = "VC98/Include/SYS/TIMEB.H"
+media = "VC98/INCLUDE/SYS/TIMEB.H"
+size = 1943
+sha256 = "1431117ad195d2a83a5a1eb4d1c3efebc1a234e689c4ecb5187f9cb6cecc771c"
+
+[[files]]
+path = "VC98/Include/SYS/TYPES.H"
+media = "VC98/INCLUDE/SYS/TYPES.H"
+size = 1344
+sha256 = "08880bbc499d6e453f4a369cc42267c90ea5b9b0401e7f2f1782979d85bc9bb8"
+
+[[files]]
+path = "VC98/Include/SYS/UTIME.H"
+media = "VC98/INCLUDE/SYS/UTIME.H"
+size = 2504
+sha256 = "8f887c4cc54789280e4dd662f7054b5ee08b4145736545b6dfca74e9229799ee"
+
+[[files]]
+path = "VC98/Include/TAGNAMES.H"
+media = "VC98/INCLUDE/TAGNAMES.H"
+size = 7899
+sha256 = "5e9c11acf7d708735c261c24a0efe9f111b0c6866309239a7ae379611c154501"
+
+[[files]]
+path = "VC98/Include/TAPI.H"
+media = "VC98/INCLUDE/TAPI.H"
+size = 150481
+sha256 = "e2cebad3ce771a064249d91441621c77cb28085c218dbda3ac0be7ed37ed23b6"
+
+[[files]]
+path = "VC98/Include/TAPI3.H"
+media = "VC98/INCLUDE/TAPI3.H"
+size = 246937
+sha256 = "bc9da1bd169fc308363682cc2aafed0ac61ee93d4ff6475e3cffdfcff2de8bfa"
+
+[[files]]
+path = "VC98/Include/TCHAR.H"
+media = "VC98/INCLUDE/TCHAR.H"
+size = 27914
+sha256 = "34e87ce1e3bfad20a800c15780bca1bc0e6b35e25e857d4cf397d8c46b2a95e4"
+
+[[files]]
+path = "VC98/Include/THEME.H"
+media = "VC98/INCLUDE/THEME.H"
+size = 2458
+sha256 = "889957ff3f01655bd82fd5c6f1b04a40583e9abc1701f4fb5ba88b635d6338b2"
+
+[[files]]
+path = "VC98/Include/TIME.H"
+media = "VC98/INCLUDE/TIME.H"
+size = 5018
+sha256 = "faa16c2cc0304520fb51b25522d322df4f8356133accfdbe0cc3c8b8a4eeb9d7"
+
+[[files]]
+path = "VC98/Include/TIMESLOT.H"
+media = "VC98/INCLUDE/TIMESLOT.H"
+size = 7551
+sha256 = "06d1f79af5738af2af399913281d156b5c3ceb50bb9f6027a89be8b6d297b126"
+
+[[files]]
+path = "VC98/Include/TLHELP32.H"
+media = "VC98/INCLUDE/TLHELP32.H"
+size = 8669
+sha256 = "271431991e1b7459f849f9cee33cf1dafb19f4fb10ab0d80e907bac6061a71f5"
+
+[[files]]
+path = "VC98/Include/TNEF.H"
+media = "VC98/INCLUDE/TNEF.H"
+size = 14111
+sha256 = "e8f396815d6c9df830342fc758e5a398046521364236005568a9c744cef7889c"
+
+[[files]]
+path = "VC98/Include/TPSTART.H"
+media = "VC98/INCLUDE/TPSTART.H"
+size = 442
+sha256 = "e664a93dd32b1e683123b1576bceac96cb46b3daacd7b39d39edb6df00e9a225"
+
+[[files]]
+path = "VC98/Include/TRACE.H"
+media = "VC98/INCLUDE/TRACE.H"
+size = 24345
+sha256 = "16b2c1ed326f982313517cf593e80eb74025b49bd7c6016004a6daa7b5026ad2"
+
+[[files]]
+path = "VC98/Include/TRANSACT.H"
+media = "VC98/INCLUDE/TRANSACT.H"
+size = 26609
+sha256 = "6e3de06cefa3387de7d15e9bba884c3394997d9bba1223ba5b4bb2c351bc4758"
+
+[[files]]
+path = "VC98/Include/TRKCOM.H"
+media = "VC98/INCLUDE/TRKCOM.H"
+size = 19125
+sha256 = "15900b8438c000a867757ae2d2c38890cba1dec1e3468155adeac43b3d4bc3e6"
+
+[[files]]
+path = "VC98/Include/TRKCOM.IDL"
+media = "VC98/INCLUDE/TRKCOM.IDL"
+size = 4910
+sha256 = "e958eda6bfbc139b9ea98d1bf3dfc5565d3d220849a8ed8ba50c25845bd9a3c9"
+
+[[files]]
+path = "VC98/Include/TRNSDT.H"
+media = "VC98/INCLUDE/TRNSDT.H"
+size = 2292
+sha256 = "ee6aa10ca2d63d456e72384fe272793138f81a43d00f621a4e3f159842ef8c82"
+
+[[files]]
+path = "VC98/Include/TSPI.H"
+media = "VC98/INCLUDE/TSPI.H"
+size = 41575
+sha256 = "30b1a40641b373c8a7c1e4ac45ef2d0189022c0d67c218065941573656f3517b"
+
+[[files]]
+path = "VC98/Include/TSS.H"
+media = "VC98/INCLUDE/TSS.H"
+size = 45443
+sha256 = "16272fd9f1ab19d7e8f949fc65c8290c422c988d592a7ed1ef5462609d394dc1"
+
+[[files]]
+path = "VC98/Include/TSSADMIN.ODL"
+media = "VC98/INCLUDE/TSSADMIN.ODL"
+size = 5070
+sha256 = "27d028b1179c249a5d98145ed5ebaab65b62d22e9b29ef704db32ed61633f628"
+
+[[files]]
+path = "VC98/Include/TSSQSEC.H"
+media = "VC98/INCLUDE/TSSQSEC.H"
+size = 488
+sha256 = "6af33af72340e2608d9fbb5c4b891fcf474a66214d7e660cb2e72b755c6b1ab2"
+
+[[files]]
+path = "VC98/Include/TSSUTIL.H"
+media = "VC98/INCLUDE/TSSUTIL.H"
+size = 4732
+sha256 = "82467678290dc53a8ca866e90f46776f10efd4ba6f3c1036414c396b3ce84cd2"
+
+[[files]]
+path = "VC98/Include/TVDISP.H"
+media = "VC98/INCLUDE/TVDISP.H"
+size = 2278
+sha256 = "74ff136f82f7556a664fea6874265f4a28e1643271d54ad23c7e9740b27be126"
+
+[[files]]
+path = "VC98/Include/TVDISP.ODL"
+media = "VC98/INCLUDE/TVDISP.ODL"
+size = 3802
+sha256 = "af628d793968473c97b32bb47bdcb1fe7c8b723b661aafaf39366875d9216a3f"
+
+[[files]]
+path = "VC98/Include/TVDISPID.H"
+media = "VC98/INCLUDE/TVDISPID.H"
+size = 2109
+sha256 = "35bd44893e06d9fcbd07d8793f3db4668cdb4cd65f7bfd02acca35e95a764a94"
+
+[[files]]
+path = "VC98/Include/TXCOORD.H"
+media = "VC98/INCLUDE/TXCOORD.H"
+size = 37460
+sha256 = "8c86928c399755220e61781d1b40b00070060eff7978e196f00d652a5672a711"
+
+[[files]]
+path = "VC98/Include/TXCTX.H"
+media = "VC98/INCLUDE/TXCTX.H"
+size = 14133
+sha256 = "6b92f135d192295067afba41c7f7d7948d116551045f3379859f776f6487597f"
+
+[[files]]
+path = "VC98/Include/TXDTC.H"
+media = "VC98/INCLUDE/TXDTC.H"
+size = 166686
+sha256 = "ea9ba917f424dbd1e210ae8ba89afa9ea97debf43d44a7df07cf3fe7c0c0c5f0"
+
+[[files]]
+path = "VC98/Include/TYPEINFO"
+media = "VC98/INCLUDE/TYPEINFO"
+size = 2793
+sha256 = "cbe1ccc8ca0db96a2a36bd94868d4b0d63ef1572bf90eca76f5194a9552202f7"
+
+[[files]]
+path = "VC98/Include/TYPEINFO.H"
+media = "VC98/INCLUDE/TYPEINFO.H"
+size = 1951
+sha256 = "d2d48ca95ab24363a5d9380729f6944bb47dfe1a14a20318b57dedd78663d379"
+
+[[files]]
+path = "VC98/Include/UASTRFNC.H"
+media = "VC98/INCLUDE/UASTRFNC.H"
+size = 2291
+sha256 = "30bfbb294860feefb6659abe42841bc3aa7c9f7d9abc0e809de530db50b7752d"
+
+[[files]]
+path = "VC98/Include/UNKNWN.H"
+media = "VC98/INCLUDE/UNKNWN.H"
+size = 10022
+sha256 = "0f41ecfa2a05173b4f601b567f78982d092c5b63b9830c1a9cedb8608fc5f74e"
+
+[[files]]
+path = "VC98/Include/UNKNWN.IDL"
+media = "VC98/INCLUDE/UNKNWN.IDL"
+size = 1997
+sha256 = "00903894570079ef5733c14d5dcd76aaf4d2e516fc1fa4f735ccf30194e2643b"
+
+[[files]]
+path = "VC98/Include/URLHIST.H"
+media = "VC98/INCLUDE/URLHIST.H"
+size = 25963
+sha256 = "be5b2f9c7e1b59faa96d4dde0291a8970a3f14446355bc3721cc04a2154225e9"
+
+[[files]]
+path = "VC98/Include/URLHIST.IDL"
+media = "VC98/INCLUDE/URLHIST.IDL"
+size = 5618
+sha256 = "038592e4beb5bb67bfdabfd9d47c4049f8f6b0684196d238bf788a2e1b66ff3c"
+
+[[files]]
+path = "VC98/Include/URLHLINK.H"
+media = "VC98/INCLUDE/URLHLINK.H"
+size = 89
+sha256 = "37fb0d178a2a1e10cfda3cf9b85512d47591b7367f02863b29cd4bc8e0b84df9"
+
+[[files]]
+path = "VC98/Include/URLMON.H"
+media = "VC98/INCLUDE/URLMON.H"
+size = 229204
+sha256 = "6e189b2f215a273b15fe817b63adc05bea7f4d494e1d9bf5de0543f4429d4b70"
+
+[[files]]
+path = "VC98/Include/URLMON.IDL"
+media = "VC98/INCLUDE/URLMON.IDL"
+size = 103970
+sha256 = "5c39779e0fe2d58c038a614056bef9aa959d39aeafcb1bb1142dc514a0fb586f"
+
+[[files]]
+path = "VC98/Include/USE_ANSI.H"
+media = "VC98/INCLUDE/USE_ANSI.H"
+size = 863
+sha256 = "7b0153eee5153120a5d61c9585f9581dc1664f1fe3b44d28730da381f10f390c"
+
+[[files]]
+path = "VC98/Include/USEOLDIO.H"
+media = "VC98/INCLUDE/USEOLDIO.H"
+size = 1078
+sha256 = "f65dbe281e61a14a27b210e913f9e8090bac8830fda95c5da7aad584d9cef746"
+
+[[files]]
+path = "VC98/Include/USER.ODL"
+media = "VC98/INCLUDE/USER.ODL"
+size = 4021
+sha256 = "250e78ca5f0cfd67ed4aa07522b11327a4a1a3a1f61dddce9d8227ac778030cd"
+
+[[files]]
+path = "VC98/Include/UTASSERT.H"
+media = "VC98/INCLUDE/UTASSERT.H"
+size = 3022
+sha256 = "d43c374cb08021908007420cb3ee6b0df912c445860747d6379a167b93a609d0"
+
+[[files]]
+path = "VC98/Include/UTIL.H"
+media = "VC98/INCLUDE/UTIL.H"
+size = 3174
+sha256 = "0bc82d0b643cab516aa65d7cde3f028537f5b65d02f169baee095019a25eafca"
+
+[[files]]
+path = "VC98/Include/UTILITY"
+media = "VC98/INCLUDE/UTILITY"
+size = 11527
+sha256 = "3f4388c896c56906ee84edc41aa9fb62bc0540a1ff6ba63a33daef7dd3e29d04"
+
+[[files]]
+path = "VC98/Include/UTLIST.H"
+media = "VC98/INCLUDE/UTLIST.H"
+size = 64863
+sha256 = "098065d510cceba35b2716fbb189074e2539e214645aa15059c6e37a003e2bde"
+
+[[files]]
+path = "VC98/Include/UTSEM.H"
+media = "VC98/INCLUDE/UTSEM.H"
+size = 24186
+sha256 = "51d78a95a32f4f2078757049b7bdbc2d80cc776ba19d702aefe6bfd8ca84edd3"
+
+[[files]]
+path = "VC98/Include/UUIDS.H"
+media = "VC98/INCLUDE/UUIDS.H"
+size = 44013
+sha256 = "c60cbf7ac04f1003d8c285d654fb84cab5d5776e27651b2403d844d280f1cd42"
+
+[[files]]
+path = "VC98/Include/VALARRAY"
+media = "VC98/INCLUDE/VALARRAY"
+size = 29957
+sha256 = "670571b3eb726dd4f9405756d61f3602cae1a1e6a2adc54b46705b707f8046d7"
+
+[[files]]
+path = "VC98/Include/VARARGS.H"
+media = "VC98/INCLUDE/VARARGS.H"
+size = 4745
+sha256 = "3477b445f1cca8745e323426b34241b772b6511e9bb55531dab9c42e5acb02e7"
+
+[[files]]
+path = "VC98/Include/VARIANT.H"
+media = "VC98/INCLUDE/VARIANT.H"
+size = 435
+sha256 = "5270df9883af2cb2ca891af2f48f59dd6a333625b77b02c51b19d4216e3acf3b"
+
+[[files]]
+path = "VC98/Include/VBSQL.BAS"
+media = "VC98/INCLUDE/VBSQL.BAS"
+size = 27521
+sha256 = "6eddbf06fb3e0a6a0631f001e047ee02a8f5b85ffbb5415effce68aaab13d533"
+
+[[files]]
+path = "VC98/Include/VBSQL.BI"
+media = "VC98/INCLUDE/VBSQL.BI"
+size = 27740
+sha256 = "466b10ea3a928f6c3df200f0ab4ed5bc20da4d3649ae32633869da71ea5584a0"
+
+[[files]]
+path = "VC98/Include/VCR.H"
+media = "VC98/INCLUDE/VCR.H"
+size = 20052
+sha256 = "f2e74594dec21dbfc61fa26d7069cd7ec8d6b90abc8f930496a19d319a1ec3ed"
+
+[[files]]
+path = "VC98/Include/VDMDBG.H"
+media = "VC98/INCLUDE/VDMDBG.H"
+size = 19268
+sha256 = "dcba345827a3e9695428708a2902147fc0ced4152959f7b932bd8c53931f4f86"
+
+[[files]]
+path = "VC98/Include/VECTOR"
+media = "VC98/INCLUDE/VECTOR"
+size = 19015
+sha256 = "e0ffd217fc41ac8469e2642fa0bedefd445c392c7eb19ce9679a2fad8865ae80"
+
+[[files]]
+path = "VC98/Include/VER.H"
+media = "VC98/INCLUDE/VER.H"
+size = 113
+sha256 = "9d2defe156d1bbaca2f93fd28a10d54ce9ca371da5bd74bd444b2408b49d4283"
+
+[[files]]
+path = "VC98/Include/VERFILE"
+media = "VC98/INCLUDE/VERFILE"
+size = 187
+sha256 = "9d56036ca57ca495272afeb732f585fca9cd18c729059d4c1777dd87a2d3d151"
+
+[[files]]
+path = "VC98/Include/VERINFO.H"
+media = "VC98/INCLUDE/VERINFO.H"
+size = 1352
+sha256 = "a46e7e62d28b799950b4dcb2d911a1323efa8e861a49bb4f019e4fe7d38debcd"
+
+[[files]]
+path = "VC98/Include/VERINFO.VER"
+media = "VC98/INCLUDE/VERINFO.VER"
+size = 1942
+sha256 = "d8a8b0790baa4ea4e64b66ebfab1888eaf33eee316f244f735c23697ca36fd20"
+
+[[files]]
+path = "VC98/Include/VERSION.H"
+media = "VC98/INCLUDE/VERSION.H"
+size = 99
+sha256 = "e8f24aa776c726df31525d7f295732194a9075fe8c554f03c1e19273fe9aa72f"
+
+[[files]]
+path = "VC98/Include/VFW.H"
+media = "VC98/INCLUDE/VFW.H"
+size = 139516
+sha256 = "1e0bb8cbed136fcf8e8a22ffc3928b5e6d97842b86b3f55db9e6760a7cb0ae88"
+
+[[files]]
+path = "VC98/Include/VFWMSGS.H"
+media = "VC98/INCLUDE/VFWMSGS.H"
+size = 24888
+sha256 = "b4c4313a1ee3832f2e27d0c5a5fbe4ddba954b6622dde729334d4e41a93ed606"
+
+[[files]]
+path = "VC98/Include/VIDSVR.ODL"
+media = "VC98/INCLUDE/VIDSVR.ODL"
+size = 36211
+sha256 = "dbe82974666f4cc773a3db256a152d862be7bbe9520c792c3e263b4b3510e70f"
+
+[[files]]
+path = "VC98/Include/VIDTYPES.H"
+media = "VC98/INCLUDE/VIDTYPES.H"
+size = 37216
+sha256 = "fd9018e6b5b66c51b5029c6dc82662ca348738331d078147d936670c9f3aaec8"
+
+[[files]]
+path = "VC98/Include/VPCONFIG.H"
+media = "VC98/INCLUDE/VPCONFIG.H"
+size = 4462
+sha256 = "23e04cfd0243b5ef83d228b3bbcbbb0e8c9fd50d162cc0cfd3ab724e24118a9b"
+
+[[files]]
+path = "VC98/Include/VPNOTIFY.H"
+media = "VC98/INCLUDE/VPNOTIFY.H"
+size = 2079
+sha256 = "251afaf1d88d5a4db131d993e3d14176a6d53d910eceebd694b7b02494d75df5"
+
+[[files]]
+path = "VC98/Include/VPTYPE.H"
+media = "VC98/INCLUDE/VPTYPE.H"
+size = 2684
+sha256 = "c2a6cad52ea328280458624a83b58f18d493f3f2e4406828c9fd4ddf1e76bafb"
+
+[[files]]
+path = "VC98/Include/VSOF.H"
+media = "VC98/INCLUDE/VSOF.H"
+size = 3908
+sha256 = "dc8835a3145f6bec97e420165bc8ab8b00d9965facd9e5057bc527b1cff46e06"
+
+[[files]]
+path = "VC98/Include/VSOP.H"
+media = "VC98/INCLUDE/VSOP.H"
+size = 4725
+sha256 = "8ed2d05f2c0c4691cb8e253a42eb87570d2a48e84dc947281a7d44104d43681f"
+
+[[files]]
+path = "VC98/Include/VSOPCSID.H"
+media = "VC98/INCLUDE/VSOPCSID.H"
+size = 690
+sha256 = "1ccc959e9d46833cdfbe6ca7c95ccf91a5706969f1b809242558e4910ac8234a"
+
+[[files]]
+path = "VC98/Include/W32CHICO.MK"
+media = "VC98/INCLUDE/W32CHICO.MK"
+size = 26
+sha256 = "755a060653d2ba2775384bad070ab25840517555132a76b4fa838fc1ffa6a518"
+
+[[files]]
+path = "VC98/Include/W32SUT.H"
+media = "VC98/INCLUDE/W32SUT.H"
+size = 1852
+sha256 = "e4f099b42d54b0ecb90d8bef4f2ecf86ab7465a0bcddc9a1e309a9d93dd56a29"
+
+[[files]]
+path = "VC98/Include/WAB.H"
+media = "VC98/INCLUDE/WAB.H"
+size = 252
+sha256 = "eaa1769b4ca4f88c61a79f0e443e568c909cdff27464d8ce8132e7ff6a6a4734"
+
+[[files]]
+path = "VC98/Include/WABAPI.H"
+media = "VC98/INCLUDE/WABAPI.H"
+size = 7229
+sha256 = "99f8263ae187a19a58d4fd08d7824d6a5a8155b9ae93ea0dc63a00779b3f0b37"
+
+[[files]]
+path = "VC98/Include/WABCODE.H"
+media = "VC98/INCLUDE/WABCODE.H"
+size = 8886
+sha256 = "e5314569243dcf577c45f6b405bca5437b8aea39d0368342a28b400e49f7bfd6"
+
+[[files]]
+path = "VC98/Include/WABDEFS.H"
+media = "VC98/INCLUDE/WABDEFS.H"
+size = 103514
+sha256 = "5c1c251115f91fcc47512988ba096380d4f7b1ac713e3e1c889d620873ea08bc"
+
+[[files]]
+path = "VC98/Include/WABIAB.H"
+media = "VC98/INCLUDE/WABIAB.H"
+size = 4643
+sha256 = "e90807574e5cf55a09b5f8a87983e06dc946af0b5593f0a4b1cf60c7a3b517cf"
+
+[[files]]
+path = "VC98/Include/WABMEM.H"
+media = "VC98/INCLUDE/WABMEM.H"
+size = 1114
+sha256 = "6881e04e912e9ff9a84a6adff870fa5a98eda139424c0131e6451ea76857116b"
+
+[[files]]
+path = "VC98/Include/WABNOT.H"
+media = "VC98/INCLUDE/WABNOT.H"
+size = 2369
+sha256 = "ef32b2cd87d9d612b74db18eda8ad6bd36d8a9c4561ba55b138ae582f22b3f1a"
+
+[[files]]
+path = "VC98/Include/WABTAGS.H"
+media = "VC98/INCLUDE/WABTAGS.H"
+size = 33174
+sha256 = "9e304f4f0c8cc173b5e497e2711fee2cbea0ca2fbff65e680efcc1c84e0ff539"
+
+[[files]]
+path = "VC98/Include/WABUTIL.H"
+media = "VC98/INCLUDE/WABUTIL.H"
+size = 24736
+sha256 = "3bc6c3a63bbbd287c1122bed62920acaf7145c1aa7c8d71f9eee7935e7dd18f8"
+
+[[files]]
+path = "VC98/Include/WCHAR.H"
+media = "VC98/INCLUDE/WCHAR.H"
+size = 23078
+sha256 = "08223a2784c3292f347db9e6d12280506d42f9516fcd90172fc4c41073735220"
+
+[[files]]
+path = "VC98/Include/WCTYPE.H"
+media = "VC98/INCLUDE/WCTYPE.H"
+size = 6220
+sha256 = "da5d718a22708d1de08a120f190edb80db6dc432a2d11db0dc0bc048961585a6"
+
+[[files]]
+path = "VC98/Include/WDBGEXTS.H"
+media = "VC98/INCLUDE/WDBGEXTS.H"
+size = 15558
+sha256 = "a5f7aeb5e9ad8c7b99f4dbb6219593c09c8b52e73c809c8d9e34c51612403682"
+
+[[files]]
+path = "VC98/Include/WFEXT.H"
+media = "VC98/INCLUDE/WFEXT.H"
+size = 6527
+sha256 = "365ab13c46550cb0f32fbf7d008821166ba8be870764d90e974f1a484bdabf5e"
+
+[[files]]
+path = "VC98/Include/WIN32.MAK"
+media = "VC98/INCLUDE/WIN32.MAK"
+size = 15716
+sha256 = "6ecaee372de6ebb22515fac1a7d627777e44e03932ec14cb3cf258543bb156f8"
+
+[[files]]
+path = "VC98/Include/WINABLE.H"
+media = "VC98/INCLUDE/WINABLE.H"
+size = 16929
+sha256 = "f06dc067a1182bd977397d0f92e1415001a0f455ca846e4ce06f62a17ff491ca"
+
+[[files]]
+path = "VC98/Include/WINAPPC.H"
+media = "VC98/INCLUDE/WINAPPC.H"
+size = 98100
+sha256 = "f72f3d266cf7a2966da7e49a67e9befec458cde9c9e2908b2b0ae07f966f1177"
+
+[[files]]
+path = "VC98/Include/WINBASE.H"
+media = "VC98/INCLUDE/WINBASE.H"
+size = 173538
+sha256 = "471f8dabf3a232c1b1e43b43585a5bb9201c322f9347d26f3647e046fdc2734f"
+
+[[files]]
+path = "VC98/Include/WINCON.H"
+media = "VC98/INCLUDE/WINCON.H"
+size = 15763
+sha256 = "e7acf9c37b4f9d994d26d721dd7c19c5ceb76e09a368348e2f197f4a1842d0bb"
+
+[[files]]
+path = "VC98/Include/WINCPIC.H"
+media = "VC98/INCLUDE/WINCPIC.H"
+size = 36479
+sha256 = "f31ea8fd8f690617ce9df11d8c169cdb50b2e7d697145d6d0808994ff819f8ee"
+
+[[files]]
+path = "VC98/Include/WINCRYPT.H"
+media = "VC98/INCLUDE/WINCRYPT.H"
+size = 320885
+sha256 = "f132344247a1a8971b219eed8f6d6e829702ff966b3cc9f108a4fdf3ca44e6e8"
+
+[[files]]
+path = "VC98/Include/WINCSV.H"
+media = "VC98/INCLUDE/WINCSV.H"
+size = 23814
+sha256 = "20bc0dd0609ff27860400992304106e0ff3fe8024a90c8a016930cb5a50d1dac"
+
+[[files]]
+path = "VC98/Include/WINDEF.H"
+media = "VC98/INCLUDE/WINDEF.H"
+size = 8635
+sha256 = "5537da6a17db7deccfca932f962fb3259e5c5ae3316b16ec1c589e342bbd0265"
+
+[[files]]
+path = "VC98/Include/WINDOWS.H"
+media = "VC98/INCLUDE/WINDOWS.H"
+size = 7085
+sha256 = "c781fd033206022fbdc69cda4c3e39ad1e1d61ed8a8ffea3260cce078480e9ce"
+
+[[files]]
+path = "VC98/Include/WINDOWSX.H"
+media = "VC98/INCLUDE/WINDOWSX.H"
+size = 73884
+sha256 = "627e5ca226da0ee269df1e894e210716ad6735f28fd3571c308e937a7bf3eb23"
+
+[[files]]
+path = "VC98/Include/WINDOWSX.H16"
+media = "VC98/INCLUDE/WINDOWSX.H16"
+size = 68711
+sha256 = "c3a35c53c9439e6c68ac4b2ac5a790595b820f8a13e69cc04a3d5cf0f454bf07"
+
+[[files]]
+path = "VC98/Include/WINERROR.H"
+media = "VC98/INCLUDE/WINERROR.H"
+size = 271824
+sha256 = "9529246760c1cb8abf0915822b2333a60ddcfbcf6dfdfa9aa5e80739d71f108c"
+
+[[files]]
+path = "VC98/Include/WINGDI.H"
+media = "VC98/INCLUDE/WINGDI.H"
+size = 172522
+sha256 = "a90316aad1be96512eec3bb10d7e835441a5bf55660a4f3d94220bd0dda2c0a0"
+
+[[files]]
+path = "VC98/Include/WININET.H"
+media = "VC98/INCLUDE/WININET.H"
+size = 98895
+sha256 = "6aec2f5ef2cc7e3d7c334b3073893a68dd5e81ec3a25c949664819b7751a4034"
+
+[[files]]
+path = "VC98/Include/WINIOCTL.H"
+media = "VC98/INCLUDE/WINIOCTL.H"
+size = 86979
+sha256 = "c958f98a296ce836082f8aa94cc5d4a2e00eca1e42bd751103f9a28fae26cd30"
+
+[[files]]
+path = "VC98/Include/WINLDAP.H"
+media = "VC98/INCLUDE/WINLDAP.H"
+size = 86863
+sha256 = "d180a84afd15c923c4dc12bb9c45e421b613f9e8fc5161071b9c35b3b3314dff"
+
+[[files]]
+path = "VC98/Include/WINLUA.H"
+media = "VC98/INCLUDE/WINLUA.H"
+size = 39166
+sha256 = "ab41cb397a9419edea9c5241ccc8c3edbdd1cdd6c05e9535c16ae0b9047c46e1"
+
+[[files]]
+path = "VC98/Include/WINMGT.H"
+media = "VC98/INCLUDE/WINMGT.H"
+size = 103334
+sha256 = "ddb498a482bc3e632bb4c3b475ab5b6dc34bad96307c6b30d2c85785fea71791"
+
+[[files]]
+path = "VC98/Include/WINNETWK.H"
+media = "VC98/INCLUDE/WINNETWK.H"
+size = 22798
+sha256 = "e9ec8b00df82628fdf4dfdcf1eec9369021eab4a56e58be4ffe7e10e6bdbbc6f"
+
+[[files]]
+path = "VC98/Include/WINNLS.H"
+media = "VC98/INCLUDE/WINNLS.H"
+size = 48337
+sha256 = "e4550740e51adda204fdc1aecda2d77dbda48f7d60d5d7aabb20c6473c81a847"
+
+[[files]]
+path = "VC98/Include/WINNLS32.H"
+media = "VC98/INCLUDE/WINNLS32.H"
+size = 2127
+sha256 = "6b8563fb7d8ec498cee791d3d67ae9a309e24f52f397765a57200fa4b2b8b44a"
+
+[[files]]
+path = "VC98/Include/WINNT.H"
+media = "VC98/INCLUDE/WINNT.H"
+size = 252068
+sha256 = "e28e73d3ef7d18faa91135cf1503e216ce8e0cb24ada6c5b69aabd536cea3ac0"
+
+[[files]]
+path = "VC98/Include/WINNT.RH"
+media = "VC98/INCLUDE/WINNT.RH"
+size = 10335
+sha256 = "78644bc27bf9abf60a52bec6d18ab9117db35bc2eaf49b96910e8ad4d0e2997b"
+
+[[files]]
+path = "VC98/Include/WINPERF.H"
+media = "VC98/INCLUDE/WINPERF.H"
+size = 28649
+sha256 = "399b6dcf525737d691251bd9561ca32293b376861069df0ed220976f84fa1d7b"
+
+[[files]]
+path = "VC98/Include/WINREG.H"
+media = "VC98/INCLUDE/WINREG.H"
+size = 14486
+sha256 = "32e447a78af36456f7d439935fca064595eb07197100ff03f2184412a7057dd1"
+
+[[files]]
+path = "VC98/Include/WINRES.H"
+media = "VC98/INCLUDE/WINRES.H"
+size = 1151
+sha256 = "e3bb99dea5759d68acaf1cfa8996144685f86503c7db12905f01dc43dda59fc1"
+
+[[files]]
+path = "VC98/Include/WINRESRC.H"
+media = "VC98/INCLUDE/WINRESRC.H"
+size = 459
+sha256 = "4aaf3a27bcfef7a44c205b532ded43d0d9da4e334e5f2d378bfde703c4532662"
+
+[[files]]
+path = "VC98/Include/WINRUI.H"
+media = "VC98/INCLUDE/WINRUI.H"
+size = 267
+sha256 = "341315b61fcc42fb50007ae5d95abf016f8871d1a43474d8f94cbd62a35b1425"
+
+[[files]]
+path = "VC98/Include/WINSCARD.H"
+media = "VC98/INCLUDE/WINSCARD.H"
+size = 25419
+sha256 = "8d2b03d70d8addae40a3694b7252669e8e73eecda82baf32d3e3c5a24cd58be5"
+
+[[files]]
+path = "VC98/Include/WINSLI.H"
+media = "VC98/INCLUDE/WINSLI.H"
+size = 267
+sha256 = "341315b61fcc42fb50007ae5d95abf016f8871d1a43474d8f94cbd62a35b1425"
+
+[[files]]
+path = "VC98/Include/WINSMCRD.H"
+media = "VC98/INCLUDE/WINSMCRD.H"
+size = 12412
+sha256 = "26ff27345ed6d60c5b4d60bf4ed1adf7a0052452871f422a06c498a52ffd8c8a"
+
+[[files]]
+path = "VC98/Include/WINSNMP.H"
+media = "VC98/INCLUDE/WINSNMP.H"
+size = 21630
+sha256 = "ab03e0532cc499773c942edc35fb3b08aad12719430abf76bd1568dfc0eaa0aa"
+
+[[files]]
+path = "VC98/Include/WINSOCK.H"
+media = "VC98/INCLUDE/WINSOCK.H"
+size = 33608
+sha256 = "e2af4b07ff7775c0288d22c8a9239be8b1fa9d7b2ff5e1086ba5273ffbe24e93"
+
+[[files]]
+path = "VC98/Include/WINSOCK2.H"
+media = "VC98/INCLUDE/WINSOCK2.H"
+size = 95993
+sha256 = "b7d85e5291f3a281b556c6018196723f267b64c4ea64156ab36c1f49cee48ba9"
+
+[[files]]
+path = "VC98/Include/WINSPOOL.H"
+media = "VC98/INCLUDE/WINSPOOL.H"
+size = 65179
+sha256 = "5268385422d80d743bb956a14c14ad942750d36e3e5a76f274d1cfc2dfa2d6ea"
+
+[[files]]
+path = "VC98/Include/WINSVC.H"
+media = "VC98/INCLUDE/WINSVC.H"
+size = 22408
+sha256 = "71c0cf73769b67bf111d61b4d3c866b9427b5f259cf8d67f71f46e90850e9163"
+
+[[files]]
+path = "VC98/Include/WINTRUST.H"
+media = "VC98/INCLUDE/WINTRUST.H"
+size = 29717
+sha256 = "395b3e5842f0863dd4fb95d032e623d28e49225b244fd637f9f8960e38c9dff2"
+
+[[files]]
+path = "VC98/Include/WINUSER.H"
+media = "VC98/INCLUDE/WINUSER.H"
+size = 237169
+sha256 = "dc068dc41145237e7fe8f144216ca29925b6f6797bf869a7e74d4d7ceb32e24c"
+
+[[files]]
+path = "VC98/Include/WINUSER.RH"
+media = "VC98/INCLUDE/WINUSER.RH"
+size = 41894
+sha256 = "762d794bd0108e4bb8b603d056cea51e7fb583c795c2bed646cbc3e7507491f8"
+
+[[files]]
+path = "VC98/Include/WINVER.H"
+media = "VC98/INCLUDE/WINVER.H"
+size = 9575
+sha256 = "365685b97e174721f8a798afd6ddd895bc7ba0e05843e24b35622e261a4a64b4"
+
+[[files]]
+path = "VC98/Include/WINWLX.H"
+media = "VC98/INCLUDE/WINWLX.H"
+size = 22768
+sha256 = "32760819b9f5dfc7e4a0ff6d999ff073634031986f6bd3d0bb81baf381c46af1"
+
+[[files]]
+path = "VC98/Include/WINWRAP.H"
+media = "VC98/INCLUDE/WINWRAP.H"
+size = 10282
+sha256 = "3e4cf9850766f53d0acc4644b6ecbf77d55757285279c1b4bfb825760e15727d"
+
+[[files]]
+path = "VC98/Include/WOWNT16.H"
+media = "VC98/INCLUDE/WOWNT16.H"
+size = 4454
+sha256 = "3158a3775a5d30da56748e2f5076fb36e862ecd5c82a128ef3853173e10f013e"
+
+[[files]]
+path = "VC98/Include/WOWNT32.H"
+media = "VC98/INCLUDE/WOWNT32.H"
+size = 9741
+sha256 = "c909cd49a6da022318cbcd86fd403980d4563bdb50191db205f4d37bba814b52"
+
+[[files]]
+path = "VC98/Include/WPAPI.H"
+media = "VC98/INCLUDE/WPAPI.H"
+size = 4668
+sha256 = "741c0afe26dd69e964615745a559c0896dda491a5da26eb2965537e86d63f634"
+
+[[files]]
+path = "VC98/Include/WPAPIMSG.H"
+media = "VC98/INCLUDE/WPAPIMSG.H"
+size = 6831
+sha256 = "db0ddb94ccde4b4de142bc96f01df247db2f1941a018f60399feeea59fee6365"
+
+[[files]]
+path = "VC98/Include/WPCRSMSG.H"
+media = "VC98/INCLUDE/WPCRSMSG.H"
+size = 3070
+sha256 = "90b952345e805aa1e04e2f138ad81cca7942577a4a8a5f6e7cc5e113a0dcd151"
+
+[[files]]
+path = "VC98/Include/WPFTPMSG.H"
+media = "VC98/INCLUDE/WPFTPMSG.H"
+size = 1526
+sha256 = "b91a3b74565d1a3ddc74ac426e456e20c88548886fe58054fb411d49ed6bc5a9"
+
+[[files]]
+path = "VC98/Include/WPGUID.H"
+media = "VC98/INCLUDE/WPGUID.H"
+size = 800
+sha256 = "5251c55dccdb6979069a8d7fde0d81a96b01e72a6c1240c5f6ff5881fc5104af"
+
+[[files]]
+path = "VC98/Include/WPOBJ.H"
+media = "VC98/INCLUDE/WPOBJ.H"
+size = 2038
+sha256 = "333ca61cf0bec70b22bfa8cac9621210a267d4c7393208b12209951ddb13b9fa"
+
+[[files]]
+path = "VC98/Include/WPOBJ.IDL"
+media = "VC98/INCLUDE/WPOBJ.IDL"
+size = 1131
+sha256 = "3cbe50ee527d19c7720ad53c0274cb41cd96ef888f31d679dab308e18e6d8510"
+
+[[files]]
+path = "VC98/Include/WPPSTMSG.H"
+media = "VC98/INCLUDE/WPPSTMSG.H"
+size = 1731
+sha256 = "ae5054c909b059d888a13fe8d5223c074d4dd568c7210f1a7e45b9f9f39b7685"
+
+[[files]]
+path = "VC98/Include/WPSPI.H"
+media = "VC98/INCLUDE/WPSPI.H"
+size = 8411
+sha256 = "4087163e8fcd90ca2d6393919d423039d43022a46ee87c7ee3b8bb5abc76b1f8"
+
+[[files]]
+path = "VC98/Include/WPSPI.IDL"
+media = "VC98/INCLUDE/WPSPI.IDL"
+size = 2954
+sha256 = "8bb1c10782092fcc327720da73ad282c688fa68bc9e8051724de883ecb2bc562"
+
+[[files]]
+path = "VC98/Include/WPSPIHLP.H"
+media = "VC98/INCLUDE/WPSPIHLP.H"
+size = 2743
+sha256 = "bb004ffe431a42f320b6fa1dbc3ff0fb44bbbfa68df74e0dcc521a1ed2374784"
+
+[[files]]
+path = "VC98/Include/WPTYPES.H"
+media = "VC98/INCLUDE/WPTYPES.H"
+size = 1567
+sha256 = "8e2814b3c03e438e52f301ee90885a26efac8e1d1b03efb20686077c2782f5da"
+
+[[files]]
+path = "VC98/Include/WPWIZMSG.H"
+media = "VC98/INCLUDE/WPWIZMSG.H"
+size = 3272
+sha256 = "0c8a8426d079285aee42934cc934771c41d22b7d087340f4553bdd1a1c09504d"
+
+[[files]]
+path = "VC98/Include/WRPGUID.H"
+media = "VC98/INCLUDE/WRPGUID.H"
+size = 691
+sha256 = "2559a70d3615c4fec7a6489c1c93ec42a3d25530172f0420ec55989b288685f0"
+
+[[files]]
+path = "VC98/Include/WS2ATM.H"
+media = "VC98/INCLUDE/WS2ATM.H"
+size = 16898
+sha256 = "9fb5561dd2cea7844dc218dbec63bc02e07911dd477491d38e63658761171bd6"
+
+[[files]]
+path = "VC98/Include/WS2DNET.H"
+media = "VC98/INCLUDE/WS2DNET.H"
+size = 6664
+sha256 = "55aac18b179eeb43d5a9014adc39b3ba72372d2caec53a6d9e22016d490d3c45"
+
+[[files]]
+path = "VC98/Include/WS2SPI.H"
+media = "VC98/INCLUDE/WS2SPI.H"
+size = 18950
+sha256 = "8b73f0e9cdfde735db50134ca45e850c3c4ab559656733b3a52a6e5f0e6b4805"
+
+[[files]]
+path = "VC98/Include/WS2TCPIP.H"
+media = "VC98/INCLUDE/WS2TCPIP.H"
+size = 4444
+sha256 = "b74112cf8fe92a9357e59064c0ca093e867c6b8accc683771de5829edb69b923"
+
+[[files]]
+path = "VC98/Include/WSHISOTP.H"
+media = "VC98/INCLUDE/WSHISOTP.H"
+size = 3352
+sha256 = "60b7254fcb460f5c0c439ce664ef0b35e96a7b61d3f59a212e18b7c87c3a4496"
+
+[[files]]
+path = "VC98/Include/WSIPX.H"
+media = "VC98/INCLUDE/WSIPX.H"
+size = 1941
+sha256 = "b10767f093281ac980ca615d592e7d1f579958f40a0394a35546f8303f7d0b8a"
+
+[[files]]
+path = "VC98/Include/WSNETBS.H"
+media = "VC98/INCLUDE/WSNETBS.H"
+size = 2254
+sha256 = "c043e3865154f6dc3f8714cb89bf63f89e16bc935ddf33c136d7291bb4fa89f8"
+
+[[files]]
+path = "VC98/Include/WSNWLINK.H"
+media = "VC98/INCLUDE/WSNWLINK.H"
+size = 9315
+sha256 = "051d1b4d5c5bf19d320f599b20ccd5b0b692fa9901359d8637de0f4f5043b083"
+
+[[files]]
+path = "VC98/Include/WSVNS.H"
+media = "VC98/INCLUDE/WSVNS.H"
+size = 1250
+sha256 = "91f5460cfe00002d66ebcce560aac8f7f4e81ff5bc25fda8bf2424a8940b4d9f"
+
+[[files]]
+path = "VC98/Include/WSVV.H"
+media = "VC98/INCLUDE/WSVV.H"
+size = 1590
+sha256 = "140bf06777704cb69870e01dced50cb48028f73af24410cd47bc25430a2e9db4"
+
+[[files]]
+path = "VC98/Include/WTYPES.H"
+media = "VC98/INCLUDE/WTYPES.H"
+size = 34421
+sha256 = "2adf3c4d3fae22ff0808d7ba40e54d6f19e1dc50a78af406c77536432f9160e7"
+
+[[files]]
+path = "VC98/Include/WTYPES.IDL"
+media = "VC98/INCLUDE/WTYPES.IDL"
+size = 45556
+sha256 = "0b2cd65c42a45bf6e9c0799a6ca1597f20dc5093d1df581bf37214fb8b7769fd"
+
+[[files]]
+path = "VC98/Include/XA.H"
+media = "VC98/INCLUDE/XA.H"
+size = 8346
+sha256 = "80627cfc660a54a6c03e983f2c33007e08ec066d3f37d24102033a6b232dbdf0"
+
+[[files]]
+path = "VC98/Include/XACTOMSG.H"
+media = "VC98/INCLUDE/XACTOMSG.H"
+size = 585
+sha256 = "290072484fad10f376ba094273b88f4109325952f023e887a88a278f3b70da06"
+
+[[files]]
+path = "VC98/Include/XCMC.H"
+media = "VC98/INCLUDE/XCMC.H"
+size = 14014
+sha256 = "9068beb3876fa065846839b1dd1a08db487aed683fad3d8155f323eb4268fc20"
+
+[[files]]
+path = "VC98/Include/XCMCEXT.H"
+media = "VC98/INCLUDE/XCMCEXT.H"
+size = 2726
+sha256 = "0a9da3e37be391fbe14301431db99459e3289fa17a4570033722f7b43e4d1897"
+
+[[files]]
+path = "VC98/Include/XCMCMSX2.H"
+media = "VC98/INCLUDE/XCMCMSX2.H"
+size = 1039
+sha256 = "93dbfddc6366d3ac27c5844e2879e4b01fb85e2968805232e10552fafe768561"
+
+[[files]]
+path = "VC98/Include/XCMCMSXT.H"
+media = "VC98/INCLUDE/XCMCMSXT.H"
+size = 1816
+sha256 = "f17ef835605487ac886678352e08a8c99b238c2ed1b123d58c825d8a7f3a2cf3"
+
+[[files]]
+path = "VC98/Include/XCOMPLEX"
+media = "VC98/INCLUDE/XCOMPLEX"
+size = 24651
+sha256 = "48c6b4345810a051b0bab687b39016850a6ff9c72b04810825bda8d33eea2a4b"
+
+[[files]]
+path = "VC98/Include/XIOSBASE"
+media = "VC98/INCLUDE/XIOSBASE"
+size = 6763
+sha256 = "4e47f1d5b218cc3cc77a08df859e2103f254ca10129575e59c1f47cd38c310a4"
+
+[[files]]
+path = "VC98/Include/XLOCALE"
+media = "VC98/INCLUDE/XLOCALE"
+size = 26380
+sha256 = "233e8bb556eb11ac2e63cf6b8889018c3f661924d86179ff8cf97e30c022988a"
+
+[[files]]
+path = "VC98/Include/XLOCINFO"
+media = "VC98/INCLUDE/XLOCINFO"
+size = 3022
+sha256 = "2e697f2c6d8a2300920e1dde3f1e6b020bbe203a536e0c237e253a984fb4208b"
+
+[[files]]
+path = "VC98/Include/XLOCINFO.H"
+media = "VC98/INCLUDE/XLOCINFO.H"
+size = 3103
+sha256 = "0064c2d4c63c9da8d2c06de893f985ee2351b2cd9559f76568c4e777ddfb844b"
+
+[[files]]
+path = "VC98/Include/XLOCMON"
+media = "VC98/INCLUDE/XLOCMON"
+size = 15500
+sha256 = "afcaed9127fd3a686d577c0bfe62d8556ad4906944692afe5da27e999cf571bd"
+
+[[files]]
+path = "VC98/Include/XLOCNUM"
+media = "VC98/INCLUDE/XLOCNUM"
+size = 21012
+sha256 = "f19a401646151767113e88685127914f034d2c33b4133233a2034f64408bc1cf"
+
+[[files]]
+path = "VC98/Include/XLOCTIME"
+media = "VC98/INCLUDE/XLOCTIME"
+size = 8430
+sha256 = "b1d22196d4cce4c5651ea10d15c842d5744331d113479f18e76fa9beac05b983"
+
+[[files]]
+path = "VC98/Include/XMEMORY"
+media = "VC98/INCLUDE/XMEMORY"
+size = 3314
+sha256 = "fbe7bc5c577f69d060ee6fabd2b2e12ffee64df133f0b40a8c5243a79555ec74"
+
+[[files]]
+path = "VC98/Include/XOLEHLP.H"
+media = "VC98/INCLUDE/XOLEHLP.H"
+size = 3174
+sha256 = "323c8caf19aa241d44dec4d73072c4d99b8a921a394b975554ce0e4a9add339e"
+
+[[files]]
+path = "VC98/Include/XSTDDEF"
+media = "VC98/INCLUDE/XSTDDEF"
+size = 1434
+sha256 = "61afbb92ca4342c23cddfe238b72e26bb8989a2b90a3d8646a68a4af64e9b7bf"
+
+[[files]]
+path = "VC98/Include/XSTRING"
+media = "VC98/INCLUDE/XSTRING"
+size = 19742
+sha256 = "e1d750aeaf53de39680732ebb00ba9df86b58e2c70e40cbbdf67485e5c75ac62"
+
+[[files]]
+path = "VC98/Include/XTREE"
+media = "VC98/INCLUDE/XTREE"
+size = 30673
+sha256 = "84c435c350d18783d6fb86ac61fbf257417548af54133a7922f2d5cb701c71fd"
+
+[[files]]
+path = "VC98/Include/XUTILITY"
+media = "VC98/INCLUDE/XUTILITY"
+size = 4123
+sha256 = "2852341948889d567f05d8342ae53563a5b687bb59466cde7fbd7770d9fe204d"
+
+[[files]]
+path = "VC98/Include/YMATH.H"
+media = "VC98/INCLUDE/YMATH.H"
+size = 1431
+sha256 = "7c72c9f0b147a330599bd96628d21c024510baf8b532330525d1495ab40f6407"
+
+[[files]]
+path = "VC98/Include/YVALS.H"
+media = "VC98/INCLUDE/YVALS.H"
+size = 2008
+sha256 = "773974b48dedc2d9b330982a0bb5ef166e8262104ba993b95e28b312db809c10"
+
+[[files]]
+path = "VC98/Include/ZMOUSE.H"
+media = "VC98/INCLUDE/ZMOUSE.H"
+size = 7305
+sha256 = "5431ce7744153788a7379c0c918f438d0b9331862b188b974508950fa4b26f4d"

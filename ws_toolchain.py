@@ -12,7 +12,7 @@ Install sources, all verified against the same hashes:
   - an archive or disc image (.zip, .7z, .iso; read with the Windows tar.exe/libarchive), also nested: a source of
     kind "container" names the member (e.g. a disc image inside a .7z) that holds the files.
 
-The game's environment module (game.toml [toolchain] environment: vc5_environment, vc6_environment) builds
+The game's environment module (game.toml [toolchain] environment: vc5_environment, vc6_environment, vc6_rtm_environment) builds
 PATH/INCLUDE/LIB from local/toolchains and runs the preflight: preflight(game), environment(game), run(game, tool, args).
 """
 import datetime
@@ -30,7 +30,7 @@ import ws_paths
 from vc5_environment import ToolchainError
 from ws_paths import ROOT, LOCAL, TOOLKIT
 
-ENVIRONMENTS = {'vc5': 'vc5_environment', 'vc6': 'vc6_environment'}
+ENVIRONMENTS = {'vc5': 'vc5_environment', 'vc6': 'vc6_environment', 'vc6-rtm': 'vc6_rtm_environment'}
 MANIFESTS = TOOLKIT / 'toolchains'
 TOOLCHAINS = LOCAL / 'toolchains'
 PACKS = LOCAL / 'packs'
@@ -87,7 +87,7 @@ def game_linker(game, *, probe=False):
     name, toolchain = spec(game)
     cid = name + '-period-qsort'
     if cid not in toolchain.get('components', []):
-        return {'component': {'vc5': 'vc5-rtm-compiler', 'vc6': 'vc6-compiler'}[name], 'path': 'link'}
+        return {'component': {'vc5': 'vc5-rtm-compiler', 'vc6': 'vc6-compiler', 'vc6-rtm': 'vc6-rtm-compiler'}[name], 'path': 'link'}
     import period_qsort as period
     data = component(cid)
     root = toolchain_root(data)

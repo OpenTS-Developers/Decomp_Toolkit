@@ -7,6 +7,10 @@ The pinned files are copied from that installation into `local/toolchains/vc6/` 
 ([manifests](../toolchains/)); `toolchain.json` `root` is relative to `local/toolchains`. None of CL, C1, C1XX, C2 or MSPDB60 matches
 any archaic-msvc VC6 repository (RTM, SP3–SP6); LINK and CVTRES match SP5/SP6, and 992 of 993 headers match SP3.
 
+`toolchain-rtm.json` pins the original release from the June 1998 disc: CL, C1, C1XX and C2 12.0.8168, LINK 6.0.8168, CVTRES 5.0.1720.
+A game selects it with `environment = "vc6-rtm"` and the `vc6-rtm-*` components. The Rich records of a linked image name its compiler: C++ build
+8168 with CVTRES 1720 is this release, 8447 with 1735 is the service pack. The object's own `@comp.id` symbol shows the same build number.
+
 Use `toolkit/vc5.ps1 -Check -Tool cl6` or `run_tool('cl6', ...)`. The shared launcher checks the pinned components, their x86 DLL imports
 and the SDK headers before starting a compiler. VC6 processes get VC6 include and runtime search paths.
 Dune links with VC5 RTM LINK through `vc5-period-qsort` and uses VC5 CRT/SDK libraries. The VQA compiler flags omit `/Gy` for LINK 5 compatibility.

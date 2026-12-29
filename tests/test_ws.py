@@ -109,7 +109,7 @@ class ToolchainManifests(unittest.TestCase):
 
     def test_period_linker_inputs_are_pack_files(self):
         import ws_toolchain as tc
-        for component in ('vc5-period-qsort', 'vc6-period-qsort'):
+        for component in ('vc5-period-qsort', 'vc6-period-qsort', 'vc6-rtm-period-qsort'):
             recipe = tc.component(component)
             pins = {}
             for cid in recipe['requires']:
@@ -119,10 +119,33 @@ class ToolchainManifests(unittest.TestCase):
             for row in recipe['inputs']:
                 self.assertEqual(pins[row['path']], row['sha256'])
 
+    def test_vc6_compiler_pins_are_pack_files(self):
+        import vc6_environment
+        import ws_toolchain as tc
+        for profile in vc6_environment.MANIFESTS:
+            manifest, root = vc6_environment.configuration(profile)
+            self.assertEqual(root.name, profile)
+            rows = {row['path'].casefold(): row['sha256'] for row in tc.component(profile + '-compiler')['files']}
+            self.assertEqual(rows, {row['path'].casefold(): row['sha256'] for row in manifest['components']})
+            self.assertEqual(len(tc.component(profile + '-headers')['files']), manifest['headers']['files'])
+
+    def test_vc6_release_selects_its_own_tools(self):
+        from unittest.mock import patch
+        import vc5_environment
+        import vc6_environment
+        import vc6_rtm_environment
+        for environment, folder in ((vc6_environment, 'vc6'), (vc6_rtm_environment, 'vc6-rtm')):
+            with patch.object(vc6_environment, 'environment', return_value={}) as prepared, \
+                    patch.object(vc5_environment.subprocess, 'run') as run:
+                run.return_value.returncode = 0
+                environment.run_tool('cl', ['/c'], ambient={})
+                self.assertEqual(prepared.call_args.kwargs['profile'], folder)
+                self.assertEqual(pathlib.Path(run.call_args.args[0][0]), vc5_environment.TOOLCHAINS.resolve() / folder / 'VC98/Bin/CL.EXE')
+
     def test_linker_dispatch(self):
         from unittest.mock import patch
         import ws_toolchain as tc
-        for environment in ('vc5', 'vc6'):
+        for environment in ('vc5', 'vc6', 'vc6-rtm'):
             with patch.object(tc, 'spec', return_value=(environment, {})), patch.object(tc, 'module') as module:
                 self.assertEqual(tc.game_linker('test')['path'], 'link')
                 run = module.return_value.run_tool

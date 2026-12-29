@@ -1,0 +1,25 @@
+schema = 1
+id = "vc6-rtm-period-qsort"
+toolchain = "vc6-rtm-period-qsort"
+description = "Original-release VC6 LINK with the period CRT equal-key ordering"
+generated = true
+recipe = 1
+requires = ["vc6-rtm-compiler", "vc6-rtm-headers", "vc6-rtm-build-tools", "vc6-rtm-sdk", "vc5-crt"]
+
+[[inputs]]
+path = "vc6-rtm/VC98/Bin/LINK.EXE"
+sha256 = "08d3a4c9701c8f6c871b2c48bd74d07422aa1f86e5d9a4ddb2c9bd6a88b857e7"
+
+[[inputs]]
+path = "vc5/DEVSTUDIO/VC/CRT/SRC/QSORT.C"
+sha256 = "37a22e1c956ec6ec8cc74c560866e48008960dce27bd7b47809094550729538a"
+
+[[files]]
+path = "LINK.EXE"
+size = 462901
+sha256 = "b9121fe30c06e9ec05315ff3a1e4a8428dccfa81a7cfeadcdaa4cc55b77a4dad"
+
+[[files]]
+path = "msvcrq.dll"
+size = 16384
+sha256 = "334d5ca351a1e33714d0e108fb35747f1ae9eaa523a3f4b57683ca5684f7cc30"

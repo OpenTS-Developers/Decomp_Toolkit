@@ -410,7 +410,7 @@ def default_temp(ambient):
     temp.mkdir(parents=True, exist_ok=True)
     return dict(os.environ if ambient is None else ambient, TEMP=str(temp), TMP=str(temp))
 
-def run_tool(tool, args, *, ambient=None, native_vc6=False, **kwargs):
+def run_tool(tool, args, *, ambient=None, native_vc6=None, **kwargs):
     if "env" in kwargs or "shell" in kwargs:
         raise ToolchainError("Use the shared toolchain environment; shell/env overrides are not supported")
     if ambient is None:
@@ -428,8 +428,8 @@ def run_tool(tool, args, *, ambient=None, native_vc6=False, **kwargs):
     kwargs.setdefault("creationflags", subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
     if native_vc6:
         import vc6_environment
-        env = vc6_environment.environment(ambient, tool=tool)
-        executable = vc6_environment.configuration()[1] / vc6_environment.TOOLS[tool.lower().removesuffix('.exe')]
+        env = vc6_environment.environment(ambient, tool=tool, profile=native_vc6)
+        executable = vc6_environment.configuration(native_vc6)[1] / vc6_environment.TOOLS[tool.lower().removesuffix('.exe')]
     else:
         env = environment(ambient, tool=tool)
         executable = tool_path(tool)
