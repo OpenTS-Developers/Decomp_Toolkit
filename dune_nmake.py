@@ -100,6 +100,8 @@ def compile_commands(log, source_root=SRC):
         command = argv(line)
         for argument in command[1:]:
             candidate = argument.split(',')[0].replace('\\', '/').removeprefix('./')
+            if '/recorded/code/' in candidate:
+                candidate = candidate.rsplit('/recorded/', 1)[1]
             if candidate in known:
                 if candidate in result:
                     raise ValueError('Multiple native compile commands for ' + candidate)

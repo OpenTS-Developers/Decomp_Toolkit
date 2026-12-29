@@ -58,6 +58,8 @@ def apply_variant(spec, variant):
             if 'tasm_flags' in settings:
                 settings['tasm_flags'].append('/D' + define)
         spec['resource_flags'].extend(['/d', define])
+    if 'line_paths' in variant:
+        spec['line_paths'] = variant['line_paths']
     link = variant.get('link', {})
     for key, value in link.items():
         if key == 'archive_sources':
@@ -204,6 +206,26 @@ def object_step(provider, spec, out, places, programs, extra=(), action='/c'):
             'digest': hashlib.sha256(command.encode()).hexdigest()}
 
 
+def recorded_source(source_root, output, item, paths):
+    """Keep the original file as the dependency and translate only the path in recorded #line directives."""
+    source = item['source']
+    if not paths or item['group'] != 'Game' or item['tool'] != 'cl':
+        return source
+    data = (source_root / source).read_bytes()
+    updated = data
+    for old, new in paths.items():
+        prefix = old.replace('\\', '\\\\').encode('ascii')
+        replacement = new.replace('\\', '\\\\').encode('ascii')
+        updated = re.sub(rb'(?m)^(#line [0-9]+ ")' + re.escape(prefix), lambda m: m[1] + replacement, updated)
+    if updated == data:
+        return source
+    copy = output / 'recorded' / source
+    copy.parent.mkdir(parents=True, exist_ok=True)
+    if not copy.exists() or copy.read_bytes() != updated:
+        copy.write_bytes(updated)
+    return Path(os.path.relpath(copy, source_root)).as_posix()
+
+
 def prepare(source_root, output, extra=None):
     """Write build.nmk into output. Returns (makefile, steps, providers); steps are keyed by object path below output.
     extra maps a source to added flags (worker experiments)."""
@@ -231,12 +253,19 @@ def prepare(source_root, output, extra=None):
             response = 'objects/' + item['object'][:-4] + '.rsp'
             vc6_build.write_changed(output / response, '\n'.join(defines) + '\n')
             added.append('@' + out + '\\' + win(response))
-        step = object_step(item, spec, out, places, programs, added)
+        source = recorded_source(source_root, output, item, spec.get('line_paths'))
+        settings = spec
+        if source != item['source']:
+            settings = dict(spec, game_flags=['/I' + win(PurePosixPath(item['source']).parent), *spec['game_flags']])
+        step = object_step(dict(item, source=source), settings, out, places, programs, added)
         if defines:
             step['digest'] = hashlib.sha256('\n'.join([step['command'], *defines]).encode()).hexdigest()
         step['source'] = str(source_root / item['source'])
         steps['objects\\' + win(item['object'])] = step
-        lines += [f'{step["target"]}: {win(item["source"])}', '\t' + step['command'], *([vc6_build.STRIP_SUFFIXES] if defines else []), '']
+        inputs = win(item['source'])
+        if source != item['source']:
+            inputs += ' ' + win(source)
+        lines += [f'{step["target"]}: {inputs}', '\t' + step['command'], *([vc6_build.STRIP_SUFFIXES] if defines else []), '']
     targets = lambda group: [s['target'] for s, p in zip(steps.values(), items) if p['group'] == group]
     sdk = []
     for entry in spec.get('import_libraries', []):

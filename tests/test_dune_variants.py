@@ -1,5 +1,6 @@
 """Dune patch adapters share source and keep the build and mapping local to the target."""
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -30,6 +31,33 @@ class DuneVariants(unittest.TestCase):
         self.assertEqual(items['code/moviecode/soscodec.obj']['group'], 'VQM')
         self.assertNotIn('/m', spec['sources']['asm/moviecode/soscodec.asm']['tasm_flags'])
         self.assertNotIn('/DDUNE_PATCH=103', dune_build.description(ws_paths.source())['game_flags'])
+
+    def test_august_releases(self):
+        for target in ('dune2000-102i', 'dune2000-102'):
+            if target not in ws_paths.checked_out():
+                self.skipTest('August targets are not checked out')
+            with patch.object(dune_build, 'GAME', target):
+                spec = dune_build.description(ws_paths.source(target))
+            self.assertIn('/DDUNE_PATCH=102', spec['game_flags'])
+            self.assertEqual('/DDUNE_US' in spec['game_flags'], target == 'dune2000-102')
+            self.assertEqual(spec.get('linker'), 'link5sp3' if target == 'dune2000-102' else None)
+            names = [Path(name).stem for name in spec['link']['game']]
+            self.assertFalse(set(names) & {'connect', 'ipaddr', 'packets'})
+            self.assertEqual(names.index('ai') < names.index('assert'), target == 'dune2000-102')
+
+    def test_recorded_paths_only(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'code').mkdir()
+            item = {'source': 'code/sample.cpp', 'group': 'Game', 'tool': 'cl'}
+            source = root / item['source']
+            data = b'#line 57 "C:\\\\old\\\\Sample.cpp"\r\nchar path[] = "C:\\\\old\\\\file";\r\n'
+            source.write_bytes(data)
+            rewrite = dune_build.recorded_source
+            self.assertEqual(rewrite(root, root / 'out', item, {}), item['source'])
+            copy = rewrite(root, root / 'out', item, {'C:\\old\\': 'D:\\new\\'})
+            self.assertEqual((root / copy).read_bytes(), data.replace(b'C:\\\\old', b'D:\\\\new', 1))
+            self.assertEqual(source.read_bytes(), data)
 
     def test_multiple_defines_and_link_order(self):
         spec = dune_build.description(ws_paths.source())
