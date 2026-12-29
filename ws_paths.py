@@ -13,7 +13,10 @@ from pathlib import Path
 TOOLKIT = Path(__file__).resolve().parent   # <workspace>/toolkit
 ROOT = TOOLKIT.parent                       # the workspace root
 LOCAL = ROOT / 'local'
-DEFAULT_GAME = 'dune2000'
+# The Dune audit adapters share these defaults, including imports that bind them at startup.
+DEFAULT_GAME = os.environ.get('WS_DUNE_AUDIT_TARGET', 'dune2000')
+if not re.fullmatch(r'dune2000(?:-[a-z0-9]+)?', DEFAULT_GAME):
+    raise SystemExit('Invalid Dune audit target')
 
 
 def _confined(base, *parts):
@@ -130,11 +133,24 @@ def project_modules(game=DEFAULT_GAME, *, folder=None):
     folder = folder or project(game)
     diff = folder / 'diff.toml'
     units = tomllib.loads(diff.read_text(encoding='utf-8')).get('units', {}) if diff.is_file() else {}
+    # A folded definition can give the Dune comparison unit its own ID.
+    # Only use a unique unit of the same name, with an explicit object override.
+    explicit = {}
+    if game == 'dune2000' or game.startswith('dune2000-'):
+        import csv
+        for path in sorted((folder / 'comparison-units').glob('*.csv')):
+            with path.open(encoding='utf-8-sig', newline='') as stream:
+                for unit in csv.DictReader(stream):
+                    key = (unit['module'], unit['name'])
+                    explicit[key] = unit['id'] if key not in explicit else None
     rows = []
     for path in sorted((folder / 'modules').glob('*.toml')):
         data = tomllib.loads(path.read_text(encoding='utf-8'))
-        rows.append({'id': data['id'], 'name': data['name'],
-                     'object_path': units.get(data['id'], {}).get('object_path', data.get('object_path'))})
+        unit_id = explicit.get((data['id'], data['name']))
+        if unit_id not in units:
+            unit_id = data['id']
+        rows.append({'id': unit_id, 'name': data['name'],
+                     'object_path': units.get(unit_id, {}).get('object_path', data.get('object_path'))})
     return rows
 
 
@@ -209,9 +225,15 @@ def _game(gid):
         variant = data['variant']
         if not isinstance(variant, dict) or not isinstance(variant.get('base'), str) or variant['base'] not in known:
             raise SystemExit(str(path) + ': variant.base must name a registered game')
-        define = variant.get('define', '')
-        if 'define' in variant and (not isinstance(define, str) or not re.fullmatch(r'[A-Za-z_]\w*(?:=\w+)?', define, re.ASCII)):
-            raise SystemExit(str(path) + ': expected one variant.define such as TS_PATCH=202')
+        if 'define' in variant:
+            defines = variant['define']
+            if isinstance(defines, str) or variant['base'] != 'dune2000':
+                defines = [defines]
+            if not isinstance(defines, list) or not defines or any(
+                    not isinstance(d, str) or not re.fullmatch(r'[A-Za-z_]\w*(?:=\w+)?', d, re.ASCII) for d in defines):
+                raise SystemExit(str(path) + ': expected variant.define such as TS_PATCH=202')
+            if len({d.split('=')[0] for d in defines}) != len(defines):
+                raise SystemExit(str(path) + ': duplicate variant define')
         # A copied adapter or selector must never build or refresh the parent game.
         for name in ('build', 'unit', 'reference'):
             command = data.get('adapters', {}).get(name)
