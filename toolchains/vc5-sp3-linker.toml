@@ -4,10 +4,10 @@ schema = 1
 id = "vc5-sp3-linker"
 toolchain = "vc5-sp3"
 description = "Visual C++ 5.0 SP3 linker (LINK 5.10.7303) with its PDB, CVPACK and disassembler DLLs"
-optional = true
+optional = false
 rules = "compilers/vc5"
 versions = {link = "5.10.7303", mspdb50 = "5.0.7113", cvpack = "5.0.7113", msdis100 = "1.0.7103"}
-# Optional: the Dune makefile currently links with VC5 RTM LINK (the SP3 line is commented out).
+# Links the US build of Dune 2000 1.02. The other versions use the VC5 RTM linker.
 traced_by_dune_build = 0  # files opened by a full build, unit build and link audit (2026-11-22)
 
 [[sources]]
