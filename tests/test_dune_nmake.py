@@ -25,8 +25,11 @@ class NativeBuildTests(unittest.TestCase):
 
     def test_native_inventory(self):
         providers=nm.inventory()
-        self.assertEqual(len(providers),70)
         by={p['object']:p for p in providers}
+        # Every source file of the game makes one object.
+        game={path.relative_to(nm.SRC).as_posix() for folder,kind in (('code','*.cpp'),('asm','*.asm')) for path in (nm.SRC/folder).rglob(kind)}
+        self.assertEqual(sorted(p['source'] for p in providers if not p['source'].startswith('../')),sorted(game))
+        self.assertEqual(len([p for p in providers if p['source'].startswith('../')]),15)
         self.assertEqual(by['code/moviecode/clear.obj']['source'],'asm/moviecode/clear.asm')
         self.assertEqual(by['code/moviecode/scale.obj']['tool'],'tasm')
         self.assertEqual(by['code/vqalib/unvqbuff.obj']['tool'],'ml')
