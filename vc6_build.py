@@ -202,8 +202,9 @@ def target_folder(target, checkout):
 
 
 def read_description(description, target):
-    """build.vc6.toml with the defines that name the release in every flag list. A variant's defines take the place of the family's."""
+    """build.vc6.toml with the defines that name the release in every flag list. A variant's defines take the place of the family's; its `game_flags` are added."""
     spec = tomllib.loads(description.read_text())
+    spec['game_flags'].extend(target.get('variant', {}).get('game_flags', []))
     defines = target.get('variant', {}).get('define') or ws_paths.define_list(spec.get('define', []), str(description) + ': expected define')
     for define in defines:
         for flags in ('game_flags', 'vqa_flags', 'asm_flags'):
