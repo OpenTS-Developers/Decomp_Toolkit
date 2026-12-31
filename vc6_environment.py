@@ -6,8 +6,8 @@ import pathlib
 import vc5_environment as vc5
 
 MANIFEST = pathlib.Path(__file__).resolve().parent / 'vc6/toolchain.json'
-# Environments: the service pack tools (vc6) and the original release (vc6-rtm, see vc6_rtm_environment.py).
-MANIFESTS = {'vc6': MANIFEST, 'vc6-rtm': MANIFEST.with_name('toolchain-rtm.json')}
+# Environments: the service pack tools (vc6), the original release (vc6-rtm, see vc6_rtm_environment.py) and Service Pack 4 (vc6-sp4).
+MANIFESTS = {'vc6': MANIFEST, 'vc6-rtm': MANIFEST.with_name('toolchain-rtm.json'), 'vc6-sp4': MANIFEST.with_name('toolchain-sp4.json')}
 
 
 def configuration(profile='vc6'):

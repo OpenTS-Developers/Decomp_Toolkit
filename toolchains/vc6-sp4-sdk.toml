@@ -1,0 +1,221 @@
+schema = 1
+id = "vc6-sp4-sdk"
+toolchain = "vc6-sp4"
+description = "VC98 static runtimes, Win32 and DirectX import libraries, ATL and resource headers, Service Pack 4"
+rules = "compilers/vc6"
+
+[[sources]]
+kind = "media"
+name = "vs6sp4.mdf"
+sha256 = "dac5aff108dd9ba066869bee9df495c2698e9d2fcb09955ef5c6c872f70d7815"
+note = "Visual Studio 6.0 Service Pack 4 (English), part X05-86592. Its files replace those of the vc6 toolchain; c2.dll is OS/SYSTEM/MSVCEP.DLL on the disc"
+
+[[files]]
+path = "VC98/ATL/Include/ATLBASE.H"
+size = 141173
+sha256 = "82d5f5e73c404f8063f8d0d64aadb71be61276fee57486d3d04deb0ef3ce573b"
+
+[[files]]
+path = "VC98/ATL/Include/ATLCOM.H"
+size = 138789
+sha256 = "dc6e421f30ad62a9df047412a534eabb2af7ff185679cb79d11b35dd6443aa7e"
+
+[[files]]
+path = "VC98/ATL/Include/ATLCONV.CPP"
+size = 457
+sha256 = "2e5f8f37c76a92b048804c715e1582f673e98b117bc8f368ba1b34d2f96617f5"
+
+[[files]]
+path = "VC98/ATL/Include/ATLCONV.H"
+size = 13263
+sha256 = "0a59de6e21741893baca7671ae911face1739000679f856bb2b4453fa58c85bb"
+
+[[files]]
+path = "VC98/ATL/Include/ATLCTL.CPP"
+size = 457
+sha256 = "2e5f8f37c76a92b048804c715e1582f673e98b117bc8f368ba1b34d2f96617f5"
+
+[[files]]
+path = "VC98/ATL/Include/ATLCTL.H"
+size = 96604
+sha256 = "edf393095b0822b3445cd4c6ef8536473fe8cc76f2dc00a1b2ffa2ae16ee1bba"
+
+[[files]]
+path = "VC98/ATL/Include/ATLDB.H"
+size = 201415
+sha256 = "b1be4b24e6b1b3fcdeae15cf4128a7941bae9fdec9a92430690aea0dfc896aea"
+
+[[files]]
+path = "VC98/ATL/Include/ATLDBCLI.H"
+size = 105525
+sha256 = "a64942a2cd150cf38e47785bfb0d98911c73478753590fc77962617f6f102f5d"
+
+[[files]]
+path = "VC98/ATL/Include/ATLDBSCH.H"
+size = 38249
+sha256 = "5486c913ec80fe0ab9ec91806814ef8bbfaf7dfc185fddd96e70c45ea24a2012"
+
+[[files]]
+path = "VC98/ATL/Include/ATLDEF.H"
+size = 4090
+sha256 = "2109fba25be179cc7153ca838d640bfde6118bec95241fd1062301c5a3feca71"
+
+[[files]]
+path = "VC98/ATL/Include/ATLHOST.H"
+size = 74440
+sha256 = "cae302174e854cd9fd003d5fd0698b6bb142aa80e2fdc0b7ea6663d07cf55eeb"
+
+[[files]]
+path = "VC98/ATL/Include/ATLIFACE.H"
+size = 76943
+sha256 = "77df6591eba30353684f446bb6745a0f2a3d34a3d1157166e4a687d88ecf7da9"
+
+[[files]]
+path = "VC98/ATL/Include/ATLIMPL.CPP"
+size = 4801
+sha256 = "9b053271596badaef2e2c4acc3db78abbc01413b976e9845c4af71fb5147c5c3"
+
+[[files]]
+path = "VC98/ATL/Include/ATLSNAP.H"
+size = 42739
+sha256 = "7a291e1a789494fa85af02d94c96d870ef36ea1937f545e803f6f6496a56dffe"
+
+[[files]]
+path = "VC98/ATL/Include/ATLWIN.CPP"
+size = 457
+sha256 = "2e5f8f37c76a92b048804c715e1582f673e98b117bc8f368ba1b34d2f96617f5"
+
+[[files]]
+path = "VC98/ATL/Include/ATLWIN.H"
+size = 83836
+sha256 = "f5b790d8e8a0f929587a9a6ffa437ec5e7e539abf7e34292c03e829d3d0b442d"
+
+[[files]]
+path = "VC98/ATL/Include/STATREG.CPP"
+size = 457
+sha256 = "2e5f8f37c76a92b048804c715e1582f673e98b117bc8f368ba1b34d2f96617f5"
+
+[[files]]
+path = "VC98/ATL/Include/STATREG.H"
+size = 28470
+sha256 = "4e70976e117ea5d4dff0455b96edc7eeac3315d8cef7156822d568ddc7d90570"
+
+[[files]]
+path = "VC98/Lib/ADVAPI32.LIB"
+size = 117982
+sha256 = "88e77c6590be2a9139c0015c1f07965d7c261cc552de4209d6e8e8d86c4c11c4"
+
+[[files]]
+path = "VC98/Lib/ATL.LIB"
+size = 13574
+sha256 = "de04be0b4a43a93dc67935f43fa472865e260472d13a4bfe33d77f2a490ca6b6"
+
+[[files]]
+path = "VC98/Lib/COMCTL32.LIB"
+size = 72746
+sha256 = "dc4ced17b4735f570361f44b1739ee91f90f69a3705143f10154a3590891213e"
+
+[[files]]
+path = "VC98/Lib/DDRAW.LIB"
+size = 5438
+sha256 = "329c7de4664532620fba0e1734e48069a9e8483032efb860db1329d78d91d457"
+
+[[files]]
+path = "VC98/Lib/DSOUND.LIB"
+size = 3040
+sha256 = "37679dff670270005be960defafa10fab2ba4eda6706ffed7cbb5818007a6105"
+
+[[files]]
+path = "VC98/Lib/DXGUID.LIB"
+size = 56332
+sha256 = "1f41db9101614d4ac19a681d399c074e6166b566315ac62c4d913556582aef85"
+
+[[files]]
+path = "VC98/Lib/GDI32.LIB"
+size = 81080
+sha256 = "dc99cf3da3e3e6b2efeee7724a6cb400a615f8e2dde9ebf6df6b3bf3eb3d7c1b"
+
+[[files]]
+path = "VC98/Lib/IMM32.LIB"
+size = 19684
+sha256 = "eb5e8621914af650a8717b2d1789084cdc8d795b8c9a1a811969476c5436f161"
+
+[[files]]
+path = "VC98/Lib/KERNEL32.LIB"
+size = 175226
+sha256 = "cd4a546f71481319aeee455aa0fb51698a094f9d3e6d8339acf445489a263c68"
+
+[[files]]
+path = "VC98/Lib/LIBCMT.LIB"
+size = 933770
+sha256 = "5dc8e4bc5377ca3d385b747e937f1cba4519431776d7c8f28d9cb852d79b0160"
+
+[[files]]
+path = "VC98/Lib/LIBCPMT.LIB"
+size = 735302
+sha256 = "919e3d9c8610a29f7a4a513df25ea2be6500cea742ddd613f5652f24fa4df98c"
+
+[[files]]
+path = "VC98/Lib/OLDNAMES.LIB"
+size = 65372
+sha256 = "348a220e94f90bd9f530514ae59ff9b044b76e2056f52b45df406c12d2156afb"
+
+[[files]]
+path = "VC98/Lib/OLE32.LIB"
+size = 68152
+sha256 = "f31f06ecaf4d8c5e9990cd65f752e9cc7466bf3694555c3914219cbfaf2026a9"
+
+[[files]]
+path = "VC98/Lib/OLEAUT32.LIB"
+size = 292862
+sha256 = "379d751fc2119f838c71047270e20582b2ac20818353a0e6bbf085eb2db3692f"
+
+[[files]]
+path = "VC98/Lib/SHELL32.LIB"
+size = 97768
+sha256 = "53150052405bbce4f264226a7bd86d3496bafe8c4bc2252835415826d996bd53"
+
+[[files]]
+path = "VC98/Lib/USER32.LIB"
+size = 135444
+sha256 = "0a3c34c4daec09c1b9fd163d5d0b2ee9a6cbe0b3e863ae81a1fae3b9f936fd19"
+
+[[files]]
+path = "VC98/Lib/UUID.LIB"
+size = 1110586
+sha256 = "f91ed09b3773b4538b0a881a85c6bb467c1ae4992d92883639a5d019294ac2fc"
+
+[[files]]
+path = "VC98/Lib/VERSION.LIB"
+size = 4716
+sha256 = "2a9530e6034db7e803a607da7d83d8d9325a369b9abd27846cb5d3af01786e95"
+
+[[files]]
+path = "VC98/Lib/WINMM.LIB"
+size = 43982
+sha256 = "bb098679a802afdbc6fdaac03dfe1ea81453a36f6d4768b1c1cd092b1dbe9342"
+
+[[files]]
+path = "VC98/Lib/WSOCK32.LIB"
+size = 16820
+sha256 = "3ac0ae32d0c9ea77813db7f4d2ea8eba23ae420b40a24845cbe36f6702fca4ba"
+
+[[files]]
+path = "VC98/MFC/Include/afxres.h"
+size = 32525
+sha256 = "e6a3b06901272e0f83eedecf03b3e324fc335996d4642be29581ebf628a799ad"
+
+[[files]]
+path = "VC98/MFC/Include/winres.h"
+size = 1151
+sha256 = "e3bb99dea5759d68acaf1cfa8996144685f86503c7db12905f01dc43dda59fc1"
+
+[[files]]
+path = "VC98/Lib/COMSUPP.LIB"
+size = 189028
+sha256 = "04b4ae40db48abb9be28c4753049517b62a54e941b37df53183a080aee31bf74"
+
+[[files]]
+path = "VC98/Lib/OLEPRO32.LIB"
+size = 5446
+sha256 = "9f7476f8d8539f970fa4c1a175a30dab199d70b8d5ffc8e45f0e083485dd0cce"

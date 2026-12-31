@@ -1,0 +1,36 @@
+schema = 1
+id = "vc6-sp4-build-tools"
+toolchain = "vc6-sp4"
+description = "VC6 assembler, librarian, NMAKE and resource compiler, as in vc6"
+rules = "compilers/vc6"
+
+[[sources]]
+kind = "media"
+name = "vs6sp4.mdf"
+sha256 = "dac5aff108dd9ba066869bee9df495c2698e9d2fcb09955ef5c6c872f70d7815"
+note = "Visual Studio 6.0 Service Pack 4 (English), part X05-86592. Its files replace those of the vc6 toolchain; c2.dll is OS/SYSTEM/MSVCEP.DLL on the disc"
+
+[[files]]
+path = "Common/MSDev98/Bin/RC.EXE"
+size = 7440
+sha256 = "1f536262a0397e73f35488a8c8ebca0864902147c32502371a4c97720cacda50"
+
+[[files]]
+path = "Common/MSDev98/Bin/RCDLL.DLL"
+size = 107792
+sha256 = "ce52332692202d2d2a9ed7bbacd86c2550823fe763e277ce0122975a081abca7"
+
+[[files]]
+path = "VC98/Bin/lib.exe"
+size = 16436
+sha256 = "7f0d37ecd4efae7e2491bd900b0cf3bfe7d774c02f0898ce0b6f7871d6d2d88a"
+
+[[files]]
+path = "VC98/Bin/ml.exe"
+size = 351744
+sha256 = "3159512d1fb4f8b9e4c9ec4125d06c3e9d9adc5a675715670f4ea705f5472705"
+
+[[files]]
+path = "VC98/Bin/nmake.exe"
+size = 77882
+sha256 = "e146fac66c2a5bbb9320adcaae22ea855f8ef6e11d11127b809e1d3b83089d26"

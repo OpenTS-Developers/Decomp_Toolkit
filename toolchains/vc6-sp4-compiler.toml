@@ -1,0 +1,47 @@
+schema = 1
+id = "vc6-sp4-compiler"
+toolchain = "vc6-sp4"
+description = "Visual C++ 6.0 compiler and linker, Service Pack 4"
+rules = "compilers/vc6"
+versions = {cl = "12.0.8804.0", c1 = "12.0.8867.0", c1xx = "12.0.8867.0", c2 = "12.0.8799.0", link = "6.0.8447.0", mspdb60 = "6.0.8168.0"}
+
+[[sources]]
+kind = "media"
+name = "vs6sp4.mdf"
+sha256 = "dac5aff108dd9ba066869bee9df495c2698e9d2fcb09955ef5c6c872f70d7815"
+note = "Visual Studio 6.0 Service Pack 4 (English), part X05-86592. Its files replace those of the vc6 toolchain; c2.dll is OS/SYSTEM/MSVCEP.DLL on the disc"
+
+[[files]]
+path = "VC98/Bin/CL.EXE"
+size = 51200
+sha256 = "1bf99f206271ecdbd13da2829192ea2c02e2a44c740b8d72935d5d9cb753b156"
+
+[[files]]
+path = "VC98/Bin/C1.DLL"
+size = 682545
+sha256 = "0792033fc3d2fec262ff95478c6a9e70a06e836ed55f0a9710200fa06c204754"
+
+[[files]]
+path = "VC98/Bin/C1XX.DLL"
+size = 1206323
+sha256 = "71718c2ba17a0e8c030ce4e29c7904661b513e3937dd701de79fc2af50a28a52"
+
+[[files]]
+path = "VC98/Bin/c2.dll"
+size = 737329
+sha256 = "5649bd68ed833fcf4396c4a0a834e94ab1ec162316b3cbc3d8a9beabdc54e517"
+
+[[files]]
+path = "VC98/Bin/LINK.EXE"
+size = 462901
+sha256 = "9672e578fdfaa43bdb8e9c16071682988665cb90bba2904bf02f6a5576d8ffbc"
+
+[[files]]
+path = "VC98/Bin/CVTRES.EXE"
+size = 15632
+sha256 = "83b602ed8e69e979fc9557f482a4a4c6c9a97b4ad67b879aedeacd2b09e5b20b"
+
+[[files]]
+path = "Common/MSDev98/Bin/MSPDB60.DLL"
+size = 180276
+sha256 = "16e25634d8a886c6cd5e5a566815105d815d063cd2d0840b8ad7da7e623309b9"

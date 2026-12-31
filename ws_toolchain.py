@@ -30,7 +30,7 @@ import ws_paths
 from vc5_environment import ToolchainError
 from ws_paths import ROOT, LOCAL, TOOLKIT
 
-ENVIRONMENTS = {'vc5': 'vc5_environment', 'vc6': 'vc6_environment', 'vc6-rtm': 'vc6_rtm_environment'}
+ENVIRONMENTS = {'vc5': 'vc5_environment', 'vc6': 'vc6_environment', 'vc6-rtm': 'vc6_rtm_environment', 'vc6-sp4': 'vc6_sp4_environment'}
 MANIFESTS = TOOLKIT / 'toolchains'
 TOOLCHAINS = LOCAL / 'toolchains'
 PACKS = LOCAL / 'packs'
@@ -85,9 +85,9 @@ def environment(game=ws_paths.DEFAULT_GAME, tool=None):
 def game_linker(game, *, probe=False):
     """The LINK of the game's builds: its compiler's own, or the copy with the period CRT sort."""
     name, toolchain = spec(game)
-    cid = name + '-period-qsort'
+    cid = {'vc6-sp4': 'vc6'}.get(name, name) + '-period-qsort'  # Service Pack 4 keeps the LINK of vc6.
     if cid not in toolchain.get('components', []):
-        return {'component': {'vc5': 'vc5-rtm-compiler', 'vc6': 'vc6-compiler', 'vc6-rtm': 'vc6-rtm-compiler'}[name], 'path': 'link'}
+        return {'component': {'vc5': 'vc5-rtm-compiler', 'vc6': 'vc6-compiler', 'vc6-rtm': 'vc6-rtm-compiler', 'vc6-sp4': 'vc6-sp4-compiler'}[name], 'path': 'link'}
     import period_qsort as period
     data = component(cid)
     root = toolchain_root(data)
