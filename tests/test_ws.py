@@ -134,7 +134,8 @@ class ToolchainManifests(unittest.TestCase):
         import vc5_environment
         import vc6_environment
         import vc6_rtm_environment
-        for environment, folder in ((vc6_environment, 'vc6'), (vc6_rtm_environment, 'vc6-rtm')):
+        import vc6_sp4_environment
+        for environment, folder in ((vc6_environment, 'vc6'), (vc6_rtm_environment, 'vc6-rtm'), (vc6_sp4_environment, 'vc6-sp4')):
             with patch.object(vc6_environment, 'environment', return_value={}) as prepared, \
                     patch.object(vc5_environment.subprocess, 'run') as run:
                 run.return_value.returncode = 0
@@ -145,7 +146,7 @@ class ToolchainManifests(unittest.TestCase):
     def test_linker_dispatch(self):
         from unittest.mock import patch
         import ws_toolchain as tc
-        for environment in ('vc5', 'vc6', 'vc6-rtm'):
+        for environment in ('vc5', 'vc6', 'vc6-rtm', 'vc6-sp4'):
             with patch.object(tc, 'spec', return_value=(environment, {})), patch.object(tc, 'module') as module:
                 self.assertEqual(tc.game_linker('test')['path'], 'link')
                 run = module.return_value.run_tool

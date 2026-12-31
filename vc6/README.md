@@ -11,6 +11,9 @@ any archaic-msvc VC6 repository (RTM, SP3–SP6); LINK and CVTRES match SP5/SP6,
 A game selects it with `environment = "vc6-rtm"` and the `vc6-rtm-*` components. The Rich records of a linked image name its compiler: C++ build
 8168 with CVTRES 1720 is this release, 8447 with 1735 is the service pack. The object's own `@comp.id` symbol shows the same build number.
 
+`toolchain-sp4.json` pins Service Pack 4: C2 12.0.8799, C1XX 12.0.8867, LINK 6.0.8447. A game selects it with `environment = "vc6-sp4"` and the
+`vc6-sp4-*` components. No published pack holds these files yet: install them from the disc the manifests name with `ws toolchain install ... --from PATH`.
+
 Use `toolkit/vc5.ps1 -Check -Tool cl6` or `run_tool('cl6', ...)`. The shared launcher checks the pinned components, their x86 DLL imports
 and the SDK headers before starting a compiler. VC6 processes get VC6 include and runtime search paths.
 Dune links with VC5 RTM LINK through `vc5-period-qsort` and uses VC5 CRT/SDK libraries. The VQA compiler flags omit `/Gy` for LINK 5 compatibility.
